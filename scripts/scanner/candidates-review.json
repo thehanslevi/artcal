@@ -1,6 +1,13 @@
 [
   {
     "venue": "Symphony Space",
+    "event": "Selected Shorts on Tour: Garner Performing Arts Center: Garner, NC",
+    "date": "Jan 23",
+    "reason": "date is in the past",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Symphony Space",
     "event": "Selected Shorts Pop-Up: The O. Henry Prize Stories 2026 with Tommy Orange",
     "date": "Jan 27",
     "reason": "date is in the past",
@@ -8,30 +15,9 @@
   },
   {
     "venue": "Symphony Space",
-    "event": "Uptown Showdown Pop-Up: Love Vs. Money at West Side Comedy Club",
-    "date": "Feb 4",
+    "event": "Selected Shorts on Tour: Dartmouth College in Hanover, NH",
+    "date": "Jan 30",
     "reason": "date is in the past",
-    "source": "json-ld"
-  },
-  {
-    "venue": "Symphony Space",
-    "event": "Selected Shorts Pop-Up: Irish Arts Center",
-    "date": "Mar 31",
-    "reason": "date is in the past",
-    "source": "json-ld"
-  },
-  {
-    "venue": "Symphony Space",
-    "event": "Uptown Showdown Pop-Up: Mind Reading vs. Time Traveling at West Side Comedy Club",
-    "date": "Apr 8",
-    "reason": "date is in the past",
-    "source": "json-ld"
-  },
-  {
-    "venue": "Symphony Space",
-    "event": "Yury Butusov's King Lear",
-    "date": "Nov 22",
-    "reason": "duplicate of existing \"Yury Butusov's King Lear\"",
     "source": "json-ld"
   },
   {
@@ -70,6 +56,34 @@
     "source": "json-ld"
   },
   {
+    "venue": "Symphony Space",
+    "event": "The Hot Sardines Holiday Stomp",
+    "date": "Dec 10",
+    "reason": "duplicate of existing \"The Hot Sardines Holiday Stomp\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Symphony Space",
+    "event": "Selected Shorts on Tour: Gardiner Theater, Trinity-Pawling School, Pawling, NY",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Selected Shorts on Tour: Gardiner Theater\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "DADA",
+    "event": "JAZZ - Jard Frielinck Quintet",
+    "date": "Nov 29",
+    "reason": "duplicate of existing \"Jard Frielinck Quintet\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "DADA",
+    "event": "George Kramarski Trio feat. Kevin Du (Keys) & Andy Stone (Drums)",
+    "date": "Dec 3",
+    "reason": "duplicate of existing \"George Kramarski Trio\"",
+    "source": "json-ld"
+  },
+  {
     "venue": "The Arts Center at Governors Island",
     "event": "The Mushroom | Under The Radar",
     "date": "Jan 14",
@@ -88,6 +102,13 @@
     "event": "Ego Free Jam Acoustic",
     "date": "Dec 5",
     "reason": "duplicate of existing \"Ego Free Jam Acoustic\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Delight Factory",
+    "event": "Angelica’s Room: The First Frost - Fairy Themed Figure Drawing",
+    "date": "Dec 7",
+    "reason": "duplicate of existing \"Angelica’s Room: The First Frost - Fairy Themed Figure Drawing\"",
     "source": "json-ld"
   },
   {
@@ -120,16 +141,9 @@
   },
   {
     "venue": "Greenwich House Pottery",
-    "event": "Jason Kao Hwang’s Human Rites Trio",
-    "date": "Nov 22",
-    "reason": "duplicate of existing \"Jason Kao Hwang’s Human Rites Trio\"",
-    "source": "json-ld"
-  },
-  {
-    "venue": "Greenwich House Pottery",
-    "event": "GHMS Jazz Vocal Workshop Recital",
-    "date": "Nov 24",
-    "reason": "duplicate of existing \"GHMS Jazz Vocal Workshop Recital\"",
+    "event": "Nutcracker Notes: A Musical Adventure",
+    "date": "Dec 5",
+    "reason": "duplicate of existing \"Nutcracker Notes: A Musical Adventure\"",
     "source": "json-ld"
   },
   {
@@ -147,10 +161,31 @@
     "source": "json-ld"
   },
   {
-    "venue": "Mostly Good Studios",
-    "event": "Screen Printing",
-    "date": "Nov 22",
-    "reason": "duplicate of existing \"Screen Printing\"",
+    "venue": "Flux Factory",
+    "event": "How to Be a Hooker",
+    "date": "Nov 30",
+    "reason": "duplicate of existing \"How to Be a Hooker\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Flux Factory",
+    "event": "The Tide Between Us",
+    "date": "Dec 4",
+    "reason": "duplicate of existing \"The Tide Between Us\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Flux Factory",
+    "event": "Artist Talk: Wallace dos Santos",
+    "date": "Dec 5",
+    "reason": "duplicate of existing \"Artist Talk: Wallace dos Santos\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Materials for the Arts",
+    "event": "The Moth Community Engagement Workshop",
+    "date": "Dec 3",
+    "reason": "duplicate of existing \"The Moth Community Engagement Workshop\"",
     "source": "json-ld"
   },
   {
@@ -168,2299 +203,59 @@
     "source": "json-ld"
   },
   {
-    "venue": "Wonderville",
-    "event": "Closed for Thanksgiving",
-    "date": "Nov 26",
-    "reason": "duplicate of existing \"CLOSED FOR THANKSGIVING\"",
+    "venue": "e-flux",
+    "event": "What Happened to Video Art?: A Symposium on Artists’ Moving Images",
+    "date": "Dec 5",
+    "reason": "duplicate of existing \"What Happened to Video Art?: A Symposium on Artists’ Moving Images\"",
     "source": "json-ld"
   },
   {
-    "venue": "Telepathy",
-    "event": "Light and Video Project Nite",
-    "date": "Nov 24",
-    "reason": "duplicate of existing \"Light and Video Project Nite\"",
+    "venue": "FourOneOne",
+    "event": "Fay Victor's New Alliances: Whisper the Alarm",
+    "date": "Jan 9",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "FourOneOne",
+    "event": "Fay Victor: Black Poems",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Fay Victor: Black Poems\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Joe's Pub",
+    "event": "The Lost Stop (A Musical starring Kaitlin Becker)",
+    "date": "Nov 29",
+    "reason": "duplicate of existing \"The Lost Stop (A Musical starring Kaitlin Becker)\"",
     "source": "json-ld"
   },
   {
-    "venue": "Creative Music Studio",
-    "event": "CMS Workshop: The Art of the Duo",
-    "date": "Dec 12",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Creative Music Studio",
-    "event": "CMS Workshop: Improvisation for All Instruments",
-    "date": "Dec 13",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Creative Music Studio",
-    "event": "CMS Workshop: The Art of the Trio",
-    "date": "Dec 19",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Creative Music Studio",
-    "event": "CMS Workshop: The Art of the Quartet",
-    "date": "Dec 20",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Abrons Arts Center",
-    "event": "The Sun Also Rises",
-    "date": "Nov 1",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Abrons Arts Center",
-    "event": "The Sun Also Rises",
-    "date": "Nov 2",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Abrons Arts Center",
-    "event": "The Sun Also Rises",
-    "date": "Nov 3",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Abrons Arts Center",
-    "event": "The Sun Also Rises",
-    "date": "Nov 4",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Abrons Arts Center",
-    "event": "The Sun Also Rises",
-    "date": "Nov 5",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Abrons Arts Center",
-    "event": "The Sun Also Rises",
-    "date": "Nov 6",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Abrons Arts Center",
-    "event": "The Sun Also Rises",
-    "date": "Nov 7",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Abrons Arts Center",
-    "event": "The Sun Also Rises",
-    "date": "Nov 8",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Abrons Arts Center",
-    "event": "The Sun Also Rises",
-    "date": "Nov 13",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Abrons Arts Center",
-    "event": "The Sun Also Rises",
-    "date": "Nov 14",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Abrons Arts Center",
-    "event": "The Sun Also Rises",
-    "date": "Nov 15",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Abrons Arts Center",
-    "event": "The Sun Also Rises",
-    "date": "Nov 20",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Abrons Arts Center",
-    "event": "The Sun Also Rises",
-    "date": "Nov 21",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Abrons Arts Center",
-    "event": "The Sun Also Rises",
-    "date": "Nov 22",
-    "reason": "title and date aren't together on the page",
-    "source": "llm"
-  },
-  {
-    "venue": "Abrons Arts Center",
-    "event": "The Sun Also Rises",
-    "date": "Nov 27",
-    "reason": "title and date aren't together on the page",
-    "source": "llm"
-  },
-  {
-    "venue": "Abrons Arts Center",
-    "event": "The Sun Also Rises",
-    "date": "Nov 28",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Abrons Arts Center",
-    "event": "The Sun Also Rises",
-    "date": "Nov 29",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Baryshnikov Arts Center",
-    "event": "2026 Fall Dance Gala",
-    "date": "Nov 22",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Baryshnikov Arts Center",
-    "event": "2026 Fall Dance Gala",
-    "date": "Nov 23",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Baryshnikov Arts Center",
-    "event": "2026 Fall Dance Gala",
-    "date": "Nov 24",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Film Forum",
-    "event": "The Last Picture Show",
-    "date": "Nov 22",
-    "reason": "title and date aren't together on the page",
-    "source": "llm"
-  },
-  {
-    "venue": "Film Forum",
-    "event": "The Last Picture Show",
-    "date": "Nov 22",
-    "reason": "title and date aren't together on the page",
-    "source": "llm"
-  },
-  {
-    "venue": "Film Forum",
-    "event": "The Last Picture Show",
-    "date": "Nov 22",
-    "reason": "title and date aren't together on the page",
-    "source": "llm"
-  },
-  {
-    "venue": "Film Forum",
-    "event": "The Last Picture Show",
-    "date": "Nov 23",
-    "reason": "title and date aren't together on the page",
-    "source": "llm"
-  },
-  {
-    "venue": "Film Forum",
-    "event": "The Last Picture Show",
-    "date": "Nov 23",
-    "reason": "title and date aren't together on the page",
-    "source": "llm"
-  },
-  {
-    "venue": "Film Forum",
-    "event": "The Last Picture Show",
-    "date": "Nov 23",
-    "reason": "title and date aren't together on the page",
-    "source": "llm"
-  },
-  {
-    "venue": "Film Forum",
-    "event": "The Last Picture Show",
-    "date": "Nov 24",
-    "reason": "title and date aren't together on the page",
-    "source": "llm"
-  },
-  {
-    "venue": "Film Forum",
-    "event": "The Last Picture Show",
-    "date": "Nov 24",
-    "reason": "title and date aren't together on the page",
-    "source": "llm"
-  },
-  {
-    "venue": "Film Forum",
-    "event": "The Last Picture Show",
-    "date": "Nov 24",
-    "reason": "title and date aren't together on the page",
-    "source": "llm"
-  },
-  {
-    "venue": "Film Forum",
-    "event": "The Last Picture Show",
-    "date": "Nov 25",
-    "reason": "title and date aren't together on the page",
-    "source": "llm"
-  },
-  {
-    "venue": "Film Forum",
-    "event": "The Last Picture Show",
-    "date": "Nov 25",
-    "reason": "title and date aren't together on the page",
-    "source": "llm"
-  },
-  {
-    "venue": "Film Forum",
-    "event": "The Last Picture Show",
-    "date": "Nov 25",
-    "reason": "title and date aren't together on the page",
-    "source": "llm"
-  },
-  {
-    "venue": "Film Forum",
-    "event": "The Last Picture Show",
-    "date": "Nov 26",
-    "reason": "title and date aren't together on the page",
-    "source": "llm"
-  },
-  {
-    "venue": "Film Forum",
-    "event": "The Last Picture Show",
-    "date": "Nov 26",
-    "reason": "title and date aren't together on the page",
-    "source": "llm"
-  },
-  {
-    "venue": "Film Forum",
-    "event": "The Last Picture Show",
-    "date": "Nov 26",
-    "reason": "title and date aren't together on the page",
-    "source": "llm"
-  },
-  {
-    "venue": "Film Forum",
-    "event": "The Last Picture Show",
-    "date": "Nov 27",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Film Forum",
-    "event": "The Last Picture Show",
-    "date": "Nov 27",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Film Forum",
-    "event": "The Last Picture Show",
-    "date": "Nov 27",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Film Forum",
-    "event": "The Last Picture Show",
-    "date": "Nov 28",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Film Forum",
-    "event": "The Last Picture Show",
-    "date": "Nov 28",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Film Forum",
-    "event": "The Last Picture Show",
-    "date": "Nov 28",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "Jan 17",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "Jan 18",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "Feb 14",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "Feb 15",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "Mar 14",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "Mar 15",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "Apr 11",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "Apr 12",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "May 16",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "May 17",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "Jun 13",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "Jun 14",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "Jul 11",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "Jul 12",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "Aug 15",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "Aug 16",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "Sep 12",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "Sep 13",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "Oct 10",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "Oct 11",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "Nov 14",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "Nov 15",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "Dec 12",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Mono No Aware",
-    "event": "16mm Film Workshop",
-    "date": "Dec 13",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Darkroom Printing Workshop: Introduction to Black and White Printing",
-    "date": "Jan 17",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Darkroom Printing Workshop: Introduction to Black and White Printing",
-    "date": "Jan 18",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Alternative Process Workshop: Cyanotype",
-    "date": "Feb 7",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Alternative Process Workshop: Cyanotype",
-    "date": "Feb 8",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Film Photography Meetup: Street Photography",
-    "date": "Feb 21",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Darkroom Printing Workshop: Advanced Techniques",
-    "date": "Mar 7",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Darkroom Printing Workshop: Advanced Techniques",
-    "date": "Mar 8",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Film Photography Meetup: Portraiture",
-    "date": "Mar 21",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Alternative Process Workshop: Albumen Printing",
-    "date": "Apr 4",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Alternative Process Workshop: Albumen Printing",
-    "date": "Apr 5",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Film Photography Meetup: Landscape",
-    "date": "Apr 18",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Darkroom Printing Workshop: Introduction to Black and White Printing",
-    "date": "May 2",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Darkroom Printing Workshop: Introduction to Black and White Printing",
-    "date": "May 3",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Film Photography Meetup: Still Life",
-    "date": "May 16",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Alternative Process Workshop: Kallitype",
-    "date": "Jun 6",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Alternative Process Workshop: Kallitype",
-    "date": "Jun 7",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Film Photography Meetup: Abstract",
-    "date": "Jun 20",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Darkroom Printing Workshop: Advanced Techniques",
-    "date": "Jul 11",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Darkroom Printing Workshop: Advanced Techniques",
-    "date": "Jul 12",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Film Photography Meetup: Documentary",
-    "date": "Jul 18",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Alternative Process Workshop: Platinum/Palladium Printing",
-    "date": "Aug 1",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Alternative Process Workshop: Platinum/Palladium Printing",
-    "date": "Aug 2",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Film Photography Meetup: Conceptual",
-    "date": "Aug 15",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Darkroom Printing Workshop: Introduction to Black and White Printing",
-    "date": "Sep 5",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Darkroom Printing Workshop: Introduction to Black and White Printing",
-    "date": "Sep 6",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Film Photography Meetup: Photojournalism",
-    "date": "Sep 19",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Alternative Process Workshop: Salt Printing",
-    "date": "Oct 3",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Alternative Process Workshop: Salt Printing",
-    "date": "Oct 4",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Film Photography Meetup: Urban Exploration",
-    "date": "Oct 17",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Darkroom Printing Workshop: Advanced Techniques",
-    "date": "Nov 7",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Bushwick Community Darkroom",
-    "event": "Darkroom Printing Workshop: Advanced Techniques",
-    "date": "Nov 8",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "ISSUE Project Room",
-    "event": "Anya Yermakova: The Sound of the City",
-    "date": "Nov 22",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "ISSUE Project Room",
-    "event": "Anya Yermakova: The Sound of the City",
-    "date": "Nov 23",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "ISSUE Project Room",
-    "event": "Anya Yermakova: The Sound of the City",
-    "date": "Nov 24",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "ISSUE Project Room",
-    "event": "Anya Yermakova: The Sound of the City",
-    "date": "Nov 25",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "ISSUE Project Room",
-    "event": "Anya Yermakova: The Sound of the City",
-    "date": "Nov 26",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "ISSUE Project Room",
-    "event": "Anya Yermakova: The Sound of the City",
-    "date": "Nov 27",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "ISSUE Project Room",
-    "event": "Anya Yermakova: The Sound of the City",
-    "date": "Nov 28",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Jan 12",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Jan 13",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Jan 14",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Jan 15",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Jan 16",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Jan 17",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Jan 19",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Jan 20",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Jan 21",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Jan 22",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Jan 23",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Jan 24",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Jan 26",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Jan 27",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Jan 28",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Jan 29",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Jan 30",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Jan 31",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Feb 2",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Feb 3",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Feb 4",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Feb 5",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Feb 6",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Feb 7",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Feb 9",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Feb 10",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Feb 11",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Feb 12",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Feb 13",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "New York Theatre Workshop",
-    "event": "The Headlands: A Play by Christopher Chen",
-    "date": "Feb 14",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "CATCH!",
-    "event": "CATCH presents: A Night of Short Plays",
-    "date": "Nov 22",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "CATCH!",
-    "event": "CATCH presents: A Night of Short Plays",
-    "date": "Nov 29",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "CATCH!",
-    "event": "CATCH presents: A Night of Short Plays",
-    "date": "Dec 06",
-    "reason": "title tokens missing from source",
-    "source": "llm"
-  },
-  {
-    "venue": "CATCH!",
-    "event": "CATCH presents: A Night of Short Plays",
-    "date": "Dec 13",
-    "reason": "title tokens missing from source",
-    "source": "llm"
-  },
-  {
-    "venue": "CATCH!",
-    "event": "CATCH presents: A Night of Short Plays",
-    "date": "Dec 20",
-    "reason": "title tokens missing from source",
-    "source": "llm"
-  },
-  {
-    "venue": "CATCH!",
-    "event": "CATCH presents: A Night of Short Plays",
-    "date": "Dec 27",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Wavefield",
-    "event": "Generative Art Workshop",
-    "date": "Jan 11",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Wavefield",
-    "event": "Live Coding Performance",
-    "date": "Feb 14",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Wavefield",
-    "event": "AI Art Showcase",
-    "date": "Mar 12",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Wavefield",
-    "event": "Hardware Hacking Session",
-    "date": "Apr 7",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Wavefield",
-    "event": "Algorithmic Music Composition",
-    "date": "May 10",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Wavefield",
-    "event": "Interactive Visuals Workshop",
-    "date": "Jun 15",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Wavefield",
-    "event": "Open Source Hardware Meetup",
-    "date": "Jul 22",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Wavefield",
-    "event": "Generative Design Challenge",
-    "date": "Aug 14",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Wavefield",
-    "event": "Creative Coding Showcase",
-    "date": "Sep 17",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Wavefield",
-    "event": "Introduction to Machine Learning for Artists",
-    "date": "Oct 10",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Wavefield",
-    "event": "VR/AR Development Workshop",
-    "date": "Nov 3",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Wavefield",
-    "event": "Sound Synthesis with Code",
-    "date": "Dec 7",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Jan 17",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Jan 18",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Feb 06",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Feb 07",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Feb 08",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Feb 13",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Feb 14",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Feb 15",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Feb 20",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Feb 21",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Feb 22",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Feb 27",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Feb 28",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Mar 01",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Mar 06",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Mar 07",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Mar 08",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Mar 13",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Mar 14",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Mar 15",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Mar 20",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Mar 21",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Mar 22",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Mar 27",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Mar 28",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Mar 29",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Apr 03",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Apr 04",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Apr 05",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Performance Space New York",
-    "event": "The Body Is A Cage",
-    "date": "Apr 10",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Introduction to Letterpress",
-    "date": "Jan 17",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Introduction to Letterpress",
-    "date": "Jan 18",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Bookbinding: The Coptic Stitch",
-    "date": "Jan 24",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Bookbinding: The Coptic Stitch",
-    "date": "Jan 25",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Introduction to Bookbinding",
-    "date": "Feb 7",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Introduction to Bookbinding",
-    "date": "Feb 8",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "The Art of the Book: Structure and Design",
-    "date": "Feb 14",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "The Art of the Book: Structure and Design",
-    "date": "Feb 15",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Introduction to Calligraphy",
-    "date": "Feb 21",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Introduction to Calligraphy",
-    "date": "Feb 22",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Introduction to Printmaking: Relief",
-    "date": "Mar 7",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Introduction to Printmaking: Relief",
-    "date": "Mar 8",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Bookbinding: The Long Stitch",
-    "date": "Mar 14",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Bookbinding: The Long Stitch",
-    "date": "Mar 15",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Introduction to Japanese Bookbinding",
-    "date": "Mar 21",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Introduction to Japanese Bookbinding",
-    "date": "Mar 22",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Introduction to Screenprinting",
-    "date": "Apr 11",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Introduction to Screenprinting",
-    "date": "Apr 12",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Bookbinding: The Case Binding",
-    "date": "Apr 18",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Bookbinding: The Case Binding",
-    "date": "Apr 19",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Introduction to Wood Engraving",
-    "date": "Apr 25",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Introduction to Wood Engraving",
-    "date": "Apr 26",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Bookbinding: The French Accordion",
-    "date": "May 2",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Bookbinding: The French Accordion",
-    "date": "May 3",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Introduction to Photopolymer Plate Making",
-    "date": "May 9",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Introduction to Photopolymer Plate Making",
-    "date": "May 10",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Bookbinding: The Concertina",
-    "date": "May 16",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Bookbinding: The Concertina",
-    "date": "May 17",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Introduction to Foil Stamping",
-    "date": "May 23",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Introduction to Foil Stamping",
-    "date": "May 24",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Bookbinding: The Japanese Stab Binding",
-    "date": "Jun 6",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Center for Book Arts",
-    "event": "Bookbinding: The Japanese Stab Binding",
-    "date": "Jun 7",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Wet Plate Collodion",
-    "date": "Jan 17",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Wet Plate Collodion",
-    "date": "Jan 18",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Darkroom Chemistry: The Basics",
-    "date": "Jan 24",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Darkroom Chemistry: The Basics",
-    "date": "Jan 25",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Cyanotype Printing",
-    "date": "Feb 7",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Cyanotype Printing",
-    "date": "Feb 8",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Platinum/Palladium Printing",
-    "date": "Feb 14",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Platinum/Palladium Printing",
-    "date": "Feb 15",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "The Expanded Darkroom: Beyond Silver",
-    "date": "Feb 21",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "The Expanded Darkroom: Beyond Silver",
-    "date": "Feb 22",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Gum Bichromate",
-    "date": "Mar 7",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Gum Bichromate",
-    "date": "Mar 8",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Albumen Printing",
-    "date": "Mar 14",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Albumen Printing",
-    "date": "Mar 15",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Kallitype Printing",
-    "date": "Mar 21",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Kallitype Printing",
-    "date": "Mar 22",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Carbon Printing",
-    "date": "Apr 11",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Carbon Printing",
-    "date": "Apr 12",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Salt Printing",
-    "date": "Apr 18",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Salt Printing",
-    "date": "Apr 19",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Van Dyke Brown Printing",
-    "date": "Apr 25",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Van Dyke Brown Printing",
-    "date": "Apr 26",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Digital Negative Printing",
-    "date": "May 2",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Digital Negative Printing",
-    "date": "May 3",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Pinhole Photography",
-    "date": "May 9",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Pinhole Photography",
-    "date": "May 10",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Large Format Photography",
-    "date": "May 16",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Large Format Photography",
-    "date": "May 17",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Zine Making",
-    "date": "May 23",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Zine Making",
-    "date": "May 24",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Bookbinding",
-    "date": "Jun 6",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Bookbinding",
-    "date": "Jun 7",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Screen Printing",
-    "date": "Jun 13",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Penumbra Foundation",
-    "event": "Introduction to Screen Printing",
-    "date": "Jun 14",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Wheel Throwing: Beginner",
-    "date": "Jan 11",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Wheel Throwing: Intermediate",
-    "date": "Jan 11",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Handbuilding: Beginner",
-    "date": "Jan 11",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Handbuilding: Intermediate",
-    "date": "Jan 11",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Wheel Throwing: Beginner",
-    "date": "Jan 12",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Handbuilding: Beginner",
-    "date": "Jan 12",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Wheel Throwing: Intermediate",
-    "date": "Jan 13",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Handbuilding: Intermediate",
-    "date": "Jan 13",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Wheel Throwing: Beginner",
-    "date": "Jan 14",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Handbuilding: Beginner",
-    "date": "Jan 14",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Wheel Throwing: Intermediate",
-    "date": "Jan 15",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Handbuilding: Intermediate",
-    "date": "Jan 15",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Wheel Throwing: Beginner",
-    "date": "Jan 16",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Handbuilding: Beginner",
-    "date": "Jan 16",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Wheel Throwing: Intermediate",
-    "date": "Jan 16",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Handbuilding: Intermediate",
-    "date": "Jan 16",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Wheel Throwing: Beginner",
-    "date": "Jan 17",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Handbuilding: Beginner",
-    "date": "Jan 17",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Wheel Throwing: Intermediate",
-    "date": "Jan 17",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Handbuilding: Intermediate",
-    "date": "Jan 17",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Wheel Throwing: Beginner",
-    "date": "Jan 18",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Handbuilding: Beginner",
-    "date": "Jan 18",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Wheel Throwing: Intermediate",
-    "date": "Jan 18",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Handbuilding: Intermediate",
-    "date": "Jan 18",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Wheel Throwing: Beginner",
-    "date": "Jan 19",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Handbuilding: Beginner",
-    "date": "Jan 19",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Wheel Throwing: Intermediate",
-    "date": "Jan 20",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Handbuilding: Intermediate",
-    "date": "Jan 20",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Wheel Throwing: Beginner",
-    "date": "Jan 21",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Handbuilding: Beginner",
-    "date": "Jan 21",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Wheel Throwing: Intermediate",
-    "date": "Jan 22",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "BKLYN CLAY",
-    "event": "Handbuilding: Intermediate",
-    "date": "Jan 22",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Glass",
-    "event": "Intro to Glassblowing",
-    "date": "Nov 22",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Glass",
-    "event": "Glassblowing Open Studio",
-    "date": "Nov 22",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Glass",
-    "event": "Glassblowing Open Studio",
-    "date": "Nov 23",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Glass",
-    "event": "Glassblowing Open Studio",
-    "date": "Nov 24",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Glass",
-    "event": "Glassblowing Open Studio",
-    "date": "Nov 25",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Glass",
-    "event": "Glassblowing Open Studio",
-    "date": "Nov 26",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Glass",
-    "event": "Glassblowing Open Studio",
-    "date": "Nov 27",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Glass",
-    "event": "Glassblowing Open Studio",
-    "date": "Nov 28",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Glass",
-    "event": "Intro to Glassblowing",
-    "date": "Nov 28",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Glass",
-    "event": "Glassblowing Open Studio",
-    "date": "Nov 29",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Glass",
-    "event": "Intro to Glassblowing",
-    "date": "Nov 29",
-    "reason": "date not literally in source HTML",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Beginner's Knitting Workshop",
-    "date": "Jan 17",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Visible Mending Workshop",
-    "date": "Jan 18",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Introduction to Crochet Workshop",
-    "date": "Feb 7",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Embroidery Workshop",
-    "date": "Feb 8",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Punch Needle Workshop",
-    "date": "Feb 21",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Beginner's Knitting Workshop",
-    "date": "Feb 22",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Introduction to Crochet Workshop",
-    "date": "Mar 7",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Embroidery Workshop",
-    "date": "Mar 8",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Punch Needle Workshop",
-    "date": "Mar 21",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Visible Mending Workshop",
-    "date": "Mar 22",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Beginner's Knitting Workshop",
-    "date": "Apr 4",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Introduction to Crochet Workshop",
-    "date": "Apr 5",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Embroidery Workshop",
-    "date": "Apr 18",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Punch Needle Workshop",
-    "date": "Apr 19",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Visible Mending Workshop",
-    "date": "May 2",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Beginner's Knitting Workshop",
-    "date": "May 3",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Introduction to Crochet Workshop",
-    "date": "May 16",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Embroidery Workshop",
-    "date": "May 17",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Punch Needle Workshop",
-    "date": "May 30",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Visible Mending Workshop",
-    "date": "May 31",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Beginner's Knitting Workshop",
-    "date": "Jun 6",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Introduction to Crochet Workshop",
-    "date": "Jun 7",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Embroidery Workshop",
-    "date": "Jun 20",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Punch Needle Workshop",
-    "date": "Jun 21",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Visible Mending Workshop",
-    "date": "Jul 4",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Beginner's Knitting Workshop",
-    "date": "Jul 5",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Introduction to Crochet Workshop",
-    "date": "Jul 18",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Embroidery Workshop",
-    "date": "Jul 19",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Punch Needle Workshop",
-    "date": "Aug 1",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Visible Mending Workshop",
-    "date": "Aug 2",
-    "reason": "date is in the past",
-    "source": "llm"
-  },
-  {
-    "venue": "Brooklyn Craft Company",
-    "event": "Beginner's Knitting Workshop",
-    "date": "Aug 15",
-    "reason": "date is in the past",
-    "source": "llm"
+    "venue": "Joe's Pub",
+    "event": "Amber Iman's 2nd Annual Holiday Show",
+    "date": "Nov 30",
+    "reason": "duplicate of existing \"Amber Iman's 2nd Annual Holiday Show\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Joe's Pub",
+    "event": "Joe McGinty & The Loser’s Lounge: ABBA",
+    "date": "Dec 2",
+    "reason": "duplicate of existing \"Joe McGinty & The Loser’s Lounge: ABBA\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Joe's Pub",
+    "event": "Joe McGinty & The Loser’s Lounge: ABBA",
+    "date": "Dec 3",
+    "reason": "duplicate of existing \"Joe McGinty & The Loser’s Lounge: ABBA Partner Night\"",
+    "source": "json-ld"
   },
   {
     "venue": "National Sawdust",
-    "event": "LPR Presents: Rising Appalachia",
-    "date": "Nov 22",
-    "reason": "duplicate of existing \"Rising Appalachia\"",
+    "event": "Inside PROTOTYPE 2027—A Conversation with OperaWire",
+    "date": "Jan 12",
+    "reason": "date is in the past",
     "source": "json-ld"
   },
   {
@@ -2483,5 +278,1398 @@
     "date": "Dec 6",
     "reason": "duplicate of existing \"S. Carey w/ Hirshikesh Hirway\"",
     "source": "json-ld"
+  },
+  {
+    "venue": "National Sawdust",
+    "event": "Hildegard Commission Concert 2026",
+    "date": "Dec 10",
+    "reason": "duplicate of existing \"Hildegard Commission Concert\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "National Sawdust",
+    "event": "inti figgis-vizueta’s Music for Transitions with Andrew Yee and Rothko String Quartet",
+    "date": "Dec 11",
+    "reason": "duplicate of existing \"inti figgis-vizueta’s Music for Transitions with Andrew Yee and Rothko String Quartet\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "National Sawdust",
+    "event": "Caleb Wheeler Curtis & Jason Moran: \"Incantation\" Album Release Celebration",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Caleb Wheeler Curtis & Jason Moran: \"Incantation\" Album Release Celebration\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "National Sawdust",
+    "event": "Creatine Price Presents The Drag Messiah",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"The Drag Messiah\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "National Sawdust",
+    "event": "Creatine Price Presents The Drag Messiah",
+    "date": "Dec 14",
+    "reason": "duplicate of existing \"The Drag Messiah\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "National Sawdust",
+    "event": "National Sawdust Presents: Silkroad Up-Close",
+    "date": "Dec 16",
+    "reason": "duplicate of existing \"Silkroad Up-Close\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 6",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 6",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 6",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 7",
+    "reason": "title tokens missing from source",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 7",
+    "reason": "title tokens missing from source",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 7",
+    "reason": "title tokens missing from source",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 8",
+    "reason": "title tokens missing from source",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 8",
+    "reason": "title tokens missing from source",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 8",
+    "reason": "title tokens missing from source",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 9",
+    "reason": "title tokens missing from source",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 9",
+    "reason": "title tokens missing from source",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 9",
+    "reason": "title tokens missing from source",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 10",
+    "reason": "title tokens missing from source",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 10",
+    "reason": "title tokens missing from source",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 10",
+    "reason": "title tokens missing from source",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 11",
+    "reason": "title tokens missing from source",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 11",
+    "reason": "title tokens missing from source",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 11",
+    "reason": "title tokens missing from source",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 12",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 12",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 12",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 13",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 13",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 13",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 14",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 14",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 14",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 15",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 15",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Killer",
+    "date": "Dec 15",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Jan 17",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Jan 18",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Jan 19",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Jan 20",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Jan 21",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Jan 22",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Jan 23",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Jan 24",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Jan 25",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Jan 26",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Jan 27",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Jan 28",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Jan 29",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Jan 30",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Jan 31",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Feb 01",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Feb 02",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Feb 03",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Feb 04",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Feb 05",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Feb 06",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Feb 07",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Feb 08",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Feb 09",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Feb 10",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Feb 11",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Feb 12",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Feb 13",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Feb 14",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Feb 15",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Feb 16",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The Rite of Spring",
+    "date": "Feb 17",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "Jan 16",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "Jan 17",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "Feb 13",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "Feb 14",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "Mar 13",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "Mar 14",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "Apr 10",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "Apr 11",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "May 15",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "May 16",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "Jun 12",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "Jun 13",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "Jul 10",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "Jul 11",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "Aug 14",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "Aug 15",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "Sep 11",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "Sep 12",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "Oct 16",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "Oct 17",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "Nov 13",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "Nov 14",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "Dec 11",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Open Studio: Printmaking Workshop",
+    "date": "Dec 12",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Jan 9",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Jan 10",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Jan 16",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Jan 17",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Jan 23",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Jan 24",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Jan 30",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Jan 31",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Feb 6",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Feb 7",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Feb 13",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Feb 14",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Feb 20",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Feb 21",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Feb 27",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Feb 28",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Mar 6",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Mar 7",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Mar 13",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Mar 14",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Mar 20",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Mar 21",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Mar 27",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Mar 28",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Apr 3",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Apr 4",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Apr 10",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Intro to Wheel Throwing",
+    "date": "Apr 11",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Holiday Ornament Workshop",
+    "date": "Dec 6",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Holiday Ornament Workshop",
+    "date": "Dec 13",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Choplet Ceramic Studio",
+    "event": "Holiday Ornament Workshop",
+    "date": "Dec 20",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "BrickHouse Ceramic Art Center",
+    "event": "Winter Open House",
+    "date": "Jan 17",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BrickHouse Ceramic Art Center",
+    "event": "Valentine's Day Wheel Throwing Workshop",
+    "date": "Feb 14",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BrickHouse Ceramic Art Center",
+    "event": "Spring Fling: Handbuilding Workshop",
+    "date": "Mar 14",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BrickHouse Ceramic Art Center",
+    "event": "Glazing Techniques Workshop",
+    "date": "Apr 11",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BrickHouse Ceramic Art Center",
+    "event": "Summer Kick-off: Wheel Throwing Intensive",
+    "date": "May 16",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BrickHouse Ceramic Art Center",
+    "event": "Sculpture Fundamentals Workshop",
+    "date": "Jun 13",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BrickHouse Ceramic Art Center",
+    "event": "Raku Firing Demonstration",
+    "date": "Jul 11",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BrickHouse Ceramic Art Center",
+    "event": "Advanced Wheel Throwing Techniques",
+    "date": "Aug 15",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BrickHouse Ceramic Art Center",
+    "event": "Fall Harvest: Handbuilding Workshop",
+    "date": "Sep 12",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BrickHouse Ceramic Art Center",
+    "event": "Ceramic Surface Design Workshop",
+    "date": "Oct 10",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BrickHouse Ceramic Art Center",
+    "event": "Holiday Gifts: Wheel Throwing Workshop",
+    "date": "Nov 14",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "BrickHouse Ceramic Art Center",
+    "event": "Winter Wonderland: Handbuilding Workshop",
+    "date": "Dec 12",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Jan 10",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Jan 11",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Jan 17",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Jan 18",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Jan 24",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Jan 25",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Jan 31",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Feb 01",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Feb 07",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Feb 08",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Feb 14",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Feb 15",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Feb 21",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Feb 22",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Feb 28",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Mar 01",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Mar 07",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Mar 08",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Mar 14",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Mar 15",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Mar 21",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Mar 22",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Mar 28",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Mar 29",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Apr 04",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Apr 05",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Apr 11",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Apr 12",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Apr 18",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Apr 19",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Apr 25",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "Apr 26",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "May 02",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Woodworking: Stool Workshop",
+    "date": "May 03",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Jan 16",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Jan 17",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Jan 23",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Jan 24",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Jan 30",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Jan 31",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Feb 06",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Feb 07",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Feb 13",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Feb 14",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Feb 20",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Feb 21",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Feb 27",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Feb 28",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Mar 06",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Mar 07",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Mar 13",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Mar 14",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Mar 20",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Mar 21",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Mar 27",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Mar 28",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Apr 03",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Apr 04",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Apr 10",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Apr 11",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Apr 17",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Apr 18",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Apr 24",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Darkroom Printing Workshop",
+    "date": "Apr 25",
+    "reason": "date is in the past",
+    "source": "llm"
   }
 ]
