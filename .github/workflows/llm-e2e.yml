@@ -14,6 +14,7 @@ jobs:
       - uses: actions/setup-node@v5
         with: { node-version: "24", cache: "npm" }
       - run: npm ci
+      - run: npx playwright install --with-deps chromium
       - run: npx tsx scripts/tmp/llm-e2e.ts
         env:
           GH_MODELS_TOKEN: ${{ secrets.GITHUB_TOKEN }}
