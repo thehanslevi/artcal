@@ -38,7 +38,8 @@ function titleWords(title: string): string[] {
 
 /** Every place the event's date is written, in the ways venues write it. */
 export function datePositions(text: string, date: string, year: number, daysAway = -1): number[] {
-  const [mon, dayStr] = date.trim().split(/\s+/);
+  const [mon, dayStr, yearStr] = date.trim().split(/\s+/);
+  if (yearStr) year = Number(yearStr);
   const mi = MONTHS.indexOf((mon ?? "").toLowerCase().slice(0, 3));
   const d = Number(dayStr);
   if (mi < 0 || !d) return [];
@@ -64,7 +65,10 @@ export function datePositions(text: string, date: string, year: number, daysAway
 
 /** "/events/2026/11/10/…": a page address that carries the date itself. */
 function urlHasDate(url: string, date: string, year: number): boolean {
-  const [mon, dayStr] = date.trim().split(/\s+/);
+  const named = date.trim().split(/\s+/)[2];
+  if (named) year = Number(named);
+  const [mon, dayStr, yearStr] = date.trim().split(/\s+/);
+  if (yearStr) year = Number(yearStr);
   const mi = MONTHS.indexOf((mon ?? "").toLowerCase().slice(0, 3));
   const d = Number(dayStr);
   return mi >= 0 && new RegExp(`/${year}/0?${mi + 1}/0?${d}(?:/|$)`).test(url);

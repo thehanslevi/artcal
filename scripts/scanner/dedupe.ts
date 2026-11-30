@@ -31,7 +31,9 @@ export function canonicalDate(dateStr: string): string {
   const p = dateStr.trim().split(/\s+/);
   const mo = (p[0] ?? "").toLowerCase().slice(0, 3);
   const d = Number(p[1]);
-  return mo && !Number.isNaN(d) ? `${mo} ${d}` : dateStr.trim().toLowerCase();
+  // "Jan 23" and "Jan 23 2027" are different days; "Jan 23 2026" is "Jan 23".
+  const y = p[2] && p[2] !== "2026" ? ` ${p[2]}` : "";
+  return mo && !Number.isNaN(d) ? `${mo} ${d}${y}` : dateStr.trim().toLowerCase();
 }
 
 /**

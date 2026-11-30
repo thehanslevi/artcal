@@ -3,6 +3,8 @@ import type { CalEvent } from "../../src/types";
 import type { Candidate } from "./extract";
 import { callLlm, hasLlm, isQuotaExhausted } from "./llm";
 
+const THIS_YEAR = new Date().getFullYear();
+
 const SYSTEM_PROMPT = `You extract dated ARTS and CREATIVE-PRACTICE events from an email newsletter into strict JSON.
 
 This is a curated arts calendar. Extract ONLY events that are art or creative practice:
@@ -10,7 +12,7 @@ This is a curated arts calendar. Extract ONLY events that are art or creative pr
 - EXCLUDE — do NOT extract these even if dated: civic or community-service events, environmental / garden / tree / water stewardship, tree counts, recycling, volunteer days, nature walks, forest bathing, bird walks; sports and watch parties; markets, shopping, sales; food-only socials, picnics, pizza parties (unless it's a cooking CLASS); fundraisers/galas; fitness/wellness; tours; and general info sessions. When an event is not clearly arts or creative practice, OMIT it.
 
 Rules:
-- ONLY include events with a specific date in 2026 or 2027.
+- ONLY include events with a specific date in ${THIS_YEAR} or ${THIS_YEAR + 1}.
 - Date format: three-letter month + day, e.g. "Jul 26", "Nov 4".
 - Day format: three-letter weekday (Mon/Tue/Wed/Thu/Fri/Sat/Sun).
 - Times: 24-hour "HH:MM" or null.

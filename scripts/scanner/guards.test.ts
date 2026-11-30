@@ -58,3 +58,34 @@ test("children's and teens' programmes stay off", () => {
     assert.equal(r.reason, "children's programming", t);
   }
 });
+
+test("bar listings that aren't art, and tour stops out of town, don't pass", async () => {
+  const { ELSEWHERE_RE, NOT_ART_RE } = await import("./gates.ts");
+  for (const t of ["Closed for a Wedding!", "Karaoke", "Gourmet Cake Pop-Up with bakedbycaitlyn", "Sing-Along Wicked", "Killer Queen Open Hive Night"]) {
+    assert.ok(NOT_ART_RE.test(t), t);
+  }
+  for (const t of ["Deep Listening Lounge", "Synthesthesia", "Free Time Jazz Quintet", "Open VCR Night"]) {
+    assert.ok(!NOT_ART_RE.test(t), t);
+  }
+  assert.ok(ELSEWHERE_RE.test("Selected Shorts on Tour: Stissing Center, Pine Plains, New York"));
+  assert.ok(ELSEWHERE_RE.test("Stanley Museum of Art at the University of Iowa, Iowa City"));
+  assert.ok(ELSEWHERE_RE.test("Garner Performing Arts Center, Garner, NC"));
+  assert.ok(!ELSEWHERE_RE.test("DADA, Ridgewood"));
+  assert.ok(!ELSEWHERE_RE.test("Pioneer Works, 159 Pioneer St, Red Hook"));
+});
+
+test("a model's January listing read in late November is next January, not past", () => {
+  const page =
+    "<h1>Classes</h1><p>Our winter term of darkroom classes is open for registration. Members get a discount on every class listed below.</p>" +
+    "<li>Darkroom Basics — Saturday, January 23 — sign up</li><li>Film Developing — Sunday, February 7 — sign up</li>";
+  const run = makeGateRunner({ weeks: [] } as unknown as EventsData, "2026-11-30", 2026);
+  const event = {
+    day: "Sat", date: "Jan 23", event: "Darkroom Basics", where: "Gowanus Darkroom",
+    cost: "TBD", category: "making", flag: null, mode: "make", start: null, end: null,
+    note: null, url: null,
+  } as unknown as CalEvent;
+  const r = run({ event, sourceHtml: page, source: "llm" } as never);
+  assert.equal(r.reason, undefined);
+  assert.equal(r.pass, true);
+  assert.equal(event.date, "Jan 23 2027");
+});
