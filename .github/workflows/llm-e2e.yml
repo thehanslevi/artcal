@@ -8,7 +8,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-      models: read
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -17,5 +16,5 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: npx tsx scripts/tmp/llm-e2e.ts
         env:
-          GH_MODELS_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
         timeout-minutes: 15

@@ -3,34 +3,26 @@ import { GoogleGenerativeAI, SchemaType } from "@google/generative-ai";
 // Provider-agnostic LLM extraction with a no-pay bias.
 //
 // Free tiers, in preference order:
-//   0. GitHub Models (GH_MODELS_TOKEN = the workflow's own GITHUB_TOKEN with
-//      `permissions: models: read`) — no signup, no secret. Confirmed working
-//      2026-11-30. Free limits are per model per day, with a small per-request
-//      input cap, so the chain carries three models with separate quotas.
 //   1. Groq (GROQ_API_KEY) — OpenAI-compatible, thousands of req/day free
 //      (signup was blocked for this account in Nov 2026).
 //   2. Cerebras (CEREBRAS_API_KEY) — OpenAI-compatible, generous free tier.
 //   3. Any OpenAI-compatible endpoint (OPENAI_COMPAT_BASE_URL + _API_KEY) —
 //      e.g. OpenRouter free models, Together.
-//   4. Gemini (GOOGLE_API_KEY) — only ~20 req/day free, so it's last.
+//   4. Gemini (GOOGLE_API_KEY) — the one that works as of 2026-11-30. Free
+//      quota is per model per day, so the chain walks several current models
+//      and a 429 on one moves to the next. (GitHub Models was tried the same
+//      day: its endpoints answer 200 "OK" with no completion — retired.)
 //
 // On a 429/quota error we advance through the model list; once every model
 // is exhausted the run stops calling out (isQuotaExhausted() → true).
 
 interface ModelSpec {
-  provider: "github" | "groq" | "cerebras" | "openai-compat" | "gemini";
+  provider: "groq" | "cerebras" | "openai-compat" | "gemini";
   model: string;
 }
 
 function buildModelChain(): ModelSpec[] {
   const chain: ModelSpec[] = [];
-  if (process.env.GH_MODELS_TOKEN) {
-    chain.push(
-      { provider: "github", model: "openai/gpt-4.1-mini" },
-      { provider: "github", model: "openai/gpt-4o-mini" },
-      { provider: "github", model: "meta/Llama-3.3-70B-Instruct" },
-    );
-  }
   if (process.env.GROQ_API_KEY) {
     chain.push(
       { provider: "groq", model: "llama-3.3-70b-versatile" },
@@ -51,11 +43,15 @@ function buildModelChain(): ModelSpec[] {
   }
   if (process.env.GOOGLE_API_KEY) {
     chain.push(
-      // gemini-2.0-flash is retired (404 as of 2026-11-30). The -latest alias
-      // follows Google's current model, so it outlives the pinned names.
-      { provider: "gemini", model: "gemini-2.5-flash" },
-      { provider: "gemini", model: "gemini-flash-lite-latest" },
-      { provider: "gemini", model: "gemini-2.5-flash-lite" },
+      // Models this key listed for generateContent on 2026-11-30 (2.0-flash
+      // is retired: 404). Lite models first: cheapest, and enough for reading
+      // a listing. GEMINI_MODELS (comma-separated) overrides the list.
+      ...(process.env.GEMINI_MODELS ??
+        "gemini-flash-lite-latest,gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-2.5-flash-lite,gemini-2.5-flash,gemini-3.5-flash")
+        .split(",")
+        .map((m) => m.trim())
+        .filter(Boolean)
+        .map((model) => ({ provider: "gemini" as const, model })),
     );
   }
   return chain;
@@ -263,9 +259,7 @@ function dispatch(
     return callGemini(systemPrompt, userPrompt, spec.model, shape);
   }
   const [base, key] =
-    spec.provider === "github"
-      ? ["https://models.github.ai/inference", process.env.GH_MODELS_TOKEN!]
-      : spec.provider === "groq"
+    spec.provider === "groq"
       ? ["https://api.groq.com/openai/v1", process.env.GROQ_API_KEY!]
       : spec.provider === "cerebras"
         ? ["https://api.cerebras.ai/v1", process.env.CEREBRAS_API_KEY!]
