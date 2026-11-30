@@ -1,14 +1,9 @@
-import { listingTimes } from "../../src/lib/dates.ts";
+import { formatEventDate, listingTimes } from "../../src/lib/dates.ts";
 import { decodeHtmlEntities } from "../../src/lib/entities.ts";
 import { tidyTitle } from "../../src/lib/title.ts";
 import type { CalEvent } from "../../src/types";
 import { classifyEvent } from "./classify.ts";
 import type { Venue } from "./venues";
-
-const MONTH_NAMES = [
-  "Jan", "Feb", "Mar", "Apr", "May", "Jun",
-  "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
-];
 
 interface JsonLdEvent {
   "@type"?: string | string[];
@@ -126,7 +121,7 @@ function toCalEvent(
   if (start < today) return null;
 
   const day = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"][start.getDay()];
-  const date = `${MONTH_NAMES[s.mo]} ${s.d}`;
+  const date = formatEventDate(s.y, s.mo, s.d);
   const title = cleanTitle(raw.name, venue.name);
   const e = raw.endDate ? parseIsoToNY(raw.endDate) : null;
   // Only keep an end time if it's the same calendar day (no cross-midnight).

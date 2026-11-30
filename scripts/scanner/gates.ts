@@ -3,6 +3,7 @@ import type { Candidate } from "./extract";
 import { findDuplicateOf, canonicalDate } from "./dedupe";
 import { judgeListing } from "./listing-check";
 import { comparableTitle } from "../../src/lib/title";
+import { parseEventDate, resolveUpcomingDate } from "../../src/lib/dates";
 
 // Art Cal is an adults' making/witnessing calendar. Children's programming
 // (story times, "Art for Tots", toddler classes) is a whole separate world and
@@ -17,6 +18,17 @@ const KIDS_RE =
 // catch an in-person night like Wonderville's "FORT90 BROADCAST SYSTEM".
 const STREAMING_RE =
   /\b(livestream(ed|ing)?|streaming|webinar)\b|\((?:virtual|online|recorded|streaming[^)]*)\)|\bstand-?up special\b|watch party|\bon (netflix|hulu|hallmark|hbo|peacock|disney\+?)\b/i;
+
+// Things a venue lists that aren't art: the bar's karaoke and trivia, its
+// closures and private hires, a bakery pop-up, a sing-along to a cast album.
+// Wonderville and DADA post all of it beside their shows.
+export const NOT_ART_RE =
+  /\b(closed for|closed\b.*\b(wedding|private|holiday)|private (event|party|booking)|karaoke|trivia|bingo|sing-?along|happy hour|bake sale|cake pop|bakery|baked ?by|brunch|open hive|watch party|game night)\b/i;
+
+// A New York calendar. "Selected Shorts on Tour: … Pine Plains" and an Iowa
+// museum's show of a Brooklyn paper mill are elsewhere.
+export const ELSEWHERE_RE =
+  /\bon tour\b|\b(iowa|pine plains|purchase, ny|upstate)\b|,\s*(A[LKZR]|C[AOT]|DE|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHMV]|O[HKR]|PA|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY])\s*$/i;
 
 // The location itself is online — "Online", "Virtual", "Zoom".
 const ONLINE_WHERE_RE = /^\s*(online|virtual\b|zoom\b|livestream)/i;
@@ -58,11 +70,6 @@ const VALID_CATEGORIES = new Set<CalEvent["category"]>([
 ]);
 
 const VALID_MODES = new Set<CalEvent["mode"]>(["make", "witness"]);
-
-const MONTHS: Record<string, number> = {
-  Jan: 0, Feb: 1, Mar: 2, Apr: 3, May: 4, Jun: 5,
-  Jul: 6, Aug: 7, Sep: 8, Oct: 9, Nov: 10, Dec: 11,
-};
 
 const MONTH_ABBRS = [
   "jan", "feb", "mar", "apr", "may", "jun",
@@ -115,6 +122,10 @@ export function makeGateRunner(
     if (!event.where.trim()) return fail("empty venue");
 
     if (KIDS_RE.test(event.event)) return fail("children's programming");
+    if (NOT_ART_RE.test(event.event)) return fail("not an art event");
+    if (ELSEWHERE_RE.test(event.event) || ELSEWHERE_RE.test(event.where)) {
+      return fail("not in New York City");
+    }
     if (STREAMING_RE.test(event.event) || ONLINE_WHERE_RE.test(event.where)) {
       return fail("streaming / not in person");
     }
@@ -126,14 +137,19 @@ export function makeGateRunner(
       return fail(`invalid mode: ${event.mode}`);
     }
 
-    // Date parsing
-    const dateParts = event.date.trim().split(/\s+/);
-    const month = MONTHS[dateParts[0] ?? ""];
-    const day = Number(dateParts[1]);
-    if (month === undefined || Number.isNaN(day) || day < 1 || day > 31) {
-      return fail(`unparseable date: ${event.date}`);
-    }
-    const eventDate = new Date(year, month, day);
+    // Date parsing. Structured sources (iCal, JSON-LD, CMS) give a date with
+    // its year; a model's reading gives "Jan 23", which means the next Jan 23.
+    // Without that, every January listing read in December was "in the past".
+    const resolved =
+      ["llm", "email"].includes(candidate.source as string)
+        ? resolveUpcomingDate(event.date, today)
+        : event.date.trim();
+    const eventDate = resolved ? parseEventDate(resolved) : null;
+    if (!resolved || !eventDate) return fail(`unparseable date: ${event.date}`);
+    event.date = resolved;
+    const month = eventDate.getMonth();
+    const day = eventDate.getDate();
+    const year = eventDate.getFullYear();
     if (eventDate < today) return fail("date is in the past");
     const maxAhead = new Date(today);
     maxAhead.setMonth(maxAhead.getMonth() + 18);

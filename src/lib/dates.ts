@@ -15,7 +15,12 @@ const MONTHS: Record<string, number> = {
   Dec: 11,
 };
 
-const YEAR = 2026;
+/**
+ * events.json began in 2026 and stores dates as "Jul 5", with no year. A date
+ * in any other year carries it: "Jan 23 2027". Everything without one is 2026.
+ */
+export const BASE_YEAR = 2026;
+const YEAR = BASE_YEAR;
 const MS_PER_DAY = 1000 * 60 * 60 * 24;
 
 export function today(): Date {
@@ -30,8 +35,38 @@ export function parseEventDate(dateStr: string | null | undefined): Date | null 
   const m = MONTHS[parts[0] ?? ""];
   const d = Number(parts[1]);
   if (m === undefined || Number.isNaN(d)) return null;
-  return new Date(YEAR, m, d);
+  const y = parts[2] === undefined ? YEAR : Number(parts[2]);
+  if (!Number.isInteger(y) || y < 2000 || y > 2100) return null;
+  return new Date(y, m, d);
 }
+
+/** How events.json writes a day: "Jul 5" in 2026, "Jan 23 2027" otherwise. */
+export function formatEventDate(y: number, monthIndex: number, day: number): string {
+  const mon = MONTH_ABBR_LIST[monthIndex] ?? "";
+  return y === YEAR ? `${mon} ${day}` : `${mon} ${day} ${y}`;
+}
+
+/**
+ * A date read off a page without its year ("Jan 23") means its next
+ * occurrence: this year's, unless that has passed, then next year's.
+ * A date that already names its year is left alone.
+ */
+export function resolveUpcomingDate(dateStr: string, from: Date): string | null {
+  const parts = dateStr.trim().split(/\s+/);
+  const m = MONTHS[parts[0] ?? ""];
+  const d = Number(parts[1]);
+  if (m === undefined || !Number.isInteger(d) || d < 1 || d > 31) return null;
+  if (parts[2] !== undefined) return parseEventDate(dateStr) ? dateStr.trim() : null;
+  let y = from.getFullYear();
+  const startOfFrom = new Date(from.getFullYear(), from.getMonth(), from.getDate());
+  if (new Date(y, m, d) < startOfFrom) y += 1;
+  return formatEventDate(y, m, d);
+}
+
+const MONTH_ABBR_LIST = [
+  "Jan", "Feb", "Mar", "Apr", "May", "Jun",
+  "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
+];
 
 export function daysBetween(a: Date, b: Date): number {
   return Math.round((b.getTime() - a.getTime()) / MS_PER_DAY);
@@ -108,21 +143,35 @@ export function listingTimes(
   return { start, end };
 }
 
-// A week label like "Jul 6–12" or "Aug 24–30" or "Aug 10–23" or spans month like "Jul 27–Aug 2".
+// A week label like "Jul 6–12" or "Aug 24–30" or "Aug 10–23" or spans month
+// like "Jul 27–Aug 2". Outside 2026 it ends in its year: "Jan 4–10 2027"; a
+// week that crosses New Year names the year it ends in: "Dec 28–Jan 3 2027".
 export function parseWeekRange(
   label: string,
 ): { start: Date; end: Date } | null {
   const cleaned = label.replace("–", "-").replace("—", "-");
-  const m = cleaned.match(/^(\w{3})\s+(\d+)-(?:(\w{3})\s+)?(\d+)$/);
+  const m = cleaned.match(/^(\w{3})\s+(\d+)-(?:(\w{3})\s+)?(\d+)(?:\s+(\d{4}))?$/);
   if (!m) return null;
-  const [, m1, d1, m2, d2] = m;
+  const [, m1, d1, m2, d2, yy] = m;
   const startMonth = MONTHS[m1 ?? ""];
   const endMonth = m2 ? MONTHS[m2 ?? ""] : startMonth;
   if (startMonth === undefined || endMonth === undefined) return null;
+  const endYear = yy ? Number(yy) : YEAR;
+  const startYear = startMonth > endMonth ? endYear - 1 : endYear;
   return {
-    start: new Date(YEAR, startMonth, Number(d1)),
-    end: new Date(YEAR, endMonth, Number(d2)),
+    start: new Date(startYear, startMonth, Number(d1)),
+    end: new Date(endYear, endMonth, Number(d2)),
   };
+}
+
+/** The label parseWeekRange reads back. */
+export function formatWeekRange(start: Date, end: Date): string {
+  const a = MONTH_ABBR_LIST[start.getMonth()];
+  const b = MONTH_ABBR_LIST[end.getMonth()];
+  const span = a === b
+    ? `${a} ${start.getDate()}–${end.getDate()}`
+    : `${a} ${start.getDate()}–${b} ${end.getDate()}`;
+  return end.getFullYear() === YEAR ? span : `${span} ${end.getFullYear()}`;
 }
 
 export function isCurrentWeek(

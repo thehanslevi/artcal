@@ -77,7 +77,15 @@ A scheduled GitHub Action (`scripts/scan-events.ts`) sweeps the venue list in `s
 4. **Platform parsers:** server-rendered Squarespace event lists and WordPress "The Events Calendar" markup.
 5. **LLM extraction:** last resort for JS-rendered venues with no structured data.
 
-Every candidate passes gates (real future date present in source, title tokens present, valid category/mode) and a fuzzy dedupe check; dense performance runs collapse to one opening-night entry. An LLM reading also has to show the title and the date together on the page, and keeps its link only if that link is on the page it read. Anything in `scripts/scanner/removed-events.json` is rejected, so a listing taken down stays down.
+Every candidate passes gates (real future date present in source, title tokens present, valid category/mode, in NYC, an art event rather than a bar's karaoke or trivia night) and a fuzzy dedupe check; dense performance runs collapse to one opening-night entry. An LLM reading also has to show the title and the date together on the page, and keeps its link only if that link is on the page it read. Anything in `scripts/scanner/removed-events.json` is rejected, so a listing taken down stays down.
+
+### Balance
+
+No venue gets more than **2 shows and 2 classes in any week**, and the same class at the same venue appears once per **4 weeks** (the next one). The caps count what's already on the calendar, so they hold across weekly scans; earliest dates win. They live in `scripts/scanner/balance.ts`. After changing them, `npm run events:balance` applies them to what's stored (today onward only).
+
+### Dates and years
+
+Stored dates have no year when it's 2026 (`"Jul 5"`) and carry it otherwise (`"Jan 23 2027"`). Feeds and JSON-LD keep the year they publish; a model's reading of `"Jan 23"` means the next Jan 23.
 
 ### No-pay LLM setup
 
@@ -88,7 +96,7 @@ Step 5 uses whichever free API key is present, preferring the largest free tier.
 - `GOOGLE_API_KEY`: Gemini free tier (~20 requests/day; venues rotate across runs via `scan-state.json`).
 - `OPENAI_COMPAT_BASE_URL` + `OPENAI_COMPAT_API_KEY` (+ optional `OPENAI_COMPAT_MODEL`): any OpenAI-compatible endpoint (OpenRouter, Together, …).
 
-With no key set, steps 1–4 still run, so feed/JSON-LD/CMS venues keep updating for free.
+With no key set, steps 1–4 still run, so feed/JSON-LD/CMS venues keep updating for free — but that's only about a dozen venues, and the newsletter inbox needs the LLM too. A scan without a working key puts a warning on its Actions run. Cerebras's free tier began returning `402 Payment required` in Nov 2026; set Groq.
 
 ## Keeping it accurate
 
