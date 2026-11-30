@@ -89,16 +89,16 @@ Stored dates have no year when it's 2026 (`"Jul 5"`) and carry it otherwise (`"J
 
 ### No-pay LLM setup
 
-Step 5 needs nothing set up: the workflows call **GitHub Models** with the run's own `GITHUB_TOKEN` (`permissions: models: read`), so there's no signup and no secret. Its free tier caps requests per model per day and input per request, so the scanner falls through `gpt-4.1-mini` → `gpt-4o-mini` → `Llama-3.3-70B`, each with its own quota, then to any key below.
+Step 5 uses the free tier of whichever key is set, as GitHub Actions secrets. As of Nov 2026:
 
-Optional extra capacity, as GitHub Actions secrets:
-
-- `GOOGLE_API_KEY`: Gemini free tier (set; small daily quota).
-- `GROQ_API_KEY`: [Groq](https://console.groq.com) free tier (signup was blocked for this account in Nov 2026).
-- `CEREBRAS_API_KEY`: set, but its free tier has answered `402 Payment required` since about Nov 2026; the scanner now skips it at once instead of retrying.
+- `GOOGLE_API_KEY`: **Gemini — the one that works.** Free quota is per model per day, so the scanner walks several current models (`gemini-flash-lite-latest`, `3.5-flash-lite`, `3.1-flash-lite`, `2.5-flash-lite`, `2.5-flash`, `3.5-flash`) and moves on when one runs out. Set `GEMINI_MODELS` (comma-separated) to change the list when Google retires names.
+- `GROQ_API_KEY`: [Groq](https://console.groq.com) free tier. Signup was blocked for this account in Nov 2026.
+- `CEREBRAS_API_KEY`: set, but its free tier answers `402 Payment required`; the scanner skips it at once.
 - `OPENAI_COMPAT_BASE_URL` + `OPENAI_COMPAT_API_KEY` (+ optional `OPENAI_COMPAT_MODEL`): any OpenAI-compatible endpoint.
 
-With no provider answering, steps 1–4 still run — but that's only about a dozen venues, and the newsletter inbox needs the LLM too. Such a scan puts a warning on its Actions run.
+GitHub Models was tried too: by Nov 2026 it answers `200 OK` with no completion.
+
+With no provider answering, steps 1–4 still run — but that's only about a dozen venues, and the newsletter inbox needs the LLM too. Such a scan puts a warning on its Actions run, and each provider's error is logged with its status.
 
 ## Keeping it accurate
 
