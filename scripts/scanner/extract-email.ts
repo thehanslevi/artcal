@@ -104,7 +104,8 @@ export async function extractFromEmail(todayISO: string): Promise<EmailCandidate
   // Batch several newsletters into each LLM call. Free-tier request-per-minute
   // caps make one-call-per-email unreliable (rate-limited emails get skipped),
   // so a handful of calls is far more robust than 16.
-  const BATCH_SIZE = 3;
+  // Two 9k-character emails stay under GitHub Models' per-request input cap.
+  const BATCH_SIZE = 2;
   const PER_EMAIL_CHARS = 9000;
   const batches: (typeof messages)[] = [];
   for (let i = 0; i < messages.length; i += BATCH_SIZE) {

@@ -89,14 +89,16 @@ Stored dates have no year when it's 2026 (`"Jul 5"`) and carry it otherwise (`"J
 
 ### No-pay LLM setup
 
-Step 5 uses whichever free API key is present, preferring the largest free tier. Set **one** as a GitHub Actions secret:
+Step 5 needs nothing set up: the workflows call **GitHub Models** with the run's own `GITHUB_TOKEN` (`permissions: models: read`), so there's no signup and no secret. Its free tier caps requests per model per day and input per request, so the scanner falls through `gpt-4.1-mini` → `gpt-4o-mini` → `Llama-3.3-70B`, each with its own quota, then to any key below.
 
-- `GROQ_API_KEY`: [Groq](https://console.groq.com) free tier (thousands of requests/day; covers every LLM-needing venue each run). **Recommended.**
-- `CEREBRAS_API_KEY` (+ optional `CEREBRAS_MODEL`, default `llama-3.3-70b`): [Cerebras](https://cloud.cerebras.ai) free tier; a strong alternative if Groq signup is down.
-- `GOOGLE_API_KEY`: Gemini free tier (~20 requests/day; venues rotate across runs via `scan-state.json`).
-- `OPENAI_COMPAT_BASE_URL` + `OPENAI_COMPAT_API_KEY` (+ optional `OPENAI_COMPAT_MODEL`): any OpenAI-compatible endpoint (OpenRouter, Together, …).
+Optional extra capacity, as GitHub Actions secrets:
 
-With no key set, steps 1–4 still run, so feed/JSON-LD/CMS venues keep updating for free — but that's only about a dozen venues, and the newsletter inbox needs the LLM too. A scan without a working key puts a warning on its Actions run. Cerebras's free tier began returning `402 Payment required` in Nov 2026; set Groq.
+- `GOOGLE_API_KEY`: Gemini free tier (set; small daily quota).
+- `GROQ_API_KEY`: [Groq](https://console.groq.com) free tier (signup was blocked for this account in Nov 2026).
+- `CEREBRAS_API_KEY`: set, but its free tier has answered `402 Payment required` since about Nov 2026; the scanner now skips it at once instead of retrying.
+- `OPENAI_COMPAT_BASE_URL` + `OPENAI_COMPAT_API_KEY` (+ optional `OPENAI_COMPAT_MODEL`): any OpenAI-compatible endpoint.
+
+With no provider answering, steps 1–4 still run — but that's only about a dozen venues, and the newsletter inbox needs the LLM too. Such a scan puts a warning on its Actions run.
 
 ## Keeping it accurate
 

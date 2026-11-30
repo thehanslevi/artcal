@@ -28,7 +28,7 @@ async function main(): Promise<void> {
   // skipped. Say so loudly: this went unnoticed for weeks in Nov 2026.
   if (!hasLlm()) {
     console.warn(
-      "::warning::No LLM key set (GROQ_API_KEY recommended) — only venues with feeds/JSON-LD will be scanned; newsletters skipped.",
+      "::warning::No LLM provider configured (GH_MODELS_TOKEN comes free with the workflow) — only venues with feeds/JSON-LD will be scanned; newsletters skipped.",
     );
   }
 
@@ -178,7 +178,7 @@ async function main(): Promise<void> {
     // The run still commits what it found, but this shows on the Actions run
     // page instead of a quiet green check.
     console.log(
-      `::warning::LLM unavailable for part of this run — ${unread} of ${VENUES.length} venues read nothing and newsletters were skipped. Check the LLM key (GROQ_API_KEY).`,
+      `::warning::LLM unavailable for part of this run — ${unread} of ${VENUES.length} venues read nothing and newsletters were skipped. Check the provider errors above (GitHub Models daily quota, Gemini key).`,
     );
   }
 }

@@ -1,0 +1,20 @@
+name: LLM end-to-end check (temporary)
+on:
+  push:
+    branches: ["claude/magical-einstein-hix8hg"]
+    paths: [".github/workflows/llm-e2e.yml", "scripts/tmp/**"]
+jobs:
+  e2e:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      models: read
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: "24", cache: "npm" }
+      - run: npm ci
+      - run: npx tsx scripts/tmp/llm-e2e.ts
+        env:
+          GH_MODELS_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        timeout-minutes: 15
