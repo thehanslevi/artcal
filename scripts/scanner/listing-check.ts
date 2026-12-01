@@ -9,6 +9,7 @@
 // here is that the title and the date appear together, as a listing would show
 // them.
 import type { CalEvent } from "../../src/types";
+import { anyDatePositions } from "./page-text.ts";
 import { comparableTitle } from "../../src/lib/title";
 
 const MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
@@ -143,9 +144,21 @@ export function showsEvent(
   const words = titleWords(e.event);
   // An event page whose own address carries the date, and that names the event.
   if (opts.url && urlHasDate(opts.url, e.date, opts.year) && titleShare(words, text) >= 0.8) return true;
-  for (const at of datePositions(text, e.date, opts.year, opts.daysAway)) {
+  const mine = datePositions(text, e.date, opts.year, opts.daysAway);
+  for (const at of mine) {
     const near = text.slice(Math.max(0, at - NEAR), at + NEAR);
     if (titleShare(words, near) >= 0.6) return true;
+  }
+  // A calendar grouped by day: "Monday, December 1" once, then a dozen
+  // classes under it, most of them more than NEAR characters from the
+  // heading (BRIC's class calendar). The event counts when its title sits in
+  // that day's section: after this date and before the next date of any kind.
+  if (mine.length) {
+    const any = anyDatePositions(text);
+    for (const at of mine) {
+      const next = any.find((p) => p > at + 6) ?? Math.min(text.length, at + 8000);
+      if (next - at <= 8000 && titleShare(words, text.slice(at, next)) >= 0.8) return true;
+    }
   }
   return false;
 }

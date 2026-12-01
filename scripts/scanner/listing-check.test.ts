@@ -76,3 +76,12 @@ test("a masked title is found on a page that spells the word out", () => {
   assert.equal(judgeListing({ event: "N****Squad Live", date: "Nov 20" }, listing("NIGGASQUAD LIVE"), opts), "ok");
   assert.equal(judgeListing({ event: "Field N*****", date: "Nov 20" }, listing("Field Niggas"), opts), "ok");
 });
+
+test("a class listed under its day's heading counts, however long the day's list", async () => {
+  const { showsEvent } = await import("./listing-check.ts");
+  const filler = Array.from({ length: 40 }, (_, i) => `2:00 pm studio session number ${i} with notes about the class`).join(" ");
+  const text = `monday, december 1 ${filler} 6:00 pm lightroom essentials in-person tuesday, december 2 6:00 pm audio basics`;
+  assert.ok(showsEvent({ event: "Lightroom Essentials", date: "Dec 1" }, text, { year: 2026, daysAway: 0 }));
+  // Under the next day's heading, it isn't Dec 1's.
+  assert.ok(!showsEvent({ event: "Audio Basics", date: "Dec 1" }, text, { year: 2026, daysAway: 0 }));
+});

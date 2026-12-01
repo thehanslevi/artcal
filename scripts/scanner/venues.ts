@@ -1131,7 +1131,8 @@ export const VENUES: Venue[] = [
   },
   {
     name: "Nitehawk Cinema",
-    url: "https://nitehawkcinema.com/",
+    url: "https://nitehawkcinema.com/williamsburg/",
+    altSources: [{ url: "https://nitehawkcinema.com/prospectpark/" }],
     category: "film",
     defaultMode: "witness",
     whereTemplate: "Nitehawk Cinema",

@@ -140,6 +140,9 @@ async function fetchHtmlPlaywright(url: string): Promise<string | null> {
       /* fine if some XHRs never settle */
     });
     await page.waitForTimeout(1200);
+    // Widgets often load only once scrolled into view.
+    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight)).catch(() => {});
+    await page.waitForTimeout(1500);
     // Studios' class calendars often live in a booking widget's iframe
     // (Acuity, Sawyer, FareHarbor, Luma…), which page.content() leaves out.
     // Append each one's markup so the extractors and the model can read it.
