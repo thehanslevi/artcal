@@ -4,6 +4,7 @@ import { extractFromIcs } from "./extract-ics.ts";
 import { extractJsonLdEvents } from "./extract-jsonld.ts";
 import { extractPlatform } from "./extract-platform.ts";
 import { fetchHtml, type FetchStrategy } from "./fetchers.ts";
+import { countDates, excerptForModel, listingLinks, pageText } from "./page-text.ts";
 import { callLlm, hasLlm, isQuotaExhausted } from "./llm.ts";
 import type { Venue } from "./venues";
 
@@ -25,7 +26,7 @@ export interface Candidate {
   source: "json-ld" | "llm" | "ics";
 }
 
-const SYSTEM_PROMPT = `You extract dated cultural events from raw HTML into strict JSON.
+const SYSTEM_PROMPT = `You extract dated cultural events from a web page's text into strict JSON. Links appear as [address] right after their words; use an event's own link for its url.
 
 Rules:
 - ONLY include events with a specific date in ${THIS_YEAR} or ${THIS_YEAR + 1} (year inferred from context).
@@ -79,11 +80,12 @@ export async function extractFromVenue(
   // (JSON-LD / detail-crawl / platform parsers), no LLM/quota needed.
   const defaultStrategy: FetchStrategy =
     venue.defaultMode === "make" ? "playwright" : "static";
-  const primary = await tryUrl(
+  const primary = await tryWithFallbacks(
     venue.url,
     venue.fetch ?? defaultStrategy,
     venue,
     todayISO,
+    true,
   );
   if (primary.length > 0) return primary;
 
@@ -96,10 +98,44 @@ export async function extractFromVenue(
         venue,
         todayISO,
       );
-      if (results.length > 0) return results;
+      if (results.candidates.length > 0) return results.candidates;
     }
   }
 
+  return [];
+}
+
+/**
+ * A venue's page, and when it yields nothing, the two usual reasons why:
+ *   - it's built by JavaScript, so a plain fetch sees no dates: render it;
+ *   - it's the homepage, not the listings: follow its own "Calendar" /
+ *     "Events" / "Classes" link (one hop, at most two links).
+ * The model is only asked about pages that name dates, so these extra tries
+ * cost nothing on pages with nothing to read.
+ */
+async function tryWithFallbacks(
+  url: string,
+  strategy: FetchStrategy,
+  venue: Venue,
+  todayISO: string,
+  followLinks: boolean,
+): Promise<Candidate[]> {
+  const first = await tryUrl(url, strategy, venue, todayISO);
+  if (first.candidates.length > 0) return first.candidates;
+  let html = first.html;
+  if (strategy === "static" && (!html || countDates(pageText(html, url)) < 2)) {
+    console.log("   no dates in the plain page — rendering it");
+    const rendered = await tryUrl(url, "playwright", venue, todayISO);
+    if (rendered.candidates.length > 0) return rendered.candidates;
+    html = rendered.html ?? html;
+  }
+  if (followLinks && html) {
+    for (const link of listingLinks(html, url).slice(0, 2)) {
+      console.log(`   following ${link}`);
+      const found = await tryWithFallbacks(link, strategy, venue, todayISO, false);
+      if (found.length > 0) return found;
+    }
+  }
   return [];
 }
 
@@ -108,9 +144,18 @@ async function tryUrl(
   strategy: FetchStrategy,
   venue: Venue,
   todayISO: string,
-): Promise<Candidate[]> {
+): Promise<{ candidates: Candidate[]; html: string | null }> {
   const html = await fetchHtml(url, strategy);
-  if (!html) return [];
+  if (!html) return { candidates: [], html: null };
+  return { candidates: await candidatesFrom(html, url, venue, todayISO), html };
+}
+
+async function candidatesFrom(
+  html: string,
+  url: string,
+  venue: Venue,
+  todayISO: string,
+): Promise<Candidate[]> {
 
   // First pass: try JSON-LD structured data (free, deterministic)
   const jsonLd = extractJsonLdEvents(html, venue, todayISO);
@@ -150,22 +195,31 @@ async function tryUrl(
     return [];
   }
 
+  // The page's readable text with link addresses, not raw markup (see
+  // page-text.ts). No dates in it means nothing to extract: skip the call.
+  const text = pageText(html, url);
+  if (countDates(text) === 0) {
+    console.log(`   no dates on ${url} — not asking the model`);
+    return [];
+  }
+
   const userPrompt = `Venue: ${venue.name}
 Venue location string: ${venue.whereTemplate}
 Venue's default category: ${venue.category}
 Venue's default mode: ${venue.defaultMode}
 Today's date (skip anything before): ${todayISO}
+Page: ${url}
 
-HTML (truncated to 14k chars):
-${html.slice(0, 14000)}`;
+Page text (links shown as [address]):
+${excerptForModel(text, 30000)}`;
 
   // Small delay to be gentle on per-minute rate limits when the scanner
   // is looping through many venues in a row.
   llmAttempts.push(venue.name);
   await new Promise((r) => setTimeout(r, 1500));
-  const text = await callLlm(SYSTEM_PROMPT, userPrompt);
-  if (text === null) return [];
-  const parsed = safeParse(text);
+  const reply = await callLlm(SYSTEM_PROMPT, userPrompt);
+  if (reply === null) return [];
+  const parsed = safeParse(reply);
   if (!parsed?.events) return [];
 
   const candidates: Candidate[] = [];
