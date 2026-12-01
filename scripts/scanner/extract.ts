@@ -369,7 +369,7 @@ function decodeEntities(s: string): string {
   return decodeHtmlEntities(known).replace(/\s+/g, " ").trim();
 }
 
-function normalizeTime(t: string | null): string | null {
+export function normalizeTime(t: string | null): string | null {
   if (!t) return null;
   const s = t.trim().toLowerCase();
   // Already HH:MM
