@@ -105,3 +105,14 @@ test("markets, sales, registration dates, online sessions and youth classes don'
     assert.equal(run({ event, sourceHtml: page, source: "llm" } as never).pass, false, title);
   }
 });
+
+test("a calendar's events in other cities and recovery meetings don't pass; London theatre on screen does", async () => {
+  const { ELSEWHERE_RE, NOT_ART_RE } = await import("./gates.ts");
+  assert.ok(ELSEWHERE_RE.test("Art Basel Miami"));
+  assert.ok(ELSEWHERE_RE.test("NeurIPS Sydney"));
+  assert.ok(ELSEWHERE_RE.test("Reading in Los Angeles"));
+  assert.ok(!ELSEWHERE_RE.test("London's West End: Giant - The Play"));
+  assert.ok(!ELSEWHERE_RE.test("Paris, Texas"));
+  assert.ok(NOT_ART_RE.test("AA"));
+  assert.ok(!NOT_ART_RE.test("AA Bronson in conversation"));
+});

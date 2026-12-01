@@ -23,12 +23,12 @@ const STREAMING_RE =
 // closures and private hires, a bakery pop-up, a sing-along to a cast album.
 // Wonderville and DADA post all of it beside their shows.
 export const NOT_ART_RE =
-  /\b(closed for|closed\b.*\b(wedding|private|holiday)|private (event|party|booking)|karaoke|trivia|bingo|sing-?along|happy hour|bake sale|cake pop|bakery|baked ?by|brunch|open hive|watch party|game night|holiday (sale|market)|(art|craft|holiday|makers?|flea|vintage|annual) market|pottery sale|(pre-?|public |early )?registration( opens| deadline)?|info(rmation)? session)\b/i;
+  /\b(closed for|closed\b.*\b(wedding|private|holiday)|private (event|party|booking)|karaoke|trivia|bingo|sing-?along|happy hour|bake sale|cake pop|bakery|baked ?by|brunch|open hive|watch party|game night|holiday (sale|market)|(art|craft|holiday|makers?|flea|vintage|annual) market|pottery sale|(pre-?|public |early )?registration( opens| deadline)?|info(rmation)? session|alcoholics anonymous|12[- ]step|recovery meeting|^aa$)\b/i;
 
 // A New York calendar. "Selected Shorts on Tour: … Pine Plains" and an Iowa
 // museum's show of a Brooklyn paper mill are elsewhere.
 export const ELSEWHERE_RE =
-  /\bon tour\b|\b(iowa|pine plains|purchase, ny|upstate)\b|,\s*(A[LKZR]|C[AOT]|DE|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHMV]|O[HKR]|PA|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY])\s*$/i;
+  /\b(in|at) (miami|sydney|london|paris|berlin|los angeles|san francisco|chicago|tokyo|toronto|philadelphia|boston|mexico city)\b|\b(miami|sydney|basel|berlin|tokyo|toronto)\s*$|\bon tour\b|\b(iowa|pine plains|purchase, ny|upstate)\b|,\s*(A[LKZR]|C[AOT]|DE|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHMV]|O[HKR]|PA|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY])\s*$/i;
 
 // The location itself is online — "Online", "Virtual", "Zoom".
 const ONLINE_WHERE_RE = /^\s*(online|virtual\b|zoom\b|livestream)/i;

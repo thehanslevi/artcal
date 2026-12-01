@@ -5,6 +5,7 @@ import { extractJsonLdEvents } from "./extract-jsonld.ts";
 import { extractPlatform } from "./extract-platform.ts";
 import { fetchHtml, type FetchStrategy } from "./fetchers.ts";
 import { countDates, excerptForModel, feedLinks, listingLinks, pageText } from "./page-text.ts";
+import { storeListingHtml } from "./store-json.ts";
 import { callLlm, hasLlm, isQuotaExhausted } from "./llm.ts";
 import type { Venue } from "./venues";
 
@@ -123,6 +124,14 @@ async function tryWithFallbacks(
   const first = await tryUrl(url, strategy, venue, todayISO);
   if (first.candidates.length > 0) return first.candidates;
   let html = first.html;
+  // The other way round: a browser can trip a shop's "verify you're human"
+  // wall (Shopify) that a plain request passes.
+  if (strategy === "playwright" && (!html || pageText(html, url).length < 400)) {
+    console.log("   the rendered page is nearly empty — trying a plain fetch");
+    const plain = await tryUrl(url, "static", venue, todayISO);
+    if (plain.candidates.length > 0) return plain.candidates;
+    if (plain.html && pageText(plain.html, url).length > (html ? pageText(html, url).length : 0)) html = plain.html;
+  }
   if (strategy === "static" && (!html || countDates(pageText(html, url)) < 2)) {
     console.log("   no dates in the plain page — rendering it");
     const rendered = await tryUrl(url, "playwright", venue, todayISO);
@@ -151,12 +160,12 @@ async function tryUrl(
 }
 
 async function candidatesFrom(
-  html: string,
+  pageHtml: string,
   url: string,
   venue: Venue,
   todayISO: string,
 ): Promise<Candidate[]> {
-
+  let html = pageHtml;
   // First pass: try JSON-LD structured data (free, deterministic)
   const jsonLd = extractJsonLdEvents(html, venue, todayISO);
   if (jsonLd.length > 0) {
@@ -211,7 +220,16 @@ async function candidatesFrom(
 
   // The page's readable text with link addresses, not raw markup (see
   // page-text.ts). No dates in it means nothing to extract: skip the call.
-  const text = pageText(html, url);
+  let text = pageText(html, url);
+  if (countDates(text) === 0) {
+    // A Shopify or Squarespace class shop: the dates are in its product data.
+    const store = await storeListingHtml(html, url);
+    if (store && countDates(pageText(store, url)) > 0) {
+      console.log(`   read the shop's product data for ${url}`);
+      html = store;
+      text = pageText(store, url);
+    }
+  }
   if (countDates(text) === 0) {
     console.log(`   no dates on ${url} (${text.length} chars of text) — not asking the model`);
     return [];

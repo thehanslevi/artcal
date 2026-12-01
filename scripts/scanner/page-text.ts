@@ -57,6 +57,11 @@ const DATE_RE = new RegExp(
   "gi",
 );
 
+/** Where each date in the text starts. */
+export function anyDatePositions(text: string): number[] {
+  return [...text.matchAll(DATE_RE)].map((m) => m.index ?? 0);
+}
+
 /** How many dates a page's text names: none means there's nothing to read. */
 export function countDates(text: string): number {
   return (text.match(DATE_RE) ?? []).length;
