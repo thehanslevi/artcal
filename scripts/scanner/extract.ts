@@ -7,6 +7,8 @@ import { fetchHtml, type FetchStrategy } from "./fetchers.ts";
 import { callLlm, hasLlm, isQuotaExhausted } from "./llm.ts";
 import type { Venue } from "./venues";
 
+const THIS_YEAR = new Date().getFullYear();
+
 export { isQuotaExhausted } from "./llm.ts";
 
 // Venues that spent an LLM call this run — scan-events.ts persists this so
@@ -26,7 +28,7 @@ export interface Candidate {
 const SYSTEM_PROMPT = `You extract dated cultural events from raw HTML into strict JSON.
 
 Rules:
-- ONLY include events with a specific date in 2026 or 2027 (year inferred from context).
+- ONLY include events with a specific date in ${THIS_YEAR} or ${THIS_YEAR + 1} (year inferred from context).
 - Date format: three-letter month + day, e.g. "Jul 26", "Nov 4".
 - Day format: three-letter weekday matching the date (Mon/Tue/Wed/Thu/Fri/Sat/Sun).
 - Times: 24-hour "HH:MM" strings, or null if not stated.

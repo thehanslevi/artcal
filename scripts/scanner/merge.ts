@@ -5,7 +5,12 @@ import { cleanText } from "../../src/lib/entities";
 import { parseVenue, stripVenuePrefix } from "../../src/lib/venue";
 import { seriesPrefixes, tidyTitle } from "../../src/lib/title";
 import { isPublicNote } from "../../src/lib/notes";
-import { saysMidnight } from "../../src/lib/dates";
+import {
+  formatWeekRange,
+  parseEventDate as parseStoredDate,
+  parseWeekRange as parseStoredWeek,
+  saysMidnight,
+} from "../../src/lib/dates";
 
 /**
  * Opaque and permanent. Never derive a uid from date, title, or venue: the
@@ -16,36 +21,15 @@ function newUid(): string {
   return "e_" + randomBytes(6).toString("hex");
 }
 
-const MONTHS: Record<string, number> = {
-  Jan: 0, Feb: 1, Mar: 2, Apr: 3, May: 4, Jun: 5,
-  Jul: 6, Aug: 7, Sep: 8, Oct: 9, Nov: 10, Dec: 11,
-};
-
-const MONTH_NAMES = [
-  "Jan", "Feb", "Mar", "Apr", "May", "Jun",
-  "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
-];
-
-function parseEventDate(dateStr: string, year: number): Date | null {
-  const parts = dateStr.trim().split(/\s+/);
-  const m = MONTHS[parts[0] ?? ""];
-  const d = Number(parts[1]);
-  if (m === undefined || Number.isNaN(d)) return null;
-  return new Date(year, m, d);
+// Stored dates carry their year when it isn't 2026 ("Jan 23 2027"), and so do
+// week labels; the shared readers in src/lib/dates.ts handle both. The year
+// argument is kept for callers but no longer decides anything.
+function parseEventDate(dateStr: string, _year: number): Date | null {
+  return parseStoredDate(dateStr);
 }
 
-function parseWeekRange(label: string, year: number): { start: Date; end: Date } | null {
-  const cleaned = label.replace("–", "-").replace("—", "-");
-  const m = cleaned.match(/^(\w{3})\s+(\d+)-(?:(\w{3})\s+)?(\d+)$/);
-  if (!m) return null;
-  const [, m1, d1, m2, d2] = m;
-  const startMonth = MONTHS[m1 ?? ""];
-  const endMonth = m2 ? MONTHS[m2 ?? ""] : startMonth;
-  if (startMonth === undefined || endMonth === undefined) return null;
-  return {
-    start: new Date(year, startMonth, Number(d1)),
-    end: new Date(year, endMonth, Number(d2)),
-  };
+function parseWeekRange(label: string, _year: number): { start: Date; end: Date } | null {
+  return parseStoredWeek(label);
 }
 
 function weekLabelFor(date: Date): string {
@@ -55,12 +39,7 @@ function weekLabelFor(date: Date): string {
   start.setDate(date.getDate() - dow);
   const end = new Date(start);
   end.setDate(start.getDate() + 6);
-  const startMonth = MONTH_NAMES[start.getMonth()];
-  const endMonth = MONTH_NAMES[end.getMonth()];
-  if (start.getMonth() === end.getMonth()) {
-    return `${startMonth} ${start.getDate()}–${end.getDate()}`;
-  }
-  return `${startMonth} ${start.getDate()}–${endMonth} ${end.getDate()}`;
+  return formatWeekRange(start, end);
 }
 
 export interface MergeResult {

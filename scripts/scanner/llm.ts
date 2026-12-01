@@ -3,11 +3,15 @@ import { GoogleGenerativeAI, SchemaType } from "@google/generative-ai";
 // Provider-agnostic LLM extraction with a no-pay bias.
 //
 // Free tiers, in preference order:
-//   1. Groq (GROQ_API_KEY) — OpenAI-compatible, thousands of req/day free.
+//   1. Groq (GROQ_API_KEY) — OpenAI-compatible, thousands of req/day free
+//      (signup was blocked for this account in Nov 2026).
 //   2. Cerebras (CEREBRAS_API_KEY) — OpenAI-compatible, generous free tier.
 //   3. Any OpenAI-compatible endpoint (OPENAI_COMPAT_BASE_URL + _API_KEY) —
 //      e.g. OpenRouter free models, Together.
-//   4. Gemini (GOOGLE_API_KEY) — only ~20 req/day free, so it's last.
+//   4. Gemini (GOOGLE_API_KEY) — the one that works as of 2026-11-30. Free
+//      quota is per model per day, so the chain walks several current models
+//      and a 429 on one moves to the next. (GitHub Models was tried the same
+//      day: its endpoints answer 200 "OK" with no completion — retired.)
 //
 // On a 429/quota error we advance through the model list; once every model
 // is exhausted the run stops calling out (isQuotaExhausted() → true).
@@ -39,9 +43,15 @@ function buildModelChain(): ModelSpec[] {
   }
   if (process.env.GOOGLE_API_KEY) {
     chain.push(
-      { provider: "gemini", model: "gemini-2.5-flash" },
-      { provider: "gemini", model: "gemini-2.5-flash-lite" },
-      { provider: "gemini", model: "gemini-2.0-flash" },
+      // Models this key listed for generateContent on 2026-11-30 (2.0-flash
+      // is retired: 404). Lite models first: cheapest, and enough for reading
+      // a listing. GEMINI_MODELS (comma-separated) overrides the list.
+      ...(process.env.GEMINI_MODELS ??
+        "gemini-flash-lite-latest,gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-2.5-flash-lite,gemini-2.5-flash,gemini-3.5-flash")
+        .split(",")
+        .map((m) => m.trim())
+        .filter(Boolean)
+        .map((model) => ({ provider: "gemini" as const, model })),
     );
   }
   return chain;
@@ -303,6 +313,25 @@ export async function callLlm(
     } catch (err) {
       const msg = err instanceof Error ? err.message : String(err);
 
+      // This one page or newsletter is bigger than the model takes in one
+      // request. Skip it; the provider is fine for everything else.
+      if (/\b413\b|tokens_limit_reached|request body too large|too many tokens in request/i.test(msg)) {
+        console.warn(`   ${spec.provider}:${spec.model} input too large — skipping this one (${msg.slice(0, 160)})`);
+        return null;
+      }
+
+      // No access (bad key, unpaid plan: Cerebras answered 402 for weeks) or
+      // the day's quota is spent: waiting won't help, so move on now instead
+      // of backing off and retrying.
+      if (/^(401|402|403)\b/.test(msg) || /per 86400s|per day|daily/i.test(msg)) {
+        console.warn(
+          `   ${spec.provider}:${spec.model} unavailable for this run (${msg.slice(0, 240)})` +
+            (idx + 1 < CHAIN.length ? ` — trying ${CHAIN[idx + 1]!.provider}:${CHAIN[idx + 1]!.model}` : ""),
+        );
+        idx += 1;
+        continue;
+      }
+
       // Rate limit on a hosted (non-Gemini) provider is temporary. Wait long
       // enough for the window to clear (a full minute for a TPM cap), retry
       // the same provider once, then skip this venue but keep the provider.
@@ -331,7 +360,7 @@ export async function callLlm(
       // either way, advance to the next model in the chain.
       if (idx + 1 < CHAIN.length) {
         console.warn(
-          `   ${spec.provider}:${spec.model} unavailable (${msg.slice(0, 80)}) — trying ${CHAIN[idx + 1]!.provider}`,
+          `   ${spec.provider}:${spec.model} unavailable (${msg.slice(0, 240)}) — trying ${CHAIN[idx + 1]!.provider}:${CHAIN[idx + 1]!.model}`,
         );
       } else {
         console.warn(`   all LLM providers exhausted — LLM disabled for rest of run`);
