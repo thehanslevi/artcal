@@ -924,6 +924,7 @@ export const VENUES: Venue[] = [
   {
     name: "LiveCode.NYC",
     url: "https://livecode.nyc/events.html",
+    icsUrl: "https://livecode.nyc/calendar.ics",
     category: "tech",
     defaultMode: "make",
     whereTemplate: "LiveCode.NYC",
