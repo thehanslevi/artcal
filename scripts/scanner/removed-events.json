@@ -998,5 +998,25 @@
     "uid": "e_a15ef58cd5b1",
     "why": "Brooklyn Shoe Space is off the event calendar (2026-11-30): its repeating shoe classes were the largest source of things to make. Still in the Directory.",
     "removedOn": "2026-11-30"
+  },
+  {
+    "day": "Fri",
+    "date": "Dec 18",
+    "event": "Nuyorican Poetry Slam",
+    "where": "Bronx Music Hall",
+    "cost": "TBD",
+    "category": "literature",
+    "flag": null,
+    "mode": "witness",
+    "start": "20:00",
+    "end": null,
+    "note": null,
+    "url": "https://www.nuyorican.org/events",
+    "venue": "Bronx Music Hall",
+    "neighborhood": null,
+    "address": null,
+    "uid": "e_08fc086951d3",
+    "why": "Its page was gone on 2 checks in a row (last 2026-12-01)",
+    "removedOn": "2026-12-01"
   }
 ]
