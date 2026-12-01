@@ -14,8 +14,6 @@ jobs:
         with: { node-version: "24", cache: "npm" }
       - run: npm ci
       - run: npx playwright install --with-deps chromium
-      - run: npx tsx scripts/tmp/diag-venues.ts
-        timeout-minutes: 40
       - run: npx tsx scripts/tmp/rerun-empty.ts
         env:
           GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}

@@ -35,3 +35,27 @@ test("a homepage's own Calendar / Classes links are found; shop and past pages a
   assert.deepEqual(links.slice(0, 2).sort(), ["https://example.org/calendar", "https://example.org/classes-workshops"]);
   assert.ok(!links.some((l) => /\/shop$|\/past$|other\.org/.test(l)));
 });
+
+test("short numeric dates count; prices, decimals and versions mostly don't", () => {
+  assert.equal(countDates("upcoming: 4/19 contact improv · 11.25 dance practice"), 2);
+  assert.equal(countDates("$12.50 · 3.14159 · 45% off"), 0);
+});
+
+test("a studio's schedule on its booking platform and its subdomain shop are listing links", () => {
+  const html = `<a href="https://sutrapro.com/modega">Schedule</a>
+    <a href="https://shop.example.org/collections/workshops">Workshops</a>
+    <a href="https://sutrapro.com/gift-cards">Gift cards</a>`;
+  const links = listingLinks(html, "https://example.org/");
+  assert.ok(links.includes("https://sutrapro.com/modega"));
+  assert.ok(links.includes("https://shop.example.org/collections/workshops"));
+  assert.ok(!links.some((l) => /gift/.test(l)));
+});
+
+test("calendar feeds a page links to are found", async () => {
+  const { feedLinks } = await import("./page-text.ts");
+  const html = `<a href="/calendar.ics">Add</a> <a href="webcal://livecode.nyc/calendar.ics">Sub</a>
+    <a href="https://www.google.com/calendar/ical/abc%40group.calendar.google.com/public/basic.ics">G</a>`;
+  const feeds = feedLinks(html, "https://livecode.nyc/events.html");
+  assert.ok(feeds.includes("https://livecode.nyc/calendar.ics"));
+  assert.ok(feeds.some((f) => f.startsWith("https://www.google.com/calendar/ical/")));
+});

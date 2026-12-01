@@ -720,13 +720,6 @@ export const VENUES: Venue[] = [
     whereTemplate: "Gotham Writers Workshop, 555 8th Ave, Midtown",
   },
   {
-    name: "NY Writers Coalition",
-    url: "https://nywriterscoalition.org/",
-    category: "literature",
-    defaultMode: "make",
-    whereTemplate: "NY Writers Coalition (workshops citywide)",
-  },
-  {
     name: "Bluestockings Cooperative",
     url: "https://bluestockings.com/events",
     category: "literature",
@@ -863,13 +856,6 @@ export const VENUES: Venue[] = [
     category: "sound",
     defaultMode: "make",
     whereTemplate: "Creative Music Studio at Ibeam, 168 7th St, Gowanus",
-  },
-  {
-    name: "BKC",
-    url: "https://www.wearebkc.com/nyc-photography-classes",
-    category: "making",
-    defaultMode: "make",
-    whereTemplate: "BKC, Bushwick, Brooklyn",
   },
   {
     name: "BRIC",
@@ -1192,14 +1178,6 @@ export const VENUES: Venue[] = [
     notes: "From Spaces; unprobed as of 2026-11-30.",
   },
   {
-    name: "Ridgewood Commons (formerly Woodbine)",
-    url: "https://ridgewoodcommons.org/",
-    category: "community",
-    defaultMode: "witness",
-    whereTemplate: "Ridgewood Commons (formerly Woodbine)",
-    notes: "From Spaces; unprobed as of 2026-11-30.",
-  },
-  {
     name: "Brooklyn Peace Center",
     url: "https://brooklynpeace.center/",
     category: "community",
@@ -1233,7 +1211,7 @@ export const VENUES: Venue[] = [
   },
   {
     name: "Mobile Print Power",
-    url: "https://mobileprintpower.com/workshops.php",
+    url: "https://mobileprintpower.com/",
     category: "making",
     defaultMode: "make",
     whereTemplate: "Mobile Print Power, Corona",
@@ -1423,4 +1401,5 @@ export const VENUES: Venue[] = [
     whereTemplate: "Dance Practice NYC",
     notes: "From newsletter; unprobed as of 2026-11-30.",
   },
+  // Taken off 2026-12-01, sites gone: BKC — site expired ("Website Expired") on 2026-12-01; NY Writers Coalition — nywriterscoalition.org no longer resolves (2026-12-01); Ridgewood Commons (formerly Woodbine) — ridgewoodcommons.org no longer resolves (2026-12-01).
 ];

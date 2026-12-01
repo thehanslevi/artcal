@@ -65,8 +65,8 @@ export interface RenderedPage {
 
 // Booking widgets that render inside an iframe. Their text belongs to the page
 // a visitor is reading, so it's read along with it.
-const BOOKING_FRAME_RE =
-  /acuityscheduling|fareharbor|hisawyer|mindbodyonline|healcode|momence/i;
+export const BOOKING_FRAME_RE =
+  /acuityscheduling|fareharbor|hisawyer|mindbodyonline|healcode|momence|luma\.com|lu\.ma|sutrapro|eventbrite|tockify|withfriends|dice\.fm|calendar\.google|google\.com\/calendar|bookeo|punchpass|arketa|vagaro|wellnessliving|marianatek|simplybook|setmore|squareup|square\.site|ticketleap|showclix|ovationtix|humanitix|pools\.events|meetup\.com/i;
 
 /**
  * Render a page for reading rather than parsing: the standing-offerings pass
@@ -140,7 +140,17 @@ async function fetchHtmlPlaywright(url: string): Promise<string | null> {
       /* fine if some XHRs never settle */
     });
     await page.waitForTimeout(1200);
-    return await page.content();
+    // Studios' class calendars often live in a booking widget's iframe
+    // (Acuity, Sawyer, FareHarbor, Luma…), which page.content() leaves out.
+    // Append each one's markup so the extractors and the model can read it.
+    let html = await page.content();
+    for (const frame of page.frames()) {
+      if (frame === page.mainFrame() || !BOOKING_FRAME_RE.test(frame.url())) continue;
+      await frame.waitForLoadState("domcontentloaded", { timeout: 8000 }).catch(() => {});
+      const inner = await frame.content().catch(() => "");
+      if (inner) html += `\n<!-- frame: ${frame.url()} -->\n<section data-frame="${frame.url()}">${inner}</section>`;
+    }
+    return html;
   } catch (err) {
     console.error(
       `   Playwright fetch failed: ${err instanceof Error ? err.message : String(err)}`,

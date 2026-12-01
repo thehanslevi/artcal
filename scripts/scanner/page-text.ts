@@ -11,7 +11,7 @@ import { decodeHtmlEntities } from "../../src/lib/entities.ts";
 export function pageText(html: string, baseUrl: string): string {
   let s = html
     .replace(/<!--[\s\S]*?-->/g, " ")
-    .replace(/<head[\s\S]*?<\/head>/i, " ")
+    .replace(/<head[\s\S]*?<\/head>/gi, " ")
     .replace(/<(script|style|svg|noscript|iframe|template|canvas)\b[\s\S]*?<\/\1>/gi, " ");
   s = s.replace(/<a\b[^>]*?href\s*=\s*["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi, (_m, href: string, inner: string) => {
     const words = inner.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
@@ -52,6 +52,7 @@ const DATE_RE = new RegExp(
     `\\b\\d{1,2}(?:st|nd|rd|th)?\\s+(?:of\\s+)?${MONTH}\\b`, // 5 Dec
     `\\b(?:mon|tue|wed|thu|fri|sat|sun)[a-z]*\\.?,?\\s+\\d{1,2}/\\d{1,2}\\b`, // Sat 12/5
     `\\b20\\d\\d-\\d\\d-\\d\\d\\b`, // 2026-12-05
+    `(?<![\\d.$/])(?:1[0-2]|0?[1-9])[./](?:3[01]|[12]\\d|0?[1-9])(?![\\d./%])`, // 11.25, 4/19
   ].join("|"),
   "gi",
 );
@@ -69,6 +70,9 @@ export function excerptForModel(text: string, max: number): string {
   const start = first > 1500 ? first - 1500 : 0;
   return text.slice(start, start + max);
 }
+
+const PLATFORM_HOST_RE =
+  /(^|\.)(luma\.com|lu\.ma|sutrapro\.com|hisawyer\.com|fareharbor\.com|acuityscheduling\.com|eventbrite\.com|withfriends\.events|pools\.events|tockify\.com|meetup\.com|dice\.fm|momence\.com|punchpass\.com)$/i;
 
 const LISTING_WORDS =
   /\b(calendar|events?|upcoming|what'?s[- ]on|shows?|performances?|programs?|programming|season|screenings?|classes|courses|workshops?|schedule|series|readings?|concerts?|tickets?)\b/i;
@@ -93,7 +97,12 @@ export function listingLinks(html: string, baseUrl: string): string[] {
     } catch {
       continue;
     }
-    if (!/^https?:$/.test(u.protocol) || u.hostname.replace(/^www\./, "") !== host) continue;
+    const h = u.hostname.replace(/^www\./, "");
+    const sameSite = h === host || h.endsWith("." + host) || host.endsWith("." + h);
+    // A studio's schedule is often on its booking platform (sutrapro.com/
+    // modega, luma.com/…, fareharbor.com/embeds/…), not on its own site.
+    const platform = PLATFORM_HOST_RE.test(h);
+    if (!/^https?:$/.test(u.protocol) || !(sameSite || platform)) continue;
     const path = u.pathname.replace(/\/$/, "");
     if (/\.(pdf|jpe?g|png|gif|zip|ics)$/i.test(path)) continue;
     const href = `${u.origin}${u.pathname}${u.search}`;
@@ -104,7 +113,23 @@ export function listingLinks(html: string, baseUrl: string): string[] {
     if (LISTING_WORDS.test(path.split("/").pop() ?? "")) score += 2;
     if (path.split("/").filter(Boolean).length <= 2) score += 1;
     if (/\b(past|archive|press|about|donate|support|jobs?|careers|rental|shop|store|gift|login|account|cart)\b/i.test(path + " " + words)) score -= 5;
+    if (platform && !/gift|donat|membership|login|signin/i.test(href + " " + words)) score += 3;
     if (score >= 3) scored.set(href, Math.max(scored.get(href) ?? 0, score));
   }
   return [...scored.entries()].sort((a, b) => b[1] - a[1]).map(([h]) => h);
+}
+
+/** Published calendar feeds a page links to: .ics files, webcal:, Google Calendar's ical export. */
+export function feedLinks(html: string, baseUrl: string): string[] {
+  const out = new Set<string>();
+  for (const m of html.matchAll(/href\s*=\s*["']([^"']+)["']/gi)) {
+    const raw = decodeHtmlEntities(m[1]!).trim();
+    if (!/\.ics(\?|$)|^webcal:|google\.com\/calendar\/ical\/|\/ical\/?(\?|$)|[?&](ical|outlook-ical)=1/i.test(raw)) continue;
+    try {
+      out.add(new URL(raw.replace(/^webcal:/i, "https:"), baseUrl).toString());
+    } catch {
+      /* skip */
+    }
+  }
+  return [...out].slice(0, 3);
 }

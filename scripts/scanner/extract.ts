@@ -4,7 +4,7 @@ import { extractFromIcs } from "./extract-ics.ts";
 import { extractJsonLdEvents } from "./extract-jsonld.ts";
 import { extractPlatform } from "./extract-platform.ts";
 import { fetchHtml, type FetchStrategy } from "./fetchers.ts";
-import { countDates, excerptForModel, listingLinks, pageText } from "./page-text.ts";
+import { countDates, excerptForModel, feedLinks, listingLinks, pageText } from "./page-text.ts";
 import { callLlm, hasLlm, isQuotaExhausted } from "./llm.ts";
 import type { Venue } from "./venues";
 
@@ -185,6 +185,20 @@ async function candidatesFrom(
     }));
   }
 
+  // A calendar feed the page links to (LiveCode.NYC's calendar.ics, a
+  // Google Calendar export): exact, and no model call.
+  for (const feed of feedLinks(html, url)) {
+    try {
+      const fromFeed = await extractFromIcs({ ...venue, icsUrl: feed }, todayISO);
+      if (fromFeed.length > 0) {
+        console.log(`   read ${fromFeed.length} from its calendar feed ${feed}`);
+        return fromFeed;
+      }
+    } catch {
+      /* not a feed after all */
+    }
+  }
+
   // Fallback: LLM extraction on the unstructured HTML
   if (!hasLlm()) {
     console.warn(`   no structured data and no LLM key — skipping ${venue.name}`);
@@ -199,7 +213,7 @@ async function candidatesFrom(
   // page-text.ts). No dates in it means nothing to extract: skip the call.
   const text = pageText(html, url);
   if (countDates(text) === 0) {
-    console.log(`   no dates on ${url} — not asking the model`);
+    console.log(`   no dates on ${url} (${text.length} chars of text) — not asking the model`);
     return [];
   }
 
