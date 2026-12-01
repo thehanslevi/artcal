@@ -77,18 +77,28 @@ A scheduled GitHub Action (`scripts/scan-events.ts`) sweeps the venue list in `s
 4. **Platform parsers:** server-rendered Squarespace event lists and WordPress "The Events Calendar" markup.
 5. **LLM extraction:** last resort for JS-rendered venues with no structured data.
 
-Every candidate passes gates (real future date present in source, title tokens present, valid category/mode) and a fuzzy dedupe check; dense performance runs collapse to one opening-night entry. An LLM reading also has to show the title and the date together on the page, and keeps its link only if that link is on the page it read. Anything in `scripts/scanner/removed-events.json` is rejected, so a listing taken down stays down.
+Every candidate passes gates (real future date present in source, title tokens present, valid category/mode, in NYC, an art event rather than a bar's karaoke or trivia night) and a fuzzy dedupe check; dense performance runs collapse to one opening-night entry. An LLM reading also has to show the title and the date together on the page, and keeps its link only if that link is on the page it read. Anything in `scripts/scanner/removed-events.json` is rejected, so a listing taken down stays down.
+
+### Balance
+
+No venue gets more than **2 shows and 2 classes in any week**, and the same class at the same venue appears once per **4 weeks** (the next one). The caps count what's already on the calendar, so they hold across weekly scans; earliest dates win. They live in `scripts/scanner/balance.ts`. After changing them, `npm run events:balance` applies them to what's stored (today onward only).
+
+### Dates and years
+
+Stored dates have no year when it's 2026 (`"Jul 5"`) and carry it otherwise (`"Jan 23 2027"`). Feeds and JSON-LD keep the year they publish; a model's reading of `"Jan 23"` means the next Jan 23.
 
 ### No-pay LLM setup
 
-Step 5 uses whichever free API key is present, preferring the largest free tier. Set **one** as a GitHub Actions secret:
+Step 5 uses the free tier of whichever key is set, as GitHub Actions secrets. As of Nov 2026:
 
-- `GROQ_API_KEY`: [Groq](https://console.groq.com) free tier (thousands of requests/day; covers every LLM-needing venue each run). **Recommended.**
-- `CEREBRAS_API_KEY` (+ optional `CEREBRAS_MODEL`, default `llama-3.3-70b`): [Cerebras](https://cloud.cerebras.ai) free tier; a strong alternative if Groq signup is down.
-- `GOOGLE_API_KEY`: Gemini free tier (~20 requests/day; venues rotate across runs via `scan-state.json`).
-- `OPENAI_COMPAT_BASE_URL` + `OPENAI_COMPAT_API_KEY` (+ optional `OPENAI_COMPAT_MODEL`): any OpenAI-compatible endpoint (OpenRouter, Together, …).
+- `GOOGLE_API_KEY`: **Gemini — the one that works.** Free quota is per model per day, so the scanner walks several current models (`gemini-flash-lite-latest`, `3.5-flash-lite`, `3.1-flash-lite`, `2.5-flash-lite`, `2.5-flash`, `3.5-flash`) and moves on when one runs out. Set `GEMINI_MODELS` (comma-separated) to change the list when Google retires names.
+- `GROQ_API_KEY`: [Groq](https://console.groq.com) free tier. Signup was blocked for this account in Nov 2026.
+- `CEREBRAS_API_KEY`: set, but its free tier answers `402 Payment required`; the scanner skips it at once.
+- `OPENAI_COMPAT_BASE_URL` + `OPENAI_COMPAT_API_KEY` (+ optional `OPENAI_COMPAT_MODEL`): any OpenAI-compatible endpoint.
 
-With no key set, steps 1–4 still run, so feed/JSON-LD/CMS venues keep updating for free.
+GitHub Models was tried too: by Nov 2026 it answers `200 OK` with no completion.
+
+With no provider answering, steps 1–4 still run — but that's only about a dozen venues, and the newsletter inbox needs the LLM too. Such a scan puts a warning on its Actions run, and each provider's error is logged with its status.
 
 ## Keeping it accurate
 

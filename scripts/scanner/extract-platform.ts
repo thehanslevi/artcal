@@ -1,4 +1,4 @@
-import { listingTimes } from "../../src/lib/dates.ts";
+import { formatEventDate, listingTimes } from "../../src/lib/dates.ts";
 import { decodeHtmlEntities } from "../../src/lib/entities.ts";
 import { tidyTitle } from "../../src/lib/title.ts";
 import type { CalEvent } from "../../src/types";
@@ -9,10 +9,6 @@ import { classifyEvent } from "./classify.ts";
 // These emit server-rendered event markup with machine-readable <time
 // datetime> even when they omit JSON-LD, so we can extract without an LLM.
 
-const MONTH_ABBR = [
-  "Jan", "Feb", "Mar", "Apr", "May", "Jun",
-  "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
-];
 const DAY_ABBR = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 
 function decode(s: string): string {
@@ -46,7 +42,7 @@ function toEvent(p: Parsed, venue: Venue): CalEvent {
   );
   return {
     day: DAY_ABBR[when.getDay()] ?? "",
-    date: `${MONTH_ABBR[p.mo]} ${p.d}`,
+    date: formatEventDate(p.y, p.mo, p.d),
     event: p.title,
     where: venue.whereTemplate,
     cost: "TBD",

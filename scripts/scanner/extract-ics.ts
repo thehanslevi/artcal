@@ -1,4 +1,4 @@
-import { listingTimes } from "../../src/lib/dates.ts";
+import { formatEventDate, listingTimes } from "../../src/lib/dates.ts";
 import { decodeHtmlEntities } from "../../src/lib/entities.ts";
 import { tidyTitle } from "../../src/lib/title.ts";
 import type { CalEvent } from "../../src/types";
@@ -9,10 +9,6 @@ import type { Venue } from "./venues";
 // Deterministic extraction from a venue's published iCal feed — no LLM,
 // no quota. Venues declare `icsUrl` in venues.ts.
 
-const MONTH_ABBR = [
-  "Jan", "Feb", "Mar", "Apr", "May", "Jun",
-  "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
-];
 const DAY_ABBR = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 
 interface IcsProp {
@@ -170,7 +166,7 @@ export async function extractFromIcs(
 
     const event: CalEvent = {
       day: DAY_ABBR[when.getDay()] ?? "",
-      date: `${MONTH_ABBR[start.m - 1]} ${start.d}`,
+      date: formatEventDate(start.y, start.m - 1, start.d),
       event: summary,
       where: location || venue.whereTemplate,
       cost: detectCost(summary, description),
