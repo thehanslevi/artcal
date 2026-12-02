@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2026-12-02",
   "weeks": [
     {
       "label": "Jul 5–11",
@@ -22531,24 +22531,6 @@
           "uid": "e_8d1bcbf5be94"
         },
         {
-          "day": "Thu",
-          "date": "Dec 4",
-          "event": "broken (iteration III - for LIC)",
-          "where": "The Chocolate Factory Theater, Long Island City",
-          "cost": "TBD",
-          "category": "dance",
-          "flag": null,
-          "mode": "witness",
-          "start": null,
-          "end": null,
-          "note": null,
-          "url": "https://chocolatefactorytheater.org/findlay-sandsmark-2026/",
-          "venue": "The Chocolate Factory Theater",
-          "neighborhood": "Long Island City",
-          "address": "38-33 24th Street",
-          "uid": "e_81fe587b2c8e"
-        },
-        {
           "day": "Sat",
           "date": "Dec 5",
           "event": "Ego Free Jam Acoustic",
@@ -22970,24 +22952,6 @@
         {
           "day": "Tue",
           "date": "Dec 8",
-          "event": "patrick brennan Sketchbook Series, JEFF PEARRING / ELLEN CHRISTI / EVAN CRANE, KEN KOBAYASHI / JEFF MILES / STAN ZENKOV / Evan Palmer",
-          "where": "Downtown Music Gallery",
-          "cost": "TBD",
-          "category": "sound",
-          "flag": null,
-          "mode": "witness",
-          "start": "06:30",
-          "end": null,
-          "note": null,
-          "url": "https://lists.simplelists.com",
-          "venue": "Downtown Music Gallery",
-          "neighborhood": null,
-          "address": null,
-          "uid": "e_b376a98c174e"
-        },
-        {
-          "day": "Tue",
-          "date": "Dec 8",
           "event": "Screening & Conversation: Netflix’s The Murder of JonBenet Ramsey with the cast & creatives, moderated by Mariska Hargitay",
           "where": "92NY",
           "cost": "TBD",
@@ -23130,24 +23094,6 @@
           "uid": "e_a63ce1b36658"
         },
         {
-          "day": "Thu",
-          "date": "Dec 10",
-          "event": "Our Lady of the Clouds",
-          "where": "Brooklyn Art Haus, Williamsburg",
-          "cost": "TBD",
-          "category": "theatre",
-          "flag": null,
-          "mode": "witness",
-          "start": null,
-          "end": null,
-          "note": "Runs Dec 10–11.",
-          "url": "https://www.eventbrite.com/e/our-lady-of-the-clouds-tickets-2002761878692?aff=oddtdtcreator&keep_tld=true",
-          "venue": "Brooklyn Art Haus",
-          "neighborhood": "Williamsburg",
-          "address": "25 Marcy Ave",
-          "uid": "e_3276bed495a4"
-        },
-        {
           "day": "Wed",
           "date": "Dec 10",
           "event": "Bi-Weekly Writing Night",
@@ -23164,24 +23110,6 @@
           "neighborhood": "Bushwick/Ridgewood border",
           "address": null,
           "uid": "e_347e3569da73"
-        },
-        {
-          "day": "Thu",
-          "date": "Dec 10",
-          "event": "CITICIEN Artist Talk",
-          "where": "Flamboyán Theater, The Clemente",
-          "cost": "TBD",
-          "category": "community",
-          "flag": null,
-          "mode": "witness",
-          "start": null,
-          "end": null,
-          "note": null,
-          "url": "https://www.theclementecenter.org",
-          "venue": "Flamboyán Theater",
-          "neighborhood": "The Clemente",
-          "address": null,
-          "uid": "e_a9bcef4a98a8"
         },
         {
           "day": "Thu",
@@ -23290,24 +23218,6 @@
           "neighborhood": "Brooklyn",
           "address": null,
           "uid": "e_73926e2dc0cb"
-        },
-        {
-          "day": "Fri",
-          "date": "Dec 11",
-          "event": "Last Yawp of the Year",
-          "where": "Brooklyn Poets, Brooklyn",
-          "cost": "TBD",
-          "category": "literature",
-          "flag": null,
-          "mode": "make",
-          "start": "18:30",
-          "end": null,
-          "note": null,
-          "url": "https://brooklynpoets.org/events/all/yawp-121126",
-          "venue": "Brooklyn Poets",
-          "neighborhood": "Brooklyn",
-          "address": "144 Montague Street",
-          "uid": "e_90f47cf452e9"
         },
         {
           "day": "Fri",

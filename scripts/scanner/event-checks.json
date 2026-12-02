@@ -1,573 +1,498 @@
 {
-  "ranAt": "2026-12-01T20:29:18.684Z",
+  "ranAt": "2026-12-02T01:20:07.788Z",
   "rows": {
-    "e_f73b68f5b5bd": {
-      "last": "2026-12-01",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_b3166665b207": {
-      "last": "2026-12-01",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_9cc21ef0e393": {
-      "last": "2026-12-01",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_b747182c0aa4": {
-      "last": "2026-12-01",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_17c7a1c5f8ca": {
-      "last": "2026-12-01",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_b11a9209358b": {
-      "last": "2026-12-01",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_e9927599ff0d": {
-      "last": "2026-12-01",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_b6b5b6dc2c6b": {
-      "last": "2026-12-01",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_2c2b06222154": {
-      "last": "2026-12-01",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_f060c47a6a2a": {
-      "last": "2026-12-01",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_6e755cc532de": {
-      "last": "2026-12-01",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_d77e23346c15": {
-      "last": "2026-12-01",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_c66e7ff2ea2a": {
-      "last": "2026-12-01",
-      "result": "unconfirmed",
-      "strikes": 1
-    },
-    "e_c99902501bcc": {
-      "last": "2026-12-01",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_5f1356da9d94": {
-      "last": "2026-12-01",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_fd8b5437589d": {
-      "last": "2026-12-01",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_8ef4eacec20a": {
-      "last": "2026-12-01",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_dd9e04e72873": {
-      "last": "2026-12-01",
-      "result": "ok",
-      "strikes": 0
-    },
     "e_c71aaab9398c": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_ac82eaa90e5d": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_00f77e4cf9a5": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_dade393291e9": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_b969b4385b8d": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_9cf92c45b877": {
-      "last": "2026-12-01",
-      "result": "unconfirmed",
-      "strikes": 1
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
     },
     "e_af8566c414d0": {
-      "last": "2026-12-01",
-      "result": "unconfirmed",
-      "strikes": 1
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
     },
     "e_b9e16e6ca267": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_f6159aa31e97": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_d3aca0faa667": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_bccc53ada33b": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_e40e96a2d252": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_49830b80f476": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_d80473967440": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_63ce19167eb5": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_08e373c0441e": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_32f73e62b50a": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_1bb1eab28e1c": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_470f0e576299": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_959716c43253": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_05ef64b81d19": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_8d1bcbf5be94": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "unreachable",
       "strikes": 0
     },
     "e_81fe587b2c8e": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_f8eecebfd086": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_fa10f04dd978": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_6837efdc7d75": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_389e49d09c1f": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_76159d120c89": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_b4e95c6b3fa5": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_4d7eccfa0764": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_abcc70a6a719": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_c0985d0fea39": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_66cecd945afa": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_22c660170263": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_8868f6a54175": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_146c61fa0e4c": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_2f0661db3c96": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_0e87a0eb6fc1": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "unreachable",
       "strikes": 0
     },
     "e_bda23d706bd1": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_bedce32debe5": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_7dab752c6144": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_4f6519127892": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_7ee401c24ee0": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "unreachable",
       "strikes": 0
     },
     "e_60e1f83515fa": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_e0f56cdba2f1": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_053d983c47fd": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_b376a98c174e": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_e0a684a6f477": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "unreachable",
       "strikes": 0
     },
     "e_16ae07b3bfa2": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_457993fc6fbf": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_76a13d6311b2": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_791739cee41e": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_de4dd969b9fc": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_f74713949aba": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_a63ce1b36658": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "unreachable",
       "strikes": 0
     },
     "e_3276bed495a4": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_347e3569da73": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_a9bcef4a98a8": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_06b57d357e0c": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "unreachable",
       "strikes": 0
     },
     "e_ff4d3f46128f": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_dd789af79787": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_e2f249f47318": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_2ccae32a6241": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_73926e2dc0cb": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "unreachable",
       "strikes": 0
     },
     "e_90f47cf452e9": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_e8a8dfd44193": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_46a2cecf2f98": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_8dda4629ced9": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_6ff3829b4e4f": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_dba865770b18": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_d7659c9c79ae": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_33d23d5fa6f5": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_fbdf79ab4514": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_c3abb12bbd60": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_72207f368a79": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_c03647b3bb65": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_3170449e35a6": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_5d7500b537e3": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_e439e379f134": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "unreachable",
       "strikes": 0
     },
     "e_1eb9f0ef78f2": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_c3db49bc25d8": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "unreachable",
       "strikes": 0
     },
     "e_dab4266a3079": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_ce743c9f3b5b": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
-    "e_08fc086951d3": {
-      "last": "2026-12-01",
-      "result": "dead",
-      "strikes": 2
-    },
     "e_6d1d06c50acf": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "unreachable",
       "strikes": 0
     },
     "e_d363acce52af": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_056240e7ea36": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_ffa0f4a1665a": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_1fce74239f6d": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_9bbc6d57810c": {
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     }
   },
   "remove": [
     {
-      "uid": "e_08fc086951d3",
-      "why": "Its page was gone on 2 checks in a row (last 2026-12-01)"
+      "uid": "e_81fe587b2c8e",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_b376a98c174e",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_3276bed495a4",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_a9bcef4a98a8",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_90f47cf452e9",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
     }
   ],
-  "fill": [
+  "fill": [],
+  "filled": [
     {
-      "uid": "e_e9927599ff0d",
-      "url": "https://www.judson.org/calendar/bible-study-group-12-1-26",
-      "replaces": "https://www.judson.org/calendar"
+      "uid": "e_bda23d706bd1",
+      "url": "https://www.delightfactorynyc.com/events/the-first-frost-fairy-themed-figure-drawing",
+      "replaces": "https://www.delightfactorynyc.com/events"
     },
     {
-      "uid": "e_b6b5b6dc2c6b",
-      "url": "https://www.judson.org/calendar/queer-spirit-12-1-26",
-      "replaces": "https://www.judson.org/calendar"
+      "uid": "e_d3aca0faa667",
+      "cost": "$10–12"
     },
     {
-      "uid": "e_8ef4eacec20a",
-      "url": "https://www.brooklyncc.com/show-schedule/the-britney-spears-variety-show-12-1",
-      "replaces": "https://www.brooklyncc.com"
+      "uid": "e_e0f56cdba2f1",
+      "cost": "$10–12"
     },
     {
-      "uid": "e_dd9e04e72873",
-      "url": "https://www.brooklyncc.com/show-schedule/hometeams-12-1",
-      "replaces": "https://www.brooklyncc.com"
+      "uid": "e_1eb9f0ef78f2",
+      "cost": "$10–12"
+    },
+    {
+      "uid": "e_ce743c9f3b5b",
+      "cost": "$20 suggested",
+      "url": "https://www.delightfactorynyc.com/events/drone-lab-nov2026-z6yl5",
+      "replaces": "https://www.delightfactorynyc.com/events"
     },
     {
       "uid": "e_e40e96a2d252",
@@ -578,9 +503,7 @@
       "uid": "e_470f0e576299",
       "cost": "$10 suggested",
       "url": "https://www.wonderville.nyc/events/swamp-ratz-florida-x-new-york-takeover-12-4-26",
-      "replaces": "https://wonderville.nyc/events",
-      "quote": "9pm - 3am (close) Suggested $10 donation",
-      "page": "https://www.wonderville.nyc/events/swamp-ratz-florida-x-new-york-takeover-12-4-26"
+      "replaces": "https://wonderville.nyc/events"
     },
     {
       "uid": "e_959716c43253",
@@ -599,9 +522,7 @@
     },
     {
       "uid": "e_c0985d0fea39",
-      "cost": "$25–75 sliding scale",
-      "quote": "Capacity: 15 participants Cost: $25–75 (Sliding scale, no one turned away for lack of",
-      "page": "https://wendyssubway.com/programs/workshops/after-hours-joyce-joumaa"
+      "cost": "$25–75 sliding scale"
     },
     {
       "uid": "e_146c61fa0e4c",
@@ -625,15 +546,11 @@
     },
     {
       "uid": "e_ff4d3f46128f",
-      "cost": "$20–30",
-      "quote": "Museum Member $20 Non-Member $30",
-      "page": "https://noguchi.app.neoncrm.com/forms/artists-at-noguchi-martha-graham-dance-company-dec-10-2026-registration"
+      "cost": "$20–30"
     },
     {
       "uid": "e_46a2cecf2f98",
-      "cost": "$20–30",
-      "quote": "Museum Member $20 Non-Member $30",
-      "page": "https://noguchi.app.neoncrm.com/forms/artists-at-noguchi-martha-graham-dance-company-dec-11-2026-registration"
+      "cost": "$20–30"
     },
     {
       "uid": "e_6ff3829b4e4f",
@@ -642,41 +559,9 @@
     },
     {
       "uid": "e_72207f368a79",
-      "cost": "$10–12",
-      "quote": "Admission: General $12 Student $10",
-      "page": "https://www.e-flux.com/events/6783410/invocation-for-the-undefended-heart/"
-    }
-  ],
-  "filled": [
-    {
-      "uid": "e_bda23d706bd1",
-      "url": "https://www.delightfactorynyc.com/events/the-first-frost-fairy-themed-figure-drawing",
-      "replaces": "https://www.delightfactorynyc.com/events"
-    },
-    {
-      "uid": "e_b747182c0aa4",
-      "url": "https://www.wonderville.nyc/events/rhythm-dance-games-night-12-1-26",
-      "replaces": "https://wonderville.nyc/events"
-    },
-    {
-      "uid": "e_d3aca0faa667",
       "cost": "$10–12"
-    },
-    {
-      "uid": "e_e0f56cdba2f1",
-      "cost": "$10–12"
-    },
-    {
-      "uid": "e_1eb9f0ef78f2",
-      "cost": "$10–12"
-    },
-    {
-      "uid": "e_ce743c9f3b5b",
-      "cost": "$20 suggested",
-      "url": "https://www.delightfactorynyc.com/events/drone-lab-nov2026-z6yl5",
-      "replaces": "https://www.delightfactorynyc.com/events"
     }
   ],
   "declined": [],
-  "verifiedOn": "2026-12-01"
+  "verifiedOn": "2026-12-02"
 }
