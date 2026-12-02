@@ -1118,5 +1118,25 @@
     "uid": "e_90f47cf452e9",
     "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)",
     "removedOn": "2026-12-02"
+  },
+  {
+    "day": "Sat",
+    "date": "Dec 12",
+    "event": "Made in Clay Holiday Sale",
+    "where": "Greenwich House Pottery",
+    "cost": "TBD",
+    "category": "making",
+    "flag": null,
+    "mode": "witness",
+    "start": "16:00",
+    "end": "20:00",
+    "note": null,
+    "url": "https://greenwichhouse.org/event/made-in-clay-holiday-sale-2026/",
+    "venue": "Greenwich House Pottery",
+    "neighborhood": null,
+    "address": "16 Jones Street",
+    "uid": "e_8dda4629ced9",
+    "why": "Not an art event (a venue's bar night, closure or pop-up)",
+    "removedOn": "2026-12-02"
   }
 ]

@@ -1,6 +1,7 @@
 import { randomBytes } from "node:crypto";
 import type { CalEvent, EventsData, Week } from "../../src/types";
 import { findDuplicateOf } from "./dedupe";
+import { canonicalVenueName } from "./venue-identity.ts";
 import { cleanText } from "../../src/lib/entities";
 import { parseVenue, stripVenuePrefix } from "../../src/lib/venue";
 import { seriesPrefixes, tidyTitle } from "../../src/lib/title";
@@ -109,7 +110,7 @@ export function mergeIntoEvents(
       event: tidyTitle(stripVenuePrefix(cleanText(event.event), parts.venue), { series }),
       note: typeof event.note === "string" && isPublicNote(cleanText(event.note)) ? cleanText(event.note) : null,
       where: parts.where,
-      venue: parts.venue,
+      venue: canonicalVenueName(parts.venue, event.url),
       neighborhood: parts.neighborhood,
       address: parts.address,
     };

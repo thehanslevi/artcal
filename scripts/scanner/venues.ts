@@ -148,7 +148,7 @@ export const VENUES: Venue[] = [
     name: "Wavefield",
     url: "https://wavefield.media/events",
     category: "tech",
-    defaultMode: "witness",
+    defaultMode: "make",
     whereTemplate: "Wavefield, Brooklyn",
   },
   {
@@ -226,7 +226,7 @@ export const VENUES: Venue[] = [
     name: "Recess",
     url: "https://www.recessart.org/",
     category: "making",
-    defaultMode: "make",
+    defaultMode: "witness",
     whereTemplate: "Recess, Clinton Hill",
   },
   {
