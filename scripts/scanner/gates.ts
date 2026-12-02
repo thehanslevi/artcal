@@ -9,7 +9,7 @@ import { parseEventDate, resolveUpcomingDate } from "../../src/lib/dates";
 // (story times, "Art for Tots", toddler classes) is a whole separate world and
 // was never the point, so it's rejected at the gate rather than scrubbed later.
 const KIDS_RE =
-  /\b(kids?|tots?|toddlers?|babies|baby|preschool|pre-?k|nursery|children'?s?|story ?time|ages?\s*\d|for teens|little ones|munchkins?|socrateens|teens?)\b/i;
+  /\b(kids?|tots?|toddlers?|babies|baby|preschool|pre-?k|nursery|children'?s?|story ?time|ages?\s*\d|for teens|little ones|munchkins?|socrateens|teens?|young people'?s?|youth)\b/i;
 
 // Art Cal is about being in an NYC room. Anything you watch or attend from home
 // — a stream, a livestream, a webinar, a virtual class, a TV special — is gated.
@@ -17,18 +17,18 @@ const KIDS_RE =
 // online location both count. Kept off bare "broadcast"/"TV" so it doesn't
 // catch an in-person night like Wonderville's "FORT90 BROADCAST SYSTEM".
 const STREAMING_RE =
-  /\b(livestream(ed|ing)?|streaming|webinar)\b|\((?:virtual|online|recorded|streaming[^)]*)\)|\bstand-?up special\b|watch party|\bon (netflix|hulu|hallmark|hbo|peacock|disney\+?)\b/i;
+  /\b(livestream(ed|ing)?|streaming|webinar)\b|\((?:virtual|online|recorded|streaming[^)]*)\)|\b(online|virtual)\s+(workshop|class|session|info session|event|talk|reading|course)s?\b|\bstand-?up special\b|watch party|\bon (netflix|hulu|hallmark|hbo|peacock|disney\+?)\b/i;
 
 // Things a venue lists that aren't art: the bar's karaoke and trivia, its
 // closures and private hires, a bakery pop-up, a sing-along to a cast album.
 // Wonderville and DADA post all of it beside their shows.
 export const NOT_ART_RE =
-  /\b(closed for|closed\b.*\b(wedding|private|holiday)|private (event|party|booking)|karaoke|trivia|bingo|sing-?along|happy hour|bake sale|cake pop|bakery|baked ?by|brunch|open hive|watch party|game night)\b/i;
+  /\b(closed for|closed\b.*\b(wedding|private|holiday)|private (event|party|booking)|karaoke|trivia|bingo|sing-?along|happy hour|bake sale|cake pop|bakery|baked ?by|brunch|open hive|watch party|game night|holiday (sale|market)|(art|craft|holiday|makers?|flea|vintage|annual) market|pottery sale|(pre-?|public |early )?registration( opens| deadline)?|info(rmation)? session|alcoholics anonymous|12[- ]step|recovery meeting|^aa$)\b/i;
 
 // A New York calendar. "Selected Shorts on Tour: … Pine Plains" and an Iowa
 // museum's show of a Brooklyn paper mill are elsewhere.
 export const ELSEWHERE_RE =
-  /\bon tour\b|\b(iowa|pine plains|purchase, ny|upstate)\b|,\s*(A[LKZR]|C[AOT]|DE|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHMV]|O[HKR]|PA|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY])\s*$/i;
+  /\b(in|at) (miami|sydney|london|paris|berlin|los angeles|san francisco|chicago|tokyo|toronto|philadelphia|boston|mexico city)\b|\b(miami|sydney|basel|berlin|tokyo|toronto)\s*$|\bon tour\b|\b(iowa|pine plains|purchase, ny|upstate)\b|,\s*(A[LKZR]|C[AOT]|DE|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHMV]|O[HKR]|PA|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY])\s*$/i;
 
 // The location itself is online — "Online", "Virtual", "Zoom".
 const ONLINE_WHERE_RE = /^\s*(online|virtual\b|zoom\b|livestream)/i;
@@ -118,7 +118,9 @@ export function makeGateRunner(
   return function runGates(candidate: Candidate): GateResult {
     const { event, sourceHtml } = candidate;
 
-    if (!event.event.trim()) return fail("empty title");
+    // A model sometimes copies a title's markup ("<em>Vestiges</em>").
+    event.event = event.event.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+    if (!event.event) return fail("empty title");
     if (!event.where.trim()) return fail("empty venue");
 
     if (KIDS_RE.test(event.event)) return fail("children's programming");

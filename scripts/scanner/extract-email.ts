@@ -2,6 +2,7 @@ import { ImapFlow } from "imapflow";
 import type { CalEvent } from "../../src/types";
 import type { Candidate } from "./extract";
 import { callLlm, hasLlm, isQuotaExhausted } from "./llm";
+import { normalizeTime } from "./extract.ts";
 
 const THIS_YEAR = new Date().getFullYear();
 
@@ -205,8 +206,10 @@ function normalize(raw: unknown): CalEvent | null {
   const category = str(r["category"]);
   const mode = str(r["mode"]);
   const flag = str(r["flag"]);
-  const start = str(r["start"]);
-  const end = str(r["end"]);
+  // "6:30 PM" → "18:30", as for venue pages; 13 newsletter events a week
+  // were failing the time check for want of this.
+  const start = normalizeTime(str(r["start"]));
+  const end = normalizeTime(str(r["end"]));
   const note = str(r["note"]);
   const url = str(r["url"]);
   if (!day || !date || !eventTitle || !where || !category || !mode || !url) return null;

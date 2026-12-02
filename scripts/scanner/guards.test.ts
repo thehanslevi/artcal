@@ -89,3 +89,30 @@ test("a model's January listing read in late November is next January, not past"
   assert.equal(r.pass, true);
   assert.equal(event.date, "Jan 23 2027");
 });
+
+test("markets, sales, registration dates, online sessions and youth classes don't pass", async () => {
+  const { NOT_ART_RE } = await import("./gates.ts");
+  for (const t of ["Holiday Sale", "Annual Holiday Market", "Session 1 Pre-Registration", "Session 1 Public Registration", "Virtual Info Session: JCAL Arts Classes"]) {
+    assert.ok(NOT_ART_RE.test(t), t);
+  }
+  for (const t of ["Market Street Blues", "Intro to Wet Plate with Sam Dole", "Holiday Caroling 2026!"]) {
+    assert.ok(!NOT_ART_RE.test(t), t);
+  }
+  const run = makeGateRunner({ weeks: [] } as unknown as EventsData, "2026-12-01", 2026);
+  const page = "<p>" + "x ".repeat(120) + "</p><li>Revelations Around the World Online Workshop Dec 5</li><li>Young People’s Art Jan 3</li>";
+  for (const [title, date] of [["'Revelations' Around the World Online Workshop", "Dec 5"], ["Young People's Art – Winter 27/Sun", "Jan 3"]]) {
+    const event = { day: "Sat", date, event: title, where: "NYC", cost: "TBD", category: "dance", flag: null, mode: "make", start: null, end: null, note: null, url: null } as unknown as CalEvent;
+    assert.equal(run({ event, sourceHtml: page, source: "llm" } as never).pass, false, title);
+  }
+});
+
+test("a calendar's events in other cities and recovery meetings don't pass; London theatre on screen does", async () => {
+  const { ELSEWHERE_RE, NOT_ART_RE } = await import("./gates.ts");
+  assert.ok(ELSEWHERE_RE.test("Art Basel Miami"));
+  assert.ok(ELSEWHERE_RE.test("NeurIPS Sydney"));
+  assert.ok(ELSEWHERE_RE.test("Reading in Los Angeles"));
+  assert.ok(!ELSEWHERE_RE.test("London's West End: Giant - The Play"));
+  assert.ok(!ELSEWHERE_RE.test("Paris, Texas"));
+  assert.ok(NOT_ART_RE.test("AA"));
+  assert.ok(!NOT_ART_RE.test("AA Bronson in conversation"));
+});

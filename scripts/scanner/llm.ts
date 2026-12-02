@@ -238,6 +238,13 @@ async function callOpenAiCompat(
   }
 }
 
+const TRANSIENT_WAITS_MS = [15000, 45000];
+
+/** A server-side hiccup that clears on its own, as opposed to quota or a retired model. */
+function isTransient(msg: string): boolean {
+  return /\[(500|502|503|504)\b|^(500|502|503|504)\b|high demand|overloaded|try again later|ECONNRESET|socket hang up|fetch failed/i.test(msg);
+}
+
 function isQuotaError(msg: string): boolean {
   const m = msg.toLowerCase();
   return (
@@ -312,6 +319,33 @@ export async function callLlm(
       return out;
     } catch (err) {
       const msg = err instanceof Error ? err.message : String(err);
+
+      // "High demand" (503) and other server hiccups pass. Retry this model
+      // after a wait, then the other models for this one call — but keep
+      // this model in the chain. Treating a 503 as "out of quota" dropped
+      // every Gemini model in turn and skipped 20 venues in one run.
+      if (isTransient(msg)) {
+        for (const wait of TRANSIENT_WAITS_MS) {
+          console.warn(`   ${spec.provider}:${spec.model} busy (${msg.slice(0, 160)}); retrying in ${wait / 1000}s`);
+          await sleep(wait);
+          try {
+            const out = await paced(spec, systemPrompt, userPrompt, shape);
+            consecutiveRateFails = 0;
+            return out;
+          } catch (again) {
+            if (!isTransient(again instanceof Error ? again.message : String(again))) break;
+          }
+        }
+        for (const other of CHAIN.slice(idx + 1)) {
+          try {
+            console.warn(`   trying ${other.provider}:${other.model} for this one`);
+            return await paced(other, systemPrompt, userPrompt, shape);
+          } catch {
+            /* next */
+          }
+        }
+        return null; // skip this page; every model stays in the chain
+      }
 
       // This one page or newsletter is bigger than the model takes in one
       // request. Skip it; the provider is fine for everything else.

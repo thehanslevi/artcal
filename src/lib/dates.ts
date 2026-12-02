@@ -56,7 +56,11 @@ export function resolveUpcomingDate(dateStr: string, from: Date): string | null 
   const m = MONTHS[parts[0] ?? ""];
   const d = Number(parts[1]);
   if (m === undefined || !Number.isInteger(d) || d < 1 || d > 31) return null;
-  if (parts[2] !== undefined) return parseEventDate(dateStr) ? dateStr.trim() : null;
+  if (parts[2] !== undefined) {
+    const named = parseEventDate(dateStr);
+    // "Dec 19 2026" is stored as "Dec 19": one spelling per day.
+    return named ? formatEventDate(named.getFullYear(), named.getMonth(), named.getDate()) : null;
+  }
   let y = from.getFullYear();
   const startOfFrom = new Date(from.getFullYear(), from.getMonth(), from.getDate());
   if (new Date(y, m, d) < startOfFrom) y += 1;
