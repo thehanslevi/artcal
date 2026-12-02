@@ -248,7 +248,7 @@ export const VENUES: Venue[] = [
     name: "Cybernetics Library",
     url: "https://luma.com/cyberneticslibrary",
     category: "literature",
-    defaultMode: "witness",
+    defaultMode: "make",
     whereTemplate: "Cybernetics Library at Prime Produce, 424 W 54th St",
   },
   {
@@ -537,13 +537,6 @@ export const VENUES: Venue[] = [
   // ── Making, wave 2 (verified July 2026) ─────────────────────────────
   // Static-first (default): detail-crawl / platform / LLM handle these.
   // Flip individual venues to playwright if a scan shows them returning 0.
-  {
-    name: "UrbanGlass",
-    url: "https://urbanglass.org/classes",
-    category: "making",
-    defaultMode: "make",
-    whereTemplate: "UrbanGlass, 647 Fulton St, Fort Greene",
-  },
   {
     name: "Lower East Side Printshop",
     url: "https://www.printshop.org/classes-workshops",
@@ -1204,14 +1197,6 @@ export const VENUES: Venue[] = [
     notes: "From Directory; unprobed as of 2026-11-30.",
   },
   {
-    name: "Brooklyn Clay Industries",
-    url: "https://www.brooklynclayindustries.com/classes",
-    category: "making",
-    defaultMode: "make",
-    whereTemplate: "Brooklyn Clay Industries, Navy Yard",
-    notes: "From Directory; unprobed as of 2026-11-30.",
-  },
-  {
     name: "Mobile Print Power",
     url: "https://mobileprintpower.com/",
     category: "making",
@@ -1404,4 +1389,7 @@ export const VENUES: Venue[] = [
     notes: "From newsletter; unprobed as of 2026-11-30.",
   },
   // Taken off 2026-12-01, sites gone: BKC — site expired ("Website Expired") on 2026-12-01; NY Writers Coalition — nywriterscoalition.org no longer resolves (2026-12-01); Ridgewood Commons (formerly Woodbine) — ridgewoodcommons.org no longer resolves (2026-12-01).
+  // Off the calendar at H.R.L.'s request, 2026-12-03: UrbanGlass, Brooklyn Clay
+  // Industries (scripts/scanner/off-calendar.ts keeps them off). Both stay in
+  // the Directory.
 ];
