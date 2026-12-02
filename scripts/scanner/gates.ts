@@ -4,6 +4,7 @@ import { findDuplicateOf, canonicalDate } from "./dedupe";
 import { judgeListing } from "./listing-check";
 import { comparableTitle } from "../../src/lib/title";
 import { parseEventDate, resolveUpcomingDate } from "../../src/lib/dates";
+import { offCalendar } from "./off-calendar.ts";
 
 // Art Cal is an adults' making/witnessing calendar. Children's programming
 // (story times, "Art for Tots", toddler classes) is a whole separate world and
@@ -123,6 +124,8 @@ export function makeGateRunner(
     if (!event.event) return fail("empty title");
     if (!event.where.trim()) return fail("empty venue");
 
+    const off = offCalendar(event);
+    if (off) return fail("venue is off the calendar");
     if (KIDS_RE.test(event.event)) return fail("children's programming");
     if (NOT_ART_RE.test(event.event)) return fail("not an art event");
     if (ELSEWHERE_RE.test(event.event) || ELSEWHERE_RE.test(event.where)) {
