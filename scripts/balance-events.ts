@@ -19,16 +19,12 @@ import { parseEventDate, today as startOfToday } from "../src/lib/dates.ts";
 import { balanceUpcoming } from "./scanner/balance.ts";
 import { canonicalVenueName } from "./scanner/venue-identity.ts";
 import { ELSEWHERE_RE, NOT_ART_RE } from "./scanner/gates.ts";
+import { offCalendar } from "./scanner/off-calendar.ts";
 
 const EVENTS = resolve("src/data/events.json");
 const REMOVED = resolve("scripts/scanner/removed-events.json");
 const dry = process.argv.includes("--dry-run");
 
-/** Venues taken off the event scanner on purpose. They can stay in the Directory. */
-const OFF_CALENDAR: Record<string, string> = {
-  "Brooklyn Shoe Space":
-    "Brooklyn Shoe Space is off the event calendar (2026-11-30): its repeating shoe classes were the largest source of things to make. Still in the Directory.",
-};
 
 const data = JSON.parse(readFileSync(EVENTS, "utf8")) as EventsData;
 const removed = JSON.parse(readFileSync(REMOVED, "utf8")) as (CalEvent & { why: string; removedOn: string })[];
@@ -41,7 +37,7 @@ const upcoming = (e: CalEvent) => {
 };
 
 function whyRemove(e: CalEvent): string | null {
-  const off = OFF_CALENDAR[e.venue ?? ""];
+  const off = offCalendar(e);
   if (off) return off;
   if (NOT_ART_RE.test(e.event)) return "Not an art event (a venue's bar night, closure or pop-up)";
   if (ELSEWHERE_RE.test(e.event) || ELSEWHERE_RE.test(e.where)) return "Not in New York City";

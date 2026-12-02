@@ -11,6 +11,7 @@ import {
   today,
 } from "../lib/dates";
 import { isFree } from "../lib/cost";
+import { foldByVenue } from "../lib/fold";
 import { PAST_COUNT, type PastStatus } from "../lib/events";
 import { buildPickIndex, pickId } from "../lib/picks";
 import { showPastFinds } from "../lib/show-past";
@@ -71,6 +72,15 @@ export function Calendar({
 }: Props) {
   const [viewMode, setViewMode] = useState<"single" | "all">("single");
   const [userWeekIndex, setUserWeekIndex] = useState<number | null>(null);
+  // Venues whose folded events someone opened, as "week label|venue key".
+  const [openFolds, setOpenFolds] = useState<Set<string>>(() => new Set());
+  const toggleFold = (id: string) =>
+    setOpenFolds((prev) => {
+      const next = new Set(prev);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      return next;
+    });
   const now = useMemo(() => today(), []);
   // Weeks are derived from event dates (Monday-start), not the raw buckets in
   // events.json, which can overlap or misfile events.
@@ -260,7 +270,30 @@ export function Calendar({
               </h3>
               <WeekSummary events={weekEvents} tab={tab} picks={picks} />
             </div>
-            {weekEvents.map((event, idx) => {
+            {foldByVenue(weekEvents, {
+              open: new Set(
+                [...openFolds]
+                  .filter((k) => k.startsWith(week.label + "|"))
+                  .map((k) => k.slice(week.label.length + 1)),
+              ),
+              keep: (e) => picks.has(pickId(e)),
+            }).map((item, idx) => {
+              if (item.kind === "more") {
+                return (
+                  <button
+                    key={`more-${item.key}`}
+                    type="button"
+                    className="venue-more"
+                    aria-expanded={item.open}
+                    onClick={() => toggleFold(`${week.label}|${item.key}`)}
+                  >
+                    {item.open
+                      ? `Show fewer from ${item.venue}`
+                      : `+${item.hidden} more at ${item.venue} this week`}
+                  </button>
+                );
+              }
+              const event = item.event;
               const d = parseEventDate(event.date);
               const du: number | null = d ? daysUntilFn(d, now) : null;
               const evPast = d ? isPast(d, now) : false;

@@ -17,9 +17,18 @@ import { balanceKey } from "./venue-identity.ts";
  *     "Introduction to Shoe Making", not all four).
  * Earliest dates win.
  */
-export const WITNESS_PER_WEEK = 2;
-export const MAKE_PER_WEEK = 2;
+// Off for now (2026-12-03, H.R.L.): the calendar itself folds a venue's extra
+// events each week (src/lib/fold.ts) instead of the scanner dropping them.
+// Set a number here to cap again.
+export const WITNESS_PER_WEEK = Number.POSITIVE_INFINITY;
+export const MAKE_PER_WEEK = Number.POSITIVE_INFINITY;
 export const REPEAT_DAYS = 28;
+
+export interface Caps {
+  witnessPerWeek: number;
+  makePerWeek: number;
+}
+const DEFAULT_CAPS: Caps = { witnessPerWeek: WITNESS_PER_WEEK, makePerWeek: MAKE_PER_WEEK };
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
@@ -42,6 +51,7 @@ function mondayOf(d: Date): number {
 }
 
 export class Balancer {
+  constructor(private caps: Caps = DEFAULT_CAPS) {}
   private perWeek = new Map<string, number>();
   private lastSeen = new Map<string, number[]>();
 
@@ -63,7 +73,7 @@ export class Balancer {
   over(e: CalEvent): string | null {
     const d = parseEventDate(e.date);
     if (!d) return null;
-    const cap = e.mode === "make" ? MAKE_PER_WEEK : WITNESS_PER_WEEK;
+    const cap = e.mode === "make" ? this.caps.makePerWeek : this.caps.witnessPerWeek;
     const wk = `${venueKey(e)}|${e.mode}|${mondayOf(d)}`;
     if ((this.perWeek.get(wk) ?? 0) >= cap) {
       return `venue already has ${cap} ${e.mode === "make" ? "classes" : "shows"} that week`;
@@ -92,8 +102,9 @@ export class Balancer {
 export function balanceUpcoming(
   events: CalEvent[],
   from: Date,
+  caps: Caps = DEFAULT_CAPS,
 ): { kept: CalEvent[]; dropped: { event: CalEvent; why: string }[] } {
-  const b = new Balancer();
+  const b = new Balancer(caps);
   const kept: CalEvent[] = [];
   const dropped: { event: CalEvent; why: string }[] = [];
   const dated = events

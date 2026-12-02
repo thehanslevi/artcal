@@ -2063,6 +2063,31 @@ a:hover {
   display: flex;
   gap: 6px;
 }
+/* One venue's extra events that week, folded into a line (lib/fold.ts) */
+.venue-more {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+  border-left: 4px solid transparent;
+  padding: 8px 20px 8px 116px;
+  font: inherit;
+  font-size: 13px;
+  color: var(--text-2);
+  cursor: pointer;
+}
+.venue-more:hover {
+  background: var(--surface);
+  color: var(--text-1);
+}
+@media (max-width: 640px) {
+  .venue-more {
+    padding-left: 20px;
+  }
+}
+
 .mini-toggle {
   background: transparent;
   border: 1px solid var(--border);
