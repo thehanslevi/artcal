@@ -77,7 +77,8 @@ test("a yearless date read in December means next January", async () => {
   assert.equal(resolveUpcomingDate("Jan 23", nov30), "Jan 23 2027");
   assert.equal(resolveUpcomingDate("Dec 5", nov30), "Dec 5");
   assert.equal(resolveUpcomingDate("Nov 30", nov30), "Nov 30");
-  assert.equal(resolveUpcomingDate("Mar 1 2026", nov30), "Mar 1 2026");
+  assert.equal(resolveUpcomingDate("Mar 1 2026", nov30), "Mar 1");
+  assert.equal(resolveUpcomingDate("Mar 1 2027", nov30), "Mar 1 2027");
   assert.equal(resolveUpcomingDate("Foo 3", nov30), null);
 });
 

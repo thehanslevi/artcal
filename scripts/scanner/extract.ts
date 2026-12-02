@@ -4,6 +4,8 @@ import { extractFromIcs } from "./extract-ics.ts";
 import { extractJsonLdEvents } from "./extract-jsonld.ts";
 import { extractPlatform } from "./extract-platform.ts";
 import { fetchHtml, type FetchStrategy } from "./fetchers.ts";
+import { countDates, excerptForModel, feedLinks, listingLinks, pageText } from "./page-text.ts";
+import { storeListingHtml } from "./store-json.ts";
 import { callLlm, hasLlm, isQuotaExhausted } from "./llm.ts";
 import type { Venue } from "./venues";
 
@@ -25,7 +27,7 @@ export interface Candidate {
   source: "json-ld" | "llm" | "ics";
 }
 
-const SYSTEM_PROMPT = `You extract dated cultural events from raw HTML into strict JSON.
+const SYSTEM_PROMPT = `You extract dated cultural events from a web page's text into strict JSON. Links appear as [address] right after their words; use an event's own link for its url.
 
 Rules:
 - ONLY include events with a specific date in ${THIS_YEAR} or ${THIS_YEAR + 1} (year inferred from context).
@@ -79,11 +81,12 @@ export async function extractFromVenue(
   // (JSON-LD / detail-crawl / platform parsers), no LLM/quota needed.
   const defaultStrategy: FetchStrategy =
     venue.defaultMode === "make" ? "playwright" : "static";
-  const primary = await tryUrl(
+  const primary = await tryWithFallbacks(
     venue.url,
     venue.fetch ?? defaultStrategy,
     venue,
     todayISO,
+    true,
   );
   if (primary.length > 0) return primary;
 
@@ -96,10 +99,52 @@ export async function extractFromVenue(
         venue,
         todayISO,
       );
-      if (results.length > 0) return results;
+      if (results.candidates.length > 0) return results.candidates;
     }
   }
 
+  return [];
+}
+
+/**
+ * A venue's page, and when it yields nothing, the two usual reasons why:
+ *   - it's built by JavaScript, so a plain fetch sees no dates: render it;
+ *   - it's the homepage, not the listings: follow its own "Calendar" /
+ *     "Events" / "Classes" link (one hop, at most two links).
+ * The model is only asked about pages that name dates, so these extra tries
+ * cost nothing on pages with nothing to read.
+ */
+async function tryWithFallbacks(
+  url: string,
+  strategy: FetchStrategy,
+  venue: Venue,
+  todayISO: string,
+  followLinks: boolean,
+): Promise<Candidate[]> {
+  const first = await tryUrl(url, strategy, venue, todayISO);
+  if (first.candidates.length > 0) return first.candidates;
+  let html = first.html;
+  // The other way round: a browser can trip a shop's "verify you're human"
+  // wall (Shopify) that a plain request passes.
+  if (strategy === "playwright" && (!html || pageText(html, url).length < 400)) {
+    console.log("   the rendered page is nearly empty — trying a plain fetch");
+    const plain = await tryUrl(url, "static", venue, todayISO);
+    if (plain.candidates.length > 0) return plain.candidates;
+    if (plain.html && pageText(plain.html, url).length > (html ? pageText(html, url).length : 0)) html = plain.html;
+  }
+  if (strategy === "static" && (!html || countDates(pageText(html, url)) < 2)) {
+    console.log("   no dates in the plain page — rendering it");
+    const rendered = await tryUrl(url, "playwright", venue, todayISO);
+    if (rendered.candidates.length > 0) return rendered.candidates;
+    html = rendered.html ?? html;
+  }
+  if (followLinks && html) {
+    for (const link of listingLinks(html, url).slice(0, 2)) {
+      console.log(`   following ${link}`);
+      const found = await tryWithFallbacks(link, strategy, venue, todayISO, false);
+      if (found.length > 0) return found;
+    }
+  }
   return [];
 }
 
@@ -108,10 +153,19 @@ async function tryUrl(
   strategy: FetchStrategy,
   venue: Venue,
   todayISO: string,
-): Promise<Candidate[]> {
+): Promise<{ candidates: Candidate[]; html: string | null }> {
   const html = await fetchHtml(url, strategy);
-  if (!html) return [];
+  if (!html) return { candidates: [], html: null };
+  return { candidates: await candidatesFrom(html, url, venue, todayISO), html };
+}
 
+async function candidatesFrom(
+  pageHtml: string,
+  url: string,
+  venue: Venue,
+  todayISO: string,
+): Promise<Candidate[]> {
+  let html = pageHtml;
   // First pass: try JSON-LD structured data (free, deterministic)
   const jsonLd = extractJsonLdEvents(html, venue, todayISO);
   if (jsonLd.length > 0) {
@@ -140,6 +194,20 @@ async function tryUrl(
     }));
   }
 
+  // A calendar feed the page links to (LiveCode.NYC's calendar.ics, a
+  // Google Calendar export): exact, and no model call.
+  for (const feed of feedLinks(html, url)) {
+    try {
+      const fromFeed = await extractFromIcs({ ...venue, icsUrl: feed }, todayISO);
+      if (fromFeed.length > 0) {
+        console.log(`   read ${fromFeed.length} from its calendar feed ${feed}`);
+        return fromFeed;
+      }
+    } catch {
+      /* not a feed after all */
+    }
+  }
+
   // Fallback: LLM extraction on the unstructured HTML
   if (!hasLlm()) {
     console.warn(`   no structured data and no LLM key — skipping ${venue.name}`);
@@ -150,22 +218,40 @@ async function tryUrl(
     return [];
   }
 
+  // The page's readable text with link addresses, not raw markup (see
+  // page-text.ts). No dates in it means nothing to extract: skip the call.
+  let text = pageText(html, url);
+  if (countDates(text) === 0) {
+    // A Shopify or Squarespace class shop: the dates are in its product data.
+    const store = await storeListingHtml(html, url);
+    if (store && countDates(pageText(store, url)) > 0) {
+      console.log(`   read the shop's product data for ${url}`);
+      html = store;
+      text = pageText(store, url);
+    }
+  }
+  if (countDates(text) === 0) {
+    console.log(`   no dates on ${url} (${text.length} chars of text) — not asking the model`);
+    return [];
+  }
+
   const userPrompt = `Venue: ${venue.name}
 Venue location string: ${venue.whereTemplate}
 Venue's default category: ${venue.category}
 Venue's default mode: ${venue.defaultMode}
 Today's date (skip anything before): ${todayISO}
+Page: ${url}
 
-HTML (truncated to 14k chars):
-${html.slice(0, 14000)}`;
+Page text (links shown as [address]):
+${excerptForModel(text, 30000)}`;
 
   // Small delay to be gentle on per-minute rate limits when the scanner
   // is looping through many venues in a row.
   llmAttempts.push(venue.name);
   await new Promise((r) => setTimeout(r, 1500));
-  const text = await callLlm(SYSTEM_PROMPT, userPrompt);
-  if (text === null) return [];
-  const parsed = safeParse(text);
+  const reply = await callLlm(SYSTEM_PROMPT, userPrompt);
+  if (reply === null) return [];
+  const parsed = safeParse(reply);
   if (!parsed?.events) return [];
 
   const candidates: Candidate[] = [];
@@ -315,7 +401,7 @@ function decodeEntities(s: string): string {
   return decodeHtmlEntities(known).replace(/\s+/g, " ").trim();
 }
 
-function normalizeTime(t: string | null): string | null {
+export function normalizeTime(t: string | null): string | null {
   if (!t) return null;
   const s = t.trim().toLowerCase();
   // Already HH:MM
