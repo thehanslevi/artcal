@@ -41,7 +41,10 @@ export const MAKE_RE = bounded([
   "intro(duction)? to|beginner|learn to|make your own|build your own|diy",
   "writing (group|night|circle|hour)|write[- ]in|critique|crit night",
   "co[- ]?working|work session|working group|open shop|open lab",
-  "training|apprenticeship|residency|clinic|tutorial",
+  "training|train|apprenticeship|residency|clinic|tutorial",
+  // DJ schools sell a "DJ Performance" course (343 Labs); a DJ night is a
+  // "DJ set". With both signals the audit leaves the label alone.
+  "dj performance",
   // Named family and educator making series that carry no generic keyword.
   "en familia|for educators",
   // Participatory game/tech-making. A playtest, a game jam, a hack night are

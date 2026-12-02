@@ -4,7 +4,7 @@ import type { CalEvent } from "../../src/types.ts";
 import { eventProblems } from "./event-rules.ts";
 
 const ev = (over: Partial<CalEvent>): CalEvent =>
-  ({ day: "Mon", date: "Dec 7", event: "Open Performance", where: "Movement Research, Lower East Side", venue: "Movement Research", cost: "TBD", category: "dance", flag: null, mode: "witness", start: null, end: null, note: null, url: "https://movementresearch.org/", uid: "e_1" }) as CalEvent;
+  ({ day: "Mon", date: "Dec 7", event: "Open Performance", where: "Movement Research, Lower East Side", venue: "Movement Research", cost: "TBD", category: "dance", flag: null, mode: "witness", start: null, end: null, note: null, url: "https://movementresearch.org/", uid: "e_1", ...over }) as CalEvent;
 
 test("the title that blocked a whole scan is caught one event at a time", () => {
   const bad = { ...ev({}), event: "Movement Research at the Judson Church - AoC" };
