@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-02T05:08:33.784Z",
+  "ranAt": "2026-12-02T16:58:05.097Z",
   "rows": {
     "e_c71aaab9398c": {
       "last": "2026-12-02",
@@ -41,16 +41,6 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_c2a9946df3c5": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_c1a3ed758606": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
     "e_8c403e265ef9": {
       "last": "2026-12-02",
       "result": "ok",
@@ -82,11 +72,6 @@
       "strikes": 0
     },
     "e_45a6f879e647": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_673767e41315": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
@@ -129,12 +114,12 @@
     "e_0882c10dc386": {
       "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_59148982daee": {
       "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_aa3ec03aa631": {
       "last": "2026-12-02",
@@ -179,14 +164,9 @@
     "e_98320c517945": {
       "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_58dc05017b38": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_c9d525463638": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
@@ -219,7 +199,7 @@
     "e_03ea1bd1b637": {
       "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_3bfe5cf82db3": {
       "last": "2026-12-02",
@@ -232,6 +212,21 @@
       "strikes": 0
     },
     "e_efc7093f1f38": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_a2e73752e267": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_eb2001785e81": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_45ab1d92e282": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
@@ -276,11 +271,6 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_70bf20ea9156": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
     "e_9214e6103ebb": {
       "last": "2026-12-02",
       "result": "ok",
@@ -292,16 +282,6 @@
       "strikes": 0
     },
     "e_b87bc0da59ac": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_c463fbe44054": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_99396123095e": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
@@ -324,7 +304,7 @@
     "e_ddfae53b282f": {
       "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_d1f1372a0e67": {
       "last": "2026-12-02",
@@ -334,7 +314,7 @@
     "e_01698a752d95": {
       "last": "2026-12-02",
       "result": "dead",
-      "strikes": 1
+      "strikes": 2
     },
     "e_c2c4516f824f": {
       "last": "2026-12-02",
@@ -371,11 +351,6 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_de0dac3c1703": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
     "e_aec2f5503cea": {
       "last": "2026-12-02",
       "result": "ok",
@@ -387,6 +362,21 @@
       "strikes": 0
     },
     "e_f846818ba749": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_c8177f8c98b9": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_c9b25dc19c59": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_c79ed326746c": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
@@ -411,22 +401,7 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_05ef64b81d19": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
     "e_8d1bcbf5be94": {
-      "last": "2026-12-02",
-      "result": "unreachable",
-      "strikes": 0
-    },
-    "e_701825901073": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_f0153326d382": {
       "last": "2026-12-02",
       "result": "unreachable",
       "strikes": 0
@@ -437,11 +412,6 @@
       "strikes": 0
     },
     "e_e36780b98bca": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_ab8b68368b46": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
@@ -467,11 +437,6 @@
       "strikes": 0
     },
     "e_52297a6b4630": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_f46963c4f415": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
@@ -511,17 +476,22 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_e4c64a561bd6": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
     "e_68185e39c22d": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_1a851f1947f2": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_e8e729b7ff08": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_4b41be991e02": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
@@ -546,22 +516,12 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_76159d120c89": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
     "e_b4e95c6b3fa5": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_4d7eccfa0764": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_abcc70a6a719": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
@@ -581,27 +541,7 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_d1cbbeab1b7d": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_d8c655348323": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_ed86a631b2fe": {
-      "last": "2026-12-02",
-      "result": "unreachable",
-      "strikes": 0
-    },
     "e_96723edb6595": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_b78c2acbd9c8": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
@@ -614,7 +554,7 @@
     "e_a0a389f909a4": {
       "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_ed46e3ca0e86": {
       "last": "2026-12-02",
@@ -629,12 +569,12 @@
     "e_1b78dafd6751": {
       "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_5b697ee1ed63": {
       "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_1da6e5355e0c": {
       "last": "2026-12-02",
@@ -654,7 +594,7 @@
     "e_8acbca3bb823": {
       "last": "2026-12-02",
       "result": "dead",
-      "strikes": 1
+      "strikes": 2
     },
     "e_db23bebd3217": {
       "last": "2026-12-02",
@@ -666,22 +606,7 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_41797ab41e0f": {
-      "last": "2026-12-02",
-      "result": "unreachable",
-      "strikes": 0
-    },
-    "e_73e908b535c0": {
-      "last": "2026-12-02",
-      "result": "unreachable",
-      "strikes": 0
-    },
     "e_84749d8b5734": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_64507191ffb5": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
@@ -704,7 +629,7 @@
     "e_e81b405200c3": {
       "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_0af6f77c1916": {
       "last": "2026-12-02",
@@ -714,19 +639,24 @@
     "e_7d48def49afc": {
       "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
-    "e_22c660170263": {
+    "e_37dfdb82e341": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_7ea271b943f4": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_9d453afd71cc": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_8868f6a54175": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_146c61fa0e4c": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
@@ -768,20 +698,10 @@
     },
     "e_7e7a188b1eb7": {
       "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
+      "result": "dead",
+      "strikes": 1
     },
     "e_670c101b8c89": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_a35acb4d7b9f": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_5cce4c8a661f": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
@@ -804,7 +724,7 @@
     "e_99a70cbaa352": {
       "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_fc851991442f": {
       "last": "2026-12-02",
@@ -814,6 +734,11 @@
     "e_d3484977aa53": {
       "last": "2026-12-02",
       "result": "unreachable",
+      "strikes": 0
+    },
+    "e_6fac68a4cf0b": {
+      "last": "2026-12-02",
+      "result": "ok",
       "strikes": 0
     },
     "e_bda23d706bd1": {
@@ -901,17 +826,22 @@
       "result": "ok",
       "strikes": 0
     },
+    "e_24b5b84aabfb": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_1ce22ca4587a": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
     "e_60e1f83515fa": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
     "e_e0f56cdba2f1": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_053d983c47fd": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
@@ -954,7 +884,7 @@
     "e_ac8024a45da9": {
       "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_ed36658dadca": {
       "last": "2026-12-02",
@@ -977,6 +907,26 @@
       "strikes": 0
     },
     "e_0ba2ad2ed3aa": {
+      "last": "2026-12-02",
+      "result": "unconfirmed",
+      "strikes": 2
+    },
+    "e_f6b917297e6a": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_8bc6ceb64b01": {
+      "last": "2026-12-02",
+      "result": "unconfirmed",
+      "strikes": 1
+    },
+    "e_fe83a0b6db62": {
+      "last": "2026-12-02",
+      "result": "unconfirmed",
+      "strikes": 1
+    },
+    "e_f5d18b80f6a2": {
       "last": "2026-12-02",
       "result": "unconfirmed",
       "strikes": 1
@@ -1024,7 +974,7 @@
     "e_126c5d7d3ca2": {
       "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_60cfa11bacb6": {
       "last": "2026-12-02",
@@ -1035,6 +985,16 @@
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
+    },
+    "e_e5707b1bb9e6": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_296c4154f299": {
+      "last": "2026-12-02",
+      "result": "dead",
+      "strikes": 1
     },
     "e_76a13d6311b2": {
       "last": "2026-12-02",
@@ -1082,11 +1042,6 @@
       "strikes": 0
     },
     "e_78c4bf53a658": {
-      "last": "2026-12-02",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_2d3856b06313": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
@@ -1146,6 +1101,11 @@
       "result": "ok",
       "strikes": 0
     },
+    "e_90bca46728a0": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
     "e_dd789af79787": {
       "last": "2026-12-02",
       "result": "ok",
@@ -1179,7 +1139,7 @@
     "e_b6fc2514cad4": {
       "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_1c29f37dd0f7": {
       "last": "2026-12-02",
@@ -1216,7 +1176,22 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_8dda4629ced9": {
+    "e_92ae6b2314f1": {
+      "last": "2026-12-02",
+      "result": "unconfirmed",
+      "strikes": 1
+    },
+    "e_b50fec2dfdc3": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_3e752ce2758e": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_13707af1ac0c": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
@@ -1256,15 +1231,10 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_829387682aae": {
-      "last": "2026-12-02",
-      "result": "unconfirmed",
-      "strikes": 1
-    },
     "e_1d9b8e2a00af": {
       "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_fad61fa7f1b3": {
       "last": "2026-12-02",
@@ -1346,6 +1316,11 @@
       "result": "ok",
       "strikes": 0
     },
+    "e_bbb1db7ac4d8": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
     "e_dba865770b18": {
       "last": "2026-12-02",
       "result": "ok",
@@ -1354,11 +1329,6 @@
     "e_d7659c9c79ae": {
       "last": "2026-12-02",
       "result": "ok",
-      "strikes": 0
-    },
-    "e_29c94ef11635": {
-      "last": "2026-12-02",
-      "result": "unreachable",
       "strikes": 0
     },
     "e_8d55cb9d0c40": {
@@ -1379,12 +1349,7 @@
     "e_ab7c30956742": {
       "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
-    },
-    "e_5bbd58e071ed": {
-      "last": "2026-12-02",
-      "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_19a910400e70": {
       "last": "2026-12-02",
@@ -1421,6 +1386,21 @@
       "result": "ok",
       "strikes": 0
     },
+    "e_837f6f48c289": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_b70b9aec4a0e": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_f544f6781499": {
+      "last": "2026-12-02",
+      "result": "unreachable",
+      "strikes": 0
+    },
     "e_33d23d5fa6f5": {
       "last": "2026-12-02",
       "result": "ok",
@@ -1454,7 +1434,17 @@
     "e_449cfe9930e7": {
       "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
+    },
+    "e_db6a2d914f22": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_91361942e456": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
     },
     "e_c3abb12bbd60": {
       "last": "2026-12-02",
@@ -1539,7 +1529,7 @@
     "e_781124026072": {
       "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_37a3ddcc90ce": {
       "last": "2026-12-02",
@@ -1554,7 +1544,7 @@
     "e_26480b9e3002": {
       "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_21fe077fae81": {
       "last": "2026-12-02",
@@ -1626,6 +1616,11 @@
       "result": "ok",
       "strikes": 0
     },
+    "e_952caf4174c8": {
+      "last": "2026-12-02",
+      "result": "unreachable",
+      "strikes": 0
+    },
     "e_ce743c9f3b5b": {
       "last": "2026-12-02",
       "result": "ok",
@@ -1633,17 +1628,12 @@
     },
     "e_6d1d06c50acf": {
       "last": "2026-12-02",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_d363acce52af": {
       "last": "2026-12-02",
       "result": "ok",
-      "strikes": 0
-    },
-    "e_ebc39d238047": {
-      "last": "2026-12-02",
-      "result": "unreachable",
       "strikes": 0
     },
     "e_0bad4d393e55": {
@@ -1659,12 +1649,12 @@
     "e_a156ca5c72aa": {
       "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_a3828cecbb9b": {
       "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_cfc910555653": {
       "last": "2026-12-02",
@@ -1701,7 +1691,17 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_b0b3d786e20a": {
+    "e_1642341824bd": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_dde92f438727": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_0dabeda352e3": {
       "last": "2026-12-02",
       "result": "unreachable",
       "strikes": 0
@@ -1723,7 +1723,7 @@
     },
     "e_9320831992ca": {
       "last": "2026-12-02",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_51a678829d3e": {
@@ -1741,12 +1741,12 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_056240e7ea36": {
+    "e_e68d7f69293d": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
     },
-    "e_a0a4dd38abed": {
+    "e_056240e7ea36": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
@@ -1755,11 +1755,6 @@
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
-    },
-    "e_d94958c868b1": {
-      "last": "2026-12-02",
-      "result": "unconfirmed",
-      "strikes": 1
     },
     "e_c44b38f1fd93": {
       "last": "2026-12-02",
@@ -1786,6 +1781,11 @@
       "result": "ok",
       "strikes": 0
     },
+    "e_c838a05ccdbc": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
     "e_ffa0f4a1665a": {
       "last": "2026-12-02",
       "result": "ok",
@@ -1802,6 +1802,11 @@
       "strikes": 0
     },
     "e_e081016f1e8a": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_a73afa6db103": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
@@ -1824,7 +1829,7 @@
     "e_7609a7feb305": {
       "last": "2026-12-02",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_42f5fc5baa6d": {
       "last": "2026-12-02",
@@ -1856,7 +1861,22 @@
       "result": "ok",
       "strikes": 0
     },
+    "e_d63de502caff": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_01e9ca2c4668": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
     "e_d74d8dcd7985": {
+      "last": "2026-12-02",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_b0beaa13b0d2": {
       "last": "2026-12-02",
       "result": "ok",
       "strikes": 0
@@ -1902,392 +1922,189 @@
       "strikes": 0
     }
   },
-  "remove": [],
+  "remove": [
+    {
+      "uid": "e_0882c10dc386",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_59148982daee",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_98320c517945",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_03ea1bd1b637",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_ddfae53b282f",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_01698a752d95",
+      "why": "Its page was gone on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_a0a389f909a4",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_1b78dafd6751",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_5b697ee1ed63",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_8acbca3bb823",
+      "why": "Its page was gone on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_e81b405200c3",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_7d48def49afc",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_99a70cbaa352",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_ac8024a45da9",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_0ba2ad2ed3aa",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_126c5d7d3ca2",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_b6fc2514cad4",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_1d9b8e2a00af",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_ab7c30956742",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_449cfe9930e7",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_781124026072",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_26480b9e3002",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_a156ca5c72aa",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_a3828cecbb9b",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    },
+    {
+      "uid": "e_7609a7feb305",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)"
+    }
+  ],
   "fill": [
     {
-      "uid": "e_9cf92c45b877",
-      "cost": "FREE",
-      "quote": "Become a member today! Join now to enjoy early access to exhibitions and events, unlimited free admission, guest privileges, and more.",
-      "page": "https://whitney.org/events/exhibition-tour-lichtenstein"
+      "uid": "e_eb2001785e81",
+      "url": "https://www.bronxarts.org/events/character-lab-workshop-with-artist-cory-tyler-2026-12-02.html",
+      "replaces": "https://www.bronxarts.org"
     },
     {
-      "uid": "e_af8566c414d0",
-      "cost": "FREE",
-      "quote": "Become a member today! Join now to enjoy early access to exhibitions and events, unlimited free admission, guest privileges, and more.",
-      "page": "https://whitney.org/events/untitled-america-exh-tour-2026"
+      "uid": "e_45ab1d92e282",
+      "url": "https://www.bronxarts.org/events/storytelling-as-a-studio-practice-a-conversation-with-artech-collective-2026-12-02.html",
+      "replaces": "https://www.bronxarts.org"
     },
     {
-      "uid": "e_c2a9946df3c5",
-      "cost": "FREE",
-      "quote": "Tickets Free with Museum admission. No reservations are … Join now to enjoy early access to exhibitions and events, unlimited free admission, guest privileges, and more.",
-      "page": "https://whitney.org/events/minnie-evans-tour"
+      "uid": "e_c79ed326746c",
+      "cost": "$15",
+      "quote": "Standard $15.00",
+      "page": "http://luma.com/7qlcpzcs"
     },
     {
-      "uid": "e_c1a3ed758606",
-      "cost": "FREE",
-      "quote": "Become a member today! Join now to enjoy early access to exhibitions and events, unlimited free admission, guest privileges, and more.",
-      "page": "https://whitney.org/events/closer-look-fall2026"
+      "uid": "e_e8e729b7ff08",
+      "cost": "$10–17.50",
+      "quote": "Tickets: $17.50 / $12 senior and students / $10 youth / free for MoMI members. There is a $1.50",
+      "page": "https://movingimage.org/event/new-york-new-york-2026/"
     },
     {
-      "uid": "e_bfd40dae0daf",
-      "cost": "$20–30",
-      "quote": "8:00 pm $25 advance$30 doors$20 STUDENT/SENIOR (w/ ID, SENIOR 65+ - advance and",
-      "page": "https://roulette.org/event/amelia-heintzelman-how-dogs-play-2/"
+      "uid": "e_37dfdb82e341",
+      "cost": "$640–750",
+      "quote": "9a - 5p (with an hour for lunch) Non-Members $750 Members $640",
+      "page": "https://www.eventbrite.com/e/machining-2-learn-to-turn-with-phil-2-sessions-tickets-2004970666235?aff=oddtdtcreator"
     },
     {
-      "uid": "e_fb773007ab59",
-      "cost": "FREE",
-      "quote": "FREE TICKETS",
-      "page": "https://www.filmlinc.org/films/all-of-a-sudden/"
+      "uid": "e_7ea271b943f4",
+      "cost": "$30",
+      "quote": "Standard $30.00",
+      "page": "http://luma.com/ep0o0w3e"
     },
     {
-      "uid": "e_4637bef7f271",
-      "cost": "FREE",
-      "quote": "FREE TICKETS",
-      "page": "https://www.filmlinc.org/films/bitter-christmas/"
-    },
-    {
-      "uid": "e_3bfe5cf82db3",
-      "cost": "$45",
-      "quote": "Standard $45.00",
-      "page": "https://luma.com/sh6bu0ru"
-    },
-    {
-      "uid": "e_efc7093f1f38",
-      "cost": "$35",
-      "quote": "Standard $35.00",
-      "page": "https://luma.com/a1lfcrio"
-    },
-    {
-      "uid": "e_c2c4516f824f",
-      "cost": "$265–290",
-      "quote": "$265(Members) | $290(General) … $265 (Members) | $290(General)",
-      "page": "https://www.dctvny.org/s/workshop/a1wUk0000005wxpIAA/Camera%20Movement?id=a1wUk0000005wxpIAA"
-    },
-    {
-      "uid": "e_eb5b9176503b",
-      "cost": "FREE",
-      "quote": "Sign Language interpretation for public programs is available free of charge upon request with three weeks’ advance notice.",
-      "page": "https://www.newmuseum.org/event/12-03-2026/"
-    },
-    {
-      "uid": "e_5d4a60b9e6d6",
-      "cost": "FREE",
-      "quote": "culminates with Performance Space New York’s Annual Holiday Party. Free RSVP",
-      "page": "https://performancespacenewyork.org/shows/holiday-party-art-workers/"
-    },
-    {
-      "uid": "e_144525040cf6",
-      "cost": "$185",
-      "quote": "0 $185.00",
-      "page": "https://urbanglass.org/classes/detail/paperweight-party-december"
-    },
-    {
-      "uid": "e_d1cbbeab1b7d",
-      "url": "https://www.wonderville.nyc/events/kq-monthly-byot-12-5-26",
+      "uid": "e_24b5b84aabfb",
+      "url": "https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-12-7-26",
       "replaces": "https://wonderville.nyc/events"
     },
     {
-      "uid": "e_d8c655348323",
-      "cost": "$20–30",
-      "url": "https://www.wonderville.nyc/events/rhythm-game-and-also-minions-and-nyan-neko-sugar-girls-rave-12-5-26",
-      "replaces": "https://wonderville.nyc/events",
-      "quote": "🎟️TICKETS IN BIO $20 EARLY BIRD $23 ADV TIER 1 $25 ADV TIER 2 $30 DOOR",
-      "page": "https://www.wonderville.nyc/events/rhythm-game-and-also-minions-and-nyan-neko-sugar-girls-rave-12-5-26"
+      "uid": "e_b50fec2dfdc3",
+      "cost": "$7–17.50",
+      "quote": "Tickets: $17.50 / $12 senior and students / $10 youth / $7 MoMI members. There is a $1.50 transaction fee",
+      "page": "https://movingimage.org/event/2001-a-space-odyssey-2026/"
     },
     {
-      "uid": "e_96723edb6595",
-      "cost": "FREE",
-      "quote": "12–3pm Free RSVP",
-      "page": "https://www.abronsartscenter.org/programs/LES-parranda2026"
-    },
-    {
-      "uid": "e_d8b9f38671d6",
-      "cost": "$25",
-      "quote": "Tickets ($25 - 0) ALL-ACCESS",
-      "page": "https://issueprojectroom.org/event/kou-records-presents-eric-wubbels-altarpiece-h-af-k-ben-greenberg"
-    },
-    {
-      "uid": "e_dc9cf836f2d0",
-      "cost": "$75",
-      "quote": "$75.00",
-      "page": "https://urbanglass.org/classes/detail/make-your-own-blown-glass-ornament-december"
-    },
-    {
-      "uid": "e_db23bebd3217",
-      "cost": "$430",
-      "quote": "Start Woodworking! Cutting Board - DEC $430.00",
-      "page": "https://www.makeville.com/classes/start-woodworking-2"
-    },
-    {
-      "uid": "e_7ee9ff69cea8",
-      "cost": "Sliding scale",
-      "quote": "Workshop cost: Free to attend with an option to donate. Sliding scale starting at $0.",
-      "page": "https://pioneerworks.org/classes/energy-build-dec-5"
-    },
-    {
-      "uid": "e_0d57ceebab8f",
-      "cost": "$30",
-      "quote": "6:00 - 7:30PM Workshop Fee: $30",
-      "page": "https://ailey.org/events/vogue-honey-balenciaga"
-    },
-    {
-      "uid": "e_7286b2d36a26",
-      "cost": "$8",
-      "quote": "TICKET PRICING $8 per participating child. If ticket price is a",
-      "page": "https://www.nycballet.com/educate/access-programs/autism-friendly-access-workshops"
-    },
-    {
-      "uid": "e_6a551408764d",
-      "cost": "$30",
-      "quote": "Add to calendar + Tickets: $30, $35",
-      "page": "https://donyc.com/events/2026/12/6/s-carey-tickets"
-    },
-    {
-      "uid": "e_7e7a188b1eb7",
-      "cost": "$165",
-      "quote": "Group Basics: Intro to B&W Printing $165.00",
-      "page": "https://www.gowanusdarkroom.com/workshops-calendar/2022/10/5/basics-bampw-printing-group-workshop-ht5s2-krxdy-8y55m-6ynhp-3xj94-cgkd8-sta8r-ysajn-8lxss-klsnj-6945m-26cn8-f9d33-m3m5k-7p7mj-jme3m-dgdzr-x39tg-ecbew-kbtep-8scnn"
-    },
-    {
-      "uid": "e_670c101b8c89",
-      "cost": "FREE",
-      "quote": "This event is FREE and OPEN TO THE PUBLIC. BRAC is committed to making environmental and",
-      "page": "https://www.bronxriverart.org/events-detail.cfm?recordID=401"
-    },
-    {
-      "uid": "e_a35acb4d7b9f",
-      "cost": "$50",
-      "quote": "Ticket Price $50.00",
-      "page": "https://luma.com/lk6m5p0k?lm_source=embed"
-    },
-    {
-      "uid": "e_5b0afc3df250",
-      "cost": "FREE",
-      "quote": "Day programs are designed for families with children ages 4–12 and free admission to Family Day is reserved for families with",
-      "page": "https://www.newmuseum.org/event/12-06-2026/"
-    },
-    {
-      "uid": "e_4922b28e4f22",
-      "cost": "Sliding scale",
-      "quote": "Dec 7 | Doors: 6:30pm, Reading: 7:00pm Pay what you can with RSVP!",
-      "page": "https://performancespacenewyork.org/shows/material/"
-    },
-    {
-      "uid": "e_18632fb94063",
-      "cost": "$560",
-      "quote": "Furniture Making: Table - DEC $560.00",
-      "page": "https://www.makeville.com/classes/furniture-making-table"
-    },
-    {
-      "uid": "e_83a1a90cee8b",
-      "cost": "From $25",
-      "quote": "Tickets start at $25",
-      "page": "https://www.recessart.org/events/650-open-secret-a-speakeasy-fundraiser"
-    },
-    {
-      "uid": "e_2fa0ad03681f",
+      "uid": "e_1642341824bd",
       "cost": "FREE",
       "quote": "FREE TICKETS",
-      "page": "https://www.filmlinc.org/films/across-movi-verse-j-hoberman/"
+      "page": "https://www.filmlinc.org/films/la-gradiva/"
     },
     {
-      "uid": "e_ed36658dadca",
-      "cost": "$5 suggested",
-      "quote": "No reservations are required, a suggested donation of $5 will be accepted at the door.",
-      "page": "https://movementresearch.org/events/1467/?event=47300"
+      "uid": "e_e68d7f69293d",
+      "cost": "$10–17.50",
+      "quote": "Tickets: $17.50 / $12 senior and students / $10 youth / free for MoMI members. There is a $1.50",
+      "page": "https://movingimage.org/event/the-nightmare-before-christmas-3d-2026/"
     },
     {
-      "uid": "e_60cfa11bacb6",
-      "cost": "$225–550",
-      "quote": "FEE $225–$550",
-      "page": "https://brooklynzen.org/events/event/five-day-rohatsu-sesshin-ango-closing-ceremony-dec-9-13/"
+      "uid": "e_c838a05ccdbc",
+      "cost": "$10–17.50",
+      "quote": "Tickets: $17.50 / $12 senior and students / $10 youth / free for MoMI members. There is a $1.50",
+      "page": "https://movingimage.org/event/the-muppet-christmas-carol-the-uncut-version/2026-12-20/"
     },
     {
-      "uid": "e_a62f64a4d688",
-      "cost": "$18",
-      "quote": "Doors at 7, program starts at 7:30 Admission $18",
-      "page": "https://www.e-flux.com/events/6783411/event-scores-by-alison-knowles/"
-    },
-    {
-      "uid": "e_78c4bf53a658",
-      "cost": "From $30",
-      "quote": "DECEMBER 10-12, 7:30PM TICKETS START AT $30",
-      "page": "https://newyorklivearts.org/event/condolence-or-a-rug-an-elf/"
-    },
-    {
-      "uid": "e_c755117581f0",
+      "uid": "e_a73afa6db103",
       "cost": "$20–30",
-      "quote": "8:00 pm $25 advance$30 doors$20 STUDENT/SENIOR (w/ ID, SENIOR 65+ - advance and",
-      "page": "https://roulette.org/event/darmstadt-at-80-festival-mivos-quartet-rebecca-saunders-herbert-brun-yaron-deutsch-gbsr-duo/"
+      "quote": "6:00 pm $25 advance$30 doors$20 STUDENT/SENIOR (w/ ID, SENIOR 65+ - advance and",
+      "page": "https://roulette.org/event/phill-niblock-winter-solstice-2026/"
     },
     {
-      "uid": "e_f0ca3511afa5",
-      "cost": "$50–100 sliding scale",
-      "quote": "Sliding scale … Registration is available for both sessions on a sliding scale of $50-$100.",
-      "page": "https://movementresearch.org/workshops/3060/?event=45522"
+      "uid": "e_d63de502caff",
+      "cost": "$10–17.50",
+      "quote": "Tickets: $17.50 / $12 senior and students / $10 youth / free for MoMI members. There is a $1.50",
+      "page": "https://movingimage.org/event/the-muppet-christmas-carol-the-uncut-version/2026-12-26/"
     },
     {
-      "uid": "e_e87a8eb952a0",
-      "cost": "FREE",
-      "quote": "Sign Language interpretation for public programs is available free of charge upon request with three weeks’ advance notice.",
-      "page": "https://www.newmuseum.org/event/12-10-2026/"
-    },
-    {
-      "uid": "e_24ff514bd382",
-      "cost": "$20–40",
-      "quote": "December 11–12 at 7 PM Orchestra: $40 Balcony: $30 Access Tickets: $20 Purchase Tickets 50 minutes, no intermission Jerome Robbins Theater Limited number of $20 Access Tickets available",
-      "page": "https://baryshnikovarts.org/performances/toad-mountain/"
-    },
-    {
-      "uid": "e_7cccfbda6cf1",
-      "cost": "$20–30",
-      "quote": "8:00 pm $25 advance$30 doors$20 STUDENT/SENIOR (w/ ID, SENIOR 65+ - advance and",
-      "page": "https://roulette.org/event/darmstadt-at-80-international-contemporary-ensemble-x-tri-centric-anthony-braxtons-thunder-music/"
-    },
-    {
-      "uid": "e_87bcda6ea4bd",
-      "cost": "$25",
-      "quote": "In-person Tuition: $25",
-      "page": "https://wp.writingclasses.com/courses/write-in-nyc/wi1p9a27-2h-6/"
-    },
-    {
-      "uid": "e_43defe8841a2",
-      "cost": "$17",
-      "quote": "Tickets ($17 - 12) ALL-ACCESS",
-      "page": "https://issueprojectroom.org/event/joel-watson"
-    },
-    {
-      "uid": "e_95046ed0d07e",
-      "cost": "From $64",
-      "quote": "From 64 US dollars From $64",
-      "page": "https://learning.powerhousearts.org/service-page/ripple-rip-marbling-collage-2?referral=service_list_widget"
-    },
-    {
-      "uid": "e_05fb4613160c",
-      "cost": "$165",
-      "quote": "Group Basics: Intro to Color Printing $165.00",
-      "page": "https://www.gowanusdarkroom.com/workshops-calendar/2022/10/5/basics-bampw-printing-group-workshop-ht5s2-krxdy-n2mgh-h43e8-7w7tj-pwmr9-7gkzy"
-    },
-    {
-      "uid": "e_a7422740ec89",
-      "cost": "$150",
-      "quote": "Admission for this event only is $150 for one person, $250 for you and a guest, or $300",
-      "page": "https://www.harvestworks.org/event/harvestworks-sustaining-circle-winter-2026/"
-    },
-    {
-      "uid": "e_ad8afabad1af",
-      "cost": "FREE",
-      "quote": "Dec 12, Saturday, 6 p.m. Free Admission",
-      "page": "https://dixonplace.org/performances/nyc-drawing-the-dance-artshow-2026/"
-    },
-    {
-      "uid": "e_359bc7777b65",
-      "cost": "FREE",
-      "quote": "Sat, Dec 12, 2026 | 12:30-1:30pm Free event",
-      "page": "https://movementresearch.org/events/1428/?event=46306"
-    },
-    {
-      "uid": "e_89f65a9fdaf4",
-      "cost": "$30",
-      "quote": "3:30 - 5:00PM In-Studio Workshop Fee: $30",
-      "page": "https://ailey.org/events/ailey-classics-sarita-allen"
-    },
-    {
-      "uid": "e_acc23903542b",
-      "cost": "$20–30",
-      "quote": "Museum Member $20 Non-Member $30",
-      "page": "https://noguchi.app.neoncrm.com/forms/artists-at-noguchi-martha-graham-dance-company-dec-12-2026-registration"
-    },
-    {
-      "uid": "e_978ebc84fc3a",
-      "cost": "Sliding scale",
-      "quote": "Oct. 4-Dec. 13 Pay what you can with RSVP!",
-      "page": "https://performancespacenewyork.org/shows/open-movement-fall-26/"
-    },
-    {
-      "uid": "e_e2ef9d0fce67",
-      "cost": "FREE",
-      "quote": "Enjoy free admission to the Studio Museum in Harlem every Sunday with … visitors of all ages, including children and their families. Though admission is free, tickets are required. Advanced ticket",
-      "page": "https://www.studiomuseum.org/events/studio-sunday-1213"
-    },
-    {
-      "uid": "e_5c4a06ea5426",
-      "cost": "$700",
-      "quote": "700 US dollars $700",
-      "page": "https://mgc.powerhousearts.org/service-page/intro-to-intaglio?referral=service_list_widget"
-    },
-    {
-      "uid": "e_d39a785aa9dd",
-      "cost": "$5 suggested",
-      "quote": "In-Person This is a FREE event, a suggested $5 donation is encouraged and appreciated!",
-      "page": "https://movementresearch.org/events/1460/?event=45860"
-    },
-    {
-      "uid": "e_4ae795e0ee3e",
-      "cost": "$20–40",
-      "quote": "December 17 at 7 PM Orchestra: $40 Balcony: $30 Access Tickets: $20 Purchase Tickets 60 minutes, no intermission Jerome Robbins Theater Limited number of $20 Access Tickets available",
-      "page": "https://baryshnikovarts.org/performance/sullivan-fortner/"
-    },
-    {
-      "uid": "e_ad9a6914dff5",
-      "cost": "$20–30",
-      "quote": "8:00 pm $25 advance$30 doors$20 STUDENT/SENIOR (w/ ID, SENIOR 65+ - advance and",
-      "page": "https://roulette.org/event/ka-baird-chris-ryan-williams-leila-bordreuil-luke-stewart/"
-    },
-    {
-      "uid": "e_bb6ffcf78230",
-      "cost": "FREE",
-      "quote": "Sign Language interpretation for public programs is available free of charge upon request with three weeks’ advance notice.",
-      "page": "https://www.newmuseum.org/event/12-17-2026/"
-    },
-    {
-      "uid": "e_200743c833db",
-      "cost": "$30",
-      "quote": "6:30 - 8:00PM Workshop Fee: $30",
-      "page": "https://ailey.org/events/zumba-holiday-party"
-    },
-    {
-      "uid": "e_c2cde2703b54",
-      "cost": "$25",
-      "quote": "7:30 - 9:00PM Workshop Fee: $25",
-      "page": "https://ailey.org/events/intro-heels-workshop-aaron-thomas-dec-2026"
-    },
-    {
-      "uid": "e_cc4c890644dd",
-      "cost": "$27",
-      "quote": "Tickets ($27 - 0) ALL-ACCESS",
-      "page": "https://issueprojectroom.org/event/leila-bordreuil-numinosum"
-    },
-    {
-      "uid": "e_9320831992ca",
-      "cost": "$125",
-      "quote": "Regular Price $125.00",
-      "page": "https://www.brooklyncraftcompany.com/products/create-celebrate-a-craft-party-for-diy-gift-making-full-party-pass-copy"
-    },
-    {
-      "uid": "e_bcb9088e8085",
-      "cost": "FREE",
-      "quote": "Language: $0.00",
-      "page": "https://urbanglass.org/classes/detail/make-it-pop-intro-to-color-drops-weekend"
-    },
-    {
-      "uid": "e_c44b38f1fd93",
-      "cost": "$6–20",
-      "quote": "get tickets Adults $20 · Students $14 · Seniors $10 · Children 8–12 $6",
-      "page": "https://powerhousearts.org/prado"
-    },
-    {
-      "uid": "e_93e85e4cfaf8",
-      "cost": "$30",
-      "quote": "7 p.m. $30 Early Bird until Dec 2",
-      "page": "https://dixonplace.org/performances/303030-2026/"
-    },
-    {
-      "uid": "e_5bf81ffc9b59",
-      "cost": "$25–80",
-      "quote": "FEE $25–$80",
-      "page": "https://brooklynzen.org/events/event/new-years-eve-sit/"
+      "uid": "e_01e9ca2c4668",
+      "cost": "$10–17.50",
+      "quote": "Tickets: $17.50 / $12 senior and students / $10 youth / free for MoMI members. There is a $1.50",
+      "page": "https://movingimage.org/event/return-to-oz/2026-12-26/"
     }
   ],
   "filled": [
@@ -2336,18 +2153,8 @@
       "replaces": "https://www.judson.org/calendar"
     },
     {
-      "uid": "e_abcc70a6a719",
-      "url": "https://www.judson.org/calendar/peoples-voice-cafe-12-5-26",
-      "replaces": "https://www.judson.org/calendar"
-    },
-    {
       "uid": "e_c0985d0fea39",
       "cost": "$25–75 sliding scale"
-    },
-    {
-      "uid": "e_146c61fa0e4c",
-      "url": "https://www.judson.org/calendar/sunday-service-12-6-26",
-      "replaces": "https://www.judson.org/calendar"
     },
     {
       "uid": "e_bedce32debe5",
@@ -2380,6 +2187,242 @@
     {
       "uid": "e_72207f368a79",
       "cost": "$10–12"
+    },
+    {
+      "uid": "e_9cf92c45b877",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_af8566c414d0",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_bfd40dae0daf",
+      "cost": "$20–30"
+    },
+    {
+      "uid": "e_fb773007ab59",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_4637bef7f271",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_3bfe5cf82db3",
+      "cost": "$45"
+    },
+    {
+      "uid": "e_efc7093f1f38",
+      "cost": "$35"
+    },
+    {
+      "uid": "e_c2c4516f824f",
+      "cost": "$265–290"
+    },
+    {
+      "uid": "e_eb5b9176503b",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_5d4a60b9e6d6",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_144525040cf6",
+      "cost": "$185"
+    },
+    {
+      "uid": "e_96723edb6595",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_d8b9f38671d6",
+      "cost": "$25"
+    },
+    {
+      "uid": "e_dc9cf836f2d0",
+      "cost": "$75"
+    },
+    {
+      "uid": "e_db23bebd3217",
+      "cost": "$430"
+    },
+    {
+      "uid": "e_7ee9ff69cea8",
+      "cost": "Sliding scale"
+    },
+    {
+      "uid": "e_0d57ceebab8f",
+      "cost": "$30"
+    },
+    {
+      "uid": "e_7286b2d36a26",
+      "cost": "$8"
+    },
+    {
+      "uid": "e_6a551408764d",
+      "cost": "$30"
+    },
+    {
+      "uid": "e_7e7a188b1eb7",
+      "cost": "$165"
+    },
+    {
+      "uid": "e_670c101b8c89",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_5b0afc3df250",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_4922b28e4f22",
+      "cost": "Sliding scale"
+    },
+    {
+      "uid": "e_18632fb94063",
+      "cost": "$560"
+    },
+    {
+      "uid": "e_83a1a90cee8b",
+      "cost": "From $25"
+    },
+    {
+      "uid": "e_2fa0ad03681f",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_ed36658dadca",
+      "cost": "$5 suggested"
+    },
+    {
+      "uid": "e_60cfa11bacb6",
+      "cost": "$225–550"
+    },
+    {
+      "uid": "e_a62f64a4d688",
+      "cost": "$18"
+    },
+    {
+      "uid": "e_78c4bf53a658",
+      "cost": "From $30"
+    },
+    {
+      "uid": "e_c755117581f0",
+      "cost": "$20–30"
+    },
+    {
+      "uid": "e_f0ca3511afa5",
+      "cost": "$50–100 sliding scale"
+    },
+    {
+      "uid": "e_e87a8eb952a0",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_24ff514bd382",
+      "cost": "$20–40"
+    },
+    {
+      "uid": "e_7cccfbda6cf1",
+      "cost": "$20–30"
+    },
+    {
+      "uid": "e_87bcda6ea4bd",
+      "cost": "$25"
+    },
+    {
+      "uid": "e_43defe8841a2",
+      "cost": "$17"
+    },
+    {
+      "uid": "e_95046ed0d07e",
+      "cost": "From $64"
+    },
+    {
+      "uid": "e_05fb4613160c",
+      "cost": "$165"
+    },
+    {
+      "uid": "e_a7422740ec89",
+      "cost": "$150"
+    },
+    {
+      "uid": "e_ad8afabad1af",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_359bc7777b65",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_89f65a9fdaf4",
+      "cost": "$30"
+    },
+    {
+      "uid": "e_acc23903542b",
+      "cost": "$20–30"
+    },
+    {
+      "uid": "e_978ebc84fc3a",
+      "cost": "Sliding scale"
+    },
+    {
+      "uid": "e_e2ef9d0fce67",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_5c4a06ea5426",
+      "cost": "$700"
+    },
+    {
+      "uid": "e_d39a785aa9dd",
+      "cost": "$5 suggested"
+    },
+    {
+      "uid": "e_4ae795e0ee3e",
+      "cost": "$20–40"
+    },
+    {
+      "uid": "e_ad9a6914dff5",
+      "cost": "$20–30"
+    },
+    {
+      "uid": "e_bb6ffcf78230",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_200743c833db",
+      "cost": "$30"
+    },
+    {
+      "uid": "e_c2cde2703b54",
+      "cost": "$25"
+    },
+    {
+      "uid": "e_cc4c890644dd",
+      "cost": "$27"
+    },
+    {
+      "uid": "e_9320831992ca",
+      "cost": "$125"
+    },
+    {
+      "uid": "e_bcb9088e8085",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_c44b38f1fd93",
+      "cost": "$6–20"
+    },
+    {
+      "uid": "e_93e85e4cfaf8",
+      "cost": "$30"
+    },
+    {
+      "uid": "e_5bf81ffc9b59",
+      "cost": "$25–80"
     }
   ],
   "declined": [],
