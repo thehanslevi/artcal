@@ -1,5 +1,6 @@
 import type { CalEvent } from "../../src/types";
 import { parseEventDate } from "../../src/lib/dates";
+import { balanceKey } from "./venue-identity.ts";
 
 /**
  * How much of the calendar one venue may take.
@@ -22,8 +23,10 @@ export const REPEAT_DAYS = 28;
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
+// Counted by the venue an event comes from (see venue-identity.ts), so one
+// place spelled three ways is still one venue to the caps.
 function venueKey(e: CalEvent): string {
-  return (e.venue || e.where.split(",")[0] || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  return balanceKey(e);
 }
 
 function titleKey(e: CalEvent): string {

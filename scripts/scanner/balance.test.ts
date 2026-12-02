@@ -35,3 +35,14 @@ test("past events are history and are never dropped", () => {
   const events = ["Nov 2", "Nov 3", "Nov 4", "Nov 5"].map((d, i) => ev(d, `Show ${i}`, "Bar", "witness"));
   assert.equal(balanceUpcoming(events, today).kept.length, 4);
 });
+
+test("one venue spelled three ways is one venue to the caps", async () => {
+  const { withoutAddress, canonicalVenueName } = await import("./venue-identity.ts");
+  assert.equal(withoutAddress("NYC Resistor 87 Third Avenue Brooklyn"), "NYC Resistor");
+  assert.equal(withoutAddress("NYCResistor 87 3rd Ave Brooklyn"), "NYCResistor");
+  assert.equal(withoutAddress("Studio 54"), "Studio 54");
+  assert.equal(canonicalVenueName("NYCResistor 87 3rd Ave Brooklyn", "https://www.nycresistor.com/event/x"), "NYC Resistor");
+  const mk = (d: string, venue: string) => ({ ...ev(d, `Class ${d}`, venue, "make"), url: "https://www.nycresistor.com/event/" + d.replace(" ", "") }) as CalEvent;
+  const { kept } = balanceUpcoming([mk("Dec 1", "NYC Resistor"), mk("Dec 2", "NYC Resistor 87 Third Avenue Brooklyn"), mk("Dec 3", "NYCResistor 87 3rd Ave Brooklyn")], today);
+  assert.equal(kept.length, 2);
+});

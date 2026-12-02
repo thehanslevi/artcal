@@ -17,6 +17,7 @@ import { resolve } from "node:path";
 import type { CalEvent, EventsData } from "../src/types.ts";
 import { parseEventDate, today as startOfToday } from "../src/lib/dates.ts";
 import { balanceUpcoming } from "./scanner/balance.ts";
+import { canonicalVenueName } from "./scanner/venue-identity.ts";
 import { ELSEWHERE_RE, NOT_ART_RE } from "./scanner/gates.ts";
 
 const EVENTS = resolve("src/data/events.json");
@@ -47,6 +48,18 @@ function whyRemove(e: CalEvent): string | null {
   return null;
 }
 
+// One name per venue on what's stored, too (see venue-identity.ts).
+let renamed = 0;
+for (const e of data.weeks.flatMap((w) => w.events)) {
+  if (!upcoming(e) || !e.venue) continue;
+  const name = canonicalVenueName(e.venue, e.url);
+  if (name !== e.venue) {
+    console.log(`rename  ${e.date.padEnd(11)} ${e.venue} → ${name}`);
+    if (!dry) e.venue = name;
+    renamed += 1;
+  }
+}
+
 const gone = new Set<CalEvent>();
 for (const e of data.weeks.flatMap((w) => w.events)) {
   if (!upcoming(e)) continue;
@@ -66,7 +79,7 @@ for (const { event: e, why } of dropped) {
   console.log(`drop    ${e.date.padEnd(11)} ${e.event} · ${e.venue ?? e.where} (${why})`);
 }
 
-if (!dry && gone.size) {
+if (!dry && (gone.size || renamed)) {
   data.weeks = data.weeks
     .map((w) => ({ ...w, events: w.events.filter((e) => !gone.has(e)) }))
     .filter((w) => w.events.length > 0);
@@ -75,5 +88,5 @@ if (!dry && gone.size) {
 }
 console.log(
   `${dry ? "Would take" : "Took"} ${gone.size} upcoming events off: ` +
-    `${gone.size - dropped.length} removed for good, ${dropped.length} over a venue's share.`,
+    `${gone.size - dropped.length} removed for good, ${dropped.length} over a venue's share; ${renamed} venue names tidied.`,
 );
