@@ -122,5 +122,17 @@ test("venues off the calendar stay off, by their site or their name, newsletters
   assert.ok(offCalendar({ url: "https://urbanglass.org/classes/x", venue: "Somewhere", where: "" }));
   assert.ok(offCalendar({ url: "https://www.brooklynclayindustries.com/c", venue: "BCI Studio - Building 62", where: "" }));
   assert.ok(offCalendar({ url: null, venue: "", where: "UrbanGlass, 647 Fulton St" }));
-  assert.equal(offCalendar({ url: "https://www.bkmetalworks.com/calendar", venue: "Brooklyn Metal Works", where: "" }), null);
+  assert.ok(offCalendar({ url: "https://www.bkmetalworks.com/calendar", venue: "Brooklyn Metal Works", where: "" }));
+  assert.equal(offCalendar({ url: "https://rbpmw-efanyc.org/x", venue: "Robert Blackburn Printmaking Workshop", where: "" }), null);
+});
+
+test("pottery, jewelry and shoemaking classes stay off; exhibitions and other classes don't", async () => {
+  const { unwantedCraftClass } = await import("./gates.ts");
+  for (const t of ["Saturday Morning Beginner Wheel!", "Pottery: Handbuilding", "Intro to Glaze w/Matt Katz", "Welcome to BKMW: Jewelry with Foley", "The Essential Bezel", "HOLD: Jewelry Making Class", "Introduction to Shoe Making", "2-day Slides & Mule Making Workshop", "8 Week Ceramic Session – Williamsburg"]) {
+    assert.ok(unwantedCraftClass({ event: t, mode: "make" }), t);
+  }
+  for (const t of ["Drypoint & Stencil Monoprint", "Intro to Wet Plate", "Introduction to Kiln Cast Glass", "Darkroom 101"]) {
+    assert.ok(!unwantedCraftClass({ event: t, mode: "make" }), t);
+  }
+  assert.ok(!unwantedCraftClass({ event: "Vestiges: ceramics by YoonJee Kwak", mode: "witness" }));
 });

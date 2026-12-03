@@ -12,6 +12,7 @@ import {
 } from "../lib/dates";
 import { isFree } from "../lib/cost";
 import { foldByVenue } from "../lib/fold";
+import { classesFirstEachDay } from "../lib/day-order";
 import { PAST_COUNT, type PastStatus } from "../lib/events";
 import { buildPickIndex, pickId } from "../lib/picks";
 import { showPastFinds } from "../lib/show-past";
@@ -255,7 +256,8 @@ export function Calendar({
         </div>
       </div>
       {(viewMode === "single" && !weekendOnly ? [focused] : shownWeeks).map((week) => {
-        const weekEvents = week.visible;
+        // Classes before shows within each day (lib/day-order.ts).
+        const weekEvents = classesFirstEachDay(week.visible);
         return (
           <section
             key={week.label}
