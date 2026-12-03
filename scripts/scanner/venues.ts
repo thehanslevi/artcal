@@ -450,14 +450,6 @@ export const VENUES: Venue[] = [
     fetch: "playwright",
   },
   {
-    name: "BKLYN CLAY",
-    url: "https://www.bklynclay.com/classes",
-    category: "making",
-    defaultMode: "make",
-    whereTemplate: "BKLYN CLAY, 63 Flushing Ave, Bldg 280, Navy Yard",
-    fetch: "playwright",
-  },
-  {
     name: "Greenwich House Pottery",
     url: "https://greenwichhouse.org/pottery/classes/",
     category: "making",
@@ -587,32 +579,11 @@ export const VENUES: Venue[] = [
     whereTemplate: "Artshack Brooklyn, 1345 Dean St, Bed-Stuy",
   },
   {
-    name: "Choplet Ceramic Studio",
-    url: "https://choplet.com/ceramic-classes/",
-    category: "making",
-    defaultMode: "make",
-    whereTemplate: "Choplet, 238 Grand St, Williamsburg",
-  },
-  {
     name: "Gasworks NYC",
     url: "https://www.gasworksnyc.com/",
     category: "making",
     defaultMode: "make",
     whereTemplate: "Gasworks NYC, South Slope, Brooklyn",
-  },
-  {
-    name: "BrickHouse Ceramic Art Center",
-    url: "https://brickhouseny.com/pages/classes-overview",
-    category: "making",
-    defaultMode: "make",
-    whereTemplate: "BrickHouse Ceramic Art Center, Long Island City",
-  },
-  {
-    name: "Brooklyn Metal Works",
-    url: "https://www.bkmetalworks.com/classes",
-    category: "making",
-    defaultMode: "make",
-    whereTemplate: "Brooklyn Metal Works, 640 Dean St, Prospect Heights",
   },
   {
     name: "Craftsman Ave",
@@ -755,20 +726,6 @@ export const VENUES: Venue[] = [
     category: "making",
     defaultMode: "make",
     whereTemplate: "Manny Cantor Center, 197 East Broadway, Lower East Side",
-  },
-  {
-    name: "Scratch Ceramics",
-    url: "https://www.scratchceramics.com/",
-    category: "making",
-    defaultMode: "make",
-    whereTemplate: "Scratch Ceramics, 658 Woodward Ave, Ridgewood",
-  },
-  {
-    name: "Uptown Clay",
-    url: "https://www.uptown-clay.com/",
-    category: "making",
-    defaultMode: "make",
-    whereTemplate: "Uptown Clay, 4470 Broadway, Washington Heights",
   },
   {
     name: "AlterWork Studios",
@@ -1189,14 +1146,6 @@ export const VENUES: Venue[] = [
     notes: "From Spaces; unprobed as of 2026-11-30.",
   },
   {
-    name: "Bushwick Ceramics",
-    url: "https://www.bushwickceramics.com/availableclasses",
-    category: "making",
-    defaultMode: "make",
-    whereTemplate: "Bushwick Ceramics",
-    notes: "From Directory; unprobed as of 2026-11-30.",
-  },
-  {
     name: "Mobile Print Power",
     url: "https://mobileprintpower.com/",
     category: "making",
@@ -1333,38 +1282,6 @@ export const VENUES: Venue[] = [
     notes: "From Directory; unprobed as of 2026-11-30.",
   },
   {
-    name: "Mugi Pottery",
-    url: "https://mugipottery.com",
-    category: "making",
-    defaultMode: "make",
-    whereTemplate: "Mugi Pottery, Upper West Side",
-    notes: "From Directory; unprobed as of 2026-11-30.",
-  },
-  {
-    name: "Myrtle’s Clayhouse",
-    url: "https://myrtlesclayhouse.com",
-    category: "making",
-    defaultMode: "make",
-    whereTemplate: "Myrtle’s Clayhouse, Ridgewood",
-    notes: "From Directory; unprobed as of 2026-11-30.",
-  },
-  {
-    name: "Clayworks on Columbia",
-    url: "https://clayworksoncolumbia.org",
-    category: "making",
-    defaultMode: "make",
-    whereTemplate: "Clayworks on Columbia, Columbia Waterfront",
-    notes: "From Directory; unprobed as of 2026-11-30.",
-  },
-  {
-    name: "The Potter’s Wheel",
-    url: "https://potterswheelny.com",
-    category: "making",
-    defaultMode: "make",
-    whereTemplate: "The Potter’s Wheel, Kew Gardens",
-    notes: "From Directory; unprobed as of 2026-11-30.",
-  },
-  {
     name: "Downtown Music Gallery",
     url: "https://www.downtownmusicgallery.com/",
     category: "sound",
@@ -1392,4 +1309,9 @@ export const VENUES: Venue[] = [
   // Off the calendar at H.R.L.'s request, 2026-12-03: UrbanGlass, Brooklyn Clay
   // Industries (scripts/scanner/off-calendar.ts keeps them off). Both stay in
   // the Directory.
+  // Off the calendar at H.R.L.'s request, 2026-12-03: no pottery, jewelry or
+  // shoemaking classes. Brooklyn Metal Works and ten ceramics studios are listed
+  // in scripts/scanner/off-calendar.ts; the classes themselves are gated
+  // wherever they come from (CRAFT_CLASS_RE in gates.ts). All stay in the
+  // Directory.
 ];
