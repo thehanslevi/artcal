@@ -18,7 +18,7 @@ import type { CalEvent, EventsData } from "../src/types.ts";
 import { parseEventDate, today as startOfToday } from "../src/lib/dates.ts";
 import { balanceUpcoming } from "./scanner/balance.ts";
 import { canonicalVenueName } from "./scanner/venue-identity.ts";
-import { ELSEWHERE_RE, NOT_ART_RE } from "./scanner/gates.ts";
+import { ELSEWHERE_RE, NOT_ART_RE, unwantedCraftClass } from "./scanner/gates.ts";
 import { offCalendar } from "./scanner/off-calendar.ts";
 
 const EVENTS = resolve("src/data/events.json");
@@ -39,6 +39,7 @@ const upcoming = (e: CalEvent) => {
 function whyRemove(e: CalEvent): string | null {
   const off = offCalendar(e);
   if (off) return off;
+  if (unwantedCraftClass(e)) return "No pottery, jewelry or shoemaking classes on the calendar (H.R.L., 2026-12-03)";
   if (NOT_ART_RE.test(e.event)) return "Not an art event (a venue's bar night, closure or pop-up)";
   if (ELSEWHERE_RE.test(e.event) || ELSEWHERE_RE.test(e.where)) return "Not in New York City";
   return null;

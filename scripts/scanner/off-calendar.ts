@@ -7,6 +7,9 @@ import { hostOf } from "../../src/lib/host.ts";
  * either. Taking a venue off the calendar doesn't take it out of the
  * Directory or Spaces.
  */
+const CRAFT_WHY =
+  "Off the event calendar at H.R.L.'s request (2026-12-03): no pottery, jewelry or shoemaking classes. Still in the Directory.";
+
 export const OFF_CALENDAR: { name: string; hosts: string[]; names: RegExp; why: string }[] = [
   {
     name: "Brooklyn Shoe Space",
@@ -25,6 +28,72 @@ export const OFF_CALENDAR: { name: string; hosts: string[]; names: RegExp; why: 
     hosts: ["brooklynclayindustries.com"],
     names: /\bbrooklyn clay industries\b|\bbci studio\b/i,
     why: "Off the event calendar at H.R.L.'s request (2026-12-03). Still in the Directory.",
+  },
+  {
+    name: "Brooklyn Metal Works",
+    hosts: ["bkmetalworks.com"],
+    names: /\bbrooklyn metal ?works\b|\bbkmw\b/i,
+    why: CRAFT_WHY,
+  },
+  {
+    name: "Myrtle’s Clayhouse",
+    hosts: ["myrtlesclayhouse.com"],
+    names: /\bmyrtle[’']?s clayhouse\b/i,
+    why: CRAFT_WHY,
+  },
+  {
+    name: "Bushwick Ceramics",
+    hosts: ["bushwickceramics.com"],
+    names: /\bbushwick ceramics\b/i,
+    why: CRAFT_WHY,
+  },
+  {
+    name: "BrickHouse Ceramic Art Center",
+    hosts: ["brickhouseny.com"],
+    names: /\bbrickhouse ceramic/i,
+    why: CRAFT_WHY,
+  },
+  {
+    name: "The Potter’s Wheel",
+    hosts: ["potterswheelny.com"],
+    names: /\bpotter[’']?s wheel\b/i,
+    why: CRAFT_WHY,
+  },
+  {
+    name: "Clayworks on Columbia",
+    hosts: ["clayworksoncolumbia.org"],
+    names: /\bclayworks on columbia\b/i,
+    why: CRAFT_WHY,
+  },
+  {
+    name: "Uptown Clay",
+    hosts: ["uptown-clay.com"],
+    names: /\buptown clay\b/i,
+    why: CRAFT_WHY,
+  },
+  {
+    name: "Mugi Pottery",
+    hosts: ["mugipottery.com"],
+    names: /\bmugi pottery\b/i,
+    why: CRAFT_WHY,
+  },
+  {
+    name: "BKLYN CLAY",
+    hosts: ["bklynclay.com"],
+    names: /\bbklyn clay\b/i,
+    why: CRAFT_WHY,
+  },
+  {
+    name: "Choplet Ceramic Studio",
+    hosts: ["choplet.com"],
+    names: /\bchoplet\b/i,
+    why: CRAFT_WHY,
+  },
+  {
+    name: "Scratch Ceramics",
+    hosts: ["scratchceramics.com"],
+    names: /\bscratch ceramics\b/i,
+    why: CRAFT_WHY,
   },
 ];
 
