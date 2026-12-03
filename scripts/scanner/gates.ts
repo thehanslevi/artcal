@@ -31,6 +31,16 @@ export const NOT_ART_RE =
 export const ELSEWHERE_RE =
   /\b(in|at) (miami|sydney|london|paris|berlin|los angeles|san francisco|chicago|tokyo|toronto|philadelphia|boston|mexico city)\b|\b(miami|sydney|basel|berlin|tokyo|toronto)\s*$|\bon tour\b|\b(iowa|pine plains|purchase, ny|upstate)\b|,\s*(A[LKZR]|C[AOT]|DE|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHMV]|O[HKR]|PA|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY])\s*$/i;
 
+// Classes H.R.L. doesn't want on the calendar, from any venue or newsletter:
+// pottery and ceramics, jewelry and metalsmithing, shoemaking. Only classes
+// (mode "make"): a ceramics exhibition or an artist's talk still passes.
+export const CRAFT_CLASS_RE =
+  /\b(pottery|potter'?s|ceramics?|clay|wheel[- ]?throw(n|ing)?|on the wheel|(intro(duction)? to|beginner|beginning|basic|open) (the )?wheel|wheel (class|course|basics|101|series|session)|hand-?build(ing)?|handbuilt|glaz(e|es|ing)|raku|slip[- ]?cast(ing)?|pinch pots?|jewel(l)?ry|jeweler|metalsmith(ing)?|silversmith(ing)?|goldsmith|enamel(l)?ing|lost[- ]wax|ring[- ]making|stone setting|bezels?|earrings?|gem ?stones?|shoe ?making|shoemaker|sneakers?|cobbl(er|ing)|slippers?|boot[- ]making|mules?)\b/i;
+
+export function unwantedCraftClass(e: { event: string; mode: string }): boolean {
+  return e.mode === "make" && CRAFT_CLASS_RE.test(e.event);
+}
+
 // The location itself is online — "Online", "Virtual", "Zoom".
 const ONLINE_WHERE_RE = /^\s*(online|virtual\b|zoom\b|livestream)/i;
 
@@ -126,6 +136,7 @@ export function makeGateRunner(
 
     const off = offCalendar(event);
     if (off) return fail("venue is off the calendar");
+    if (unwantedCraftClass(event)) return fail("pottery, jewelry or shoemaking class");
     if (KIDS_RE.test(event.event)) return fail("children's programming");
     if (NOT_ART_RE.test(event.event)) return fail("not an art event");
     if (ELSEWHERE_RE.test(event.event) || ELSEWHERE_RE.test(event.where)) {
