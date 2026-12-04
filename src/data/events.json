@@ -14987,7 +14987,11 @@
           "venue": "DADA",
           "neighborhood": "Ridgewood",
           "address": "60-47 Myrtle Ave",
-          "uid": "e_a06b72f071d1"
+          "uid": "e_a06b72f071d1",
+          "aliases": [
+            "e_b6e7dfc9d103",
+            "Oct 15|Environs XVII"
+          ]
         },
         {
           "day": "Thu",
@@ -15024,24 +15028,6 @@
           "neighborhood": "Screening Room 201",
           "address": "915 E 60th Street",
           "uid": "e_373f2ad24e8e"
-        },
-        {
-          "day": "Thu",
-          "date": "Oct 15",
-          "event": "Environs XVII",
-          "where": "DADA, Ridgewood",
-          "cost": "TBD",
-          "category": "sound",
-          "flag": null,
-          "mode": "witness",
-          "start": "20:00",
-          "end": null,
-          "note": null,
-          "url": "https://dadabar.nyc/event/6749370/781517237/environs-xvii-daniel-fishkin-jim-strong-willow-skye-harrison-adams",
-          "venue": "DADA",
-          "neighborhood": "Ridgewood",
-          "address": "60-47 Myrtle Ave",
-          "uid": "e_b6e7dfc9d103"
         },
         {
           "day": "Thu",
@@ -22415,7 +22401,7 @@
           "mode": "witness",
           "start": "19:00",
           "end": null,
-          "note": null,
+          "note": "Runs Dec 2–5.",
           "url": "https://donyc.com/events/2026/12/2/joe-mcginty-the-loser-s-lounge-abba-tickets",
           "venue": "Joe's Pub",
           "neighborhood": "Manhattan",
@@ -24387,24 +24373,6 @@
         {
           "day": "Fri",
           "date": "Dec 4",
-          "event": "Joe McGinty & The Loser’s Lounge: ABBA",
-          "where": "Joe's Pub, Manhattan",
-          "cost": "TBD",
-          "category": "sound",
-          "flag": null,
-          "mode": "witness",
-          "start": "19:00",
-          "end": null,
-          "note": null,
-          "url": "https://donyc.com/events/2026/12/4/joe-mcginty-the-loser-s-lounge-abba-tickets",
-          "venue": "Joe's Pub",
-          "neighborhood": "Manhattan",
-          "address": "425 Lafayette",
-          "uid": "e_467c5f62c259"
-        },
-        {
-          "day": "Fri",
-          "date": "Dec 4",
           "event": "DIGGING (Q and A Friday 12/4)",
           "where": "Spectacle, Brooklyn",
           "cost": "$6.63–11.9",
@@ -24701,7 +24669,7 @@
           "mode": "witness",
           "start": "19:00",
           "end": "21:30",
-          "note": null,
+          "note": "Runs Dec 4–6.",
           "url": "https://maysles.org/calendar",
           "venue": "Maysles Documentary Center",
           "neighborhood": null,
@@ -25305,24 +25273,6 @@
         {
           "day": "Sat",
           "date": "Dec 5",
-          "event": "Joe McGinty & The Loser’s Lounge: ABBA",
-          "where": "Joe's Pub, Manhattan",
-          "cost": "TBD",
-          "category": "sound",
-          "flag": null,
-          "mode": "witness",
-          "start": "19:00",
-          "end": null,
-          "note": null,
-          "url": "https://donyc.com/events/2026/12/5/joe-mcginty-the-loser-s-lounge-abba-tickets",
-          "venue": "Joe's Pub",
-          "neighborhood": "Manhattan",
-          "address": "425 Lafayette",
-          "uid": "e_2e4bf5b2c834"
-        },
-        {
-          "day": "Sat",
-          "date": "Dec 5",
           "event": "Resonance: A Community Sound Healing Experience",
           "where": "876 Riverside Drive",
           "cost": "TBD",
@@ -25697,24 +25647,6 @@
           "neighborhood": "Brooklyn",
           "address": "647 Fulton Street",
           "uid": "e_bc90b8fb6c3c"
-        },
-        {
-          "day": "Sat",
-          "date": "Dec 5",
-          "event": "NUNS vs THE VATICAN",
-          "where": "Maysles Documentary Center",
-          "cost": "TBD",
-          "category": "film",
-          "flag": null,
-          "mode": "witness",
-          "start": "19:00",
-          "end": "21:30",
-          "note": null,
-          "url": "https://maysles.org/calendar",
-          "venue": "Maysles Documentary Center",
-          "neighborhood": null,
-          "address": "343 Lenox Ave. / Malcolm X Blvd. New York",
-          "uid": "e_4c3e1eda0216"
         }
       ]
     },
@@ -26334,24 +26266,6 @@
           "uid": "e_117147ad3406"
         },
         {
-          "day": "Sun",
-          "date": "Dec 6",
-          "event": "NUNS vs THE VATICAN",
-          "where": "Maysles Documentary Center",
-          "cost": "TBD",
-          "category": "film",
-          "flag": null,
-          "mode": "witness",
-          "start": "19:00",
-          "end": "21:30",
-          "note": null,
-          "url": "https://maysles.org/calendar",
-          "venue": "Maysles Documentary Center",
-          "neighborhood": null,
-          "address": "343 Lenox Ave. / Malcolm X Blvd. New York",
-          "uid": "e_837ea265d4c6"
-        },
-        {
           "day": "Mon",
           "date": "Dec 7",
           "event": "Angelica’s Room: The First Frost - Fairy Themed Figure Drawing",
@@ -26619,7 +26533,11 @@
           "venue": "Wonderville",
           "neighborhood": null,
           "address": "1186 Broadway Brooklyn",
-          "uid": "e_24b5b84aabfb"
+          "uid": "e_24b5b84aabfb",
+          "aliases": [
+            "e_97db7d4332ff",
+            "Dec 7|Fort90 TV"
+          ]
         },
         {
           "day": "Mon",
@@ -26638,24 +26556,6 @@
           "neighborhood": "Brooklyn",
           "address": "119 8th St. Suite 212",
           "uid": "e_1ce22ca4587a"
-        },
-        {
-          "day": "Mon",
-          "date": "Dec 7",
-          "event": "Fort90 TV",
-          "where": "Wonderville",
-          "cost": "TBD",
-          "category": "tech",
-          "flag": null,
-          "mode": "witness",
-          "start": "20:00",
-          "end": null,
-          "note": null,
-          "url": "https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-12-7-26",
-          "venue": "Wonderville",
-          "neighborhood": null,
-          "address": "1186 Broadway Brooklyn",
-          "uid": "e_97db7d4332ff"
         },
         {
           "day": "Mon",
@@ -27730,7 +27630,7 @@
           "mode": "witness",
           "start": "19:30",
           "end": null,
-          "note": null,
+          "note": "Runs Dec 10–12.",
           "url": "https://ci.ovationtix.com/2742/production/1296081",
           "venue": "Danspace Project",
           "neighborhood": null,
@@ -28042,24 +27942,6 @@
           "neighborhood": "Midtown",
           "address": "555 8th Ave",
           "uid": "e_87bcda6ea4bd"
-        },
-        {
-          "day": "Fri",
-          "date": "Dec 11",
-          "event": "Bria Bacon + Annie MingHao Wang",
-          "where": "Danspace Project",
-          "cost": "$20+",
-          "category": "dance",
-          "flag": null,
-          "mode": "witness",
-          "start": "19:30",
-          "end": null,
-          "note": null,
-          "url": "https://danspaceproject.org/calendar/fw2026-bacon-wang/",
-          "venue": "Danspace Project",
-          "neighborhood": null,
-          "address": null,
-          "uid": "e_9d0a9b99e6da"
         },
         {
           "day": "Fri",
@@ -28420,24 +28302,6 @@
           "neighborhood": null,
           "address": null,
           "uid": "e_ad8afabad1af"
-        },
-        {
-          "day": "Sat",
-          "date": "Dec 12",
-          "event": "Bria Bacon + Annie MingHao Wang",
-          "where": "Danspace Project",
-          "cost": "$20+",
-          "category": "dance",
-          "flag": null,
-          "mode": "witness",
-          "start": "19:30",
-          "end": null,
-          "note": null,
-          "url": "https://danspaceproject.org/calendar/fw2026-bacon-wang/",
-          "venue": "Danspace Project",
-          "neighborhood": null,
-          "address": null,
-          "uid": "e_8bec52deeed0"
         },
         {
           "day": "Sat",
@@ -30499,7 +30363,7 @@
         {
           "day": "Fri",
           "date": "Dec 18",
-          "event": "A People'S Holiday",
+          "event": "A People's Holiday",
           "where": "Maysles Documentary Center",
           "cost": "TBD",
           "category": "film",
@@ -33232,7 +33096,7 @@
           "mode": "witness",
           "start": "17:00",
           "end": null,
-          "note": null,
+          "note": "Runs Jan 22–24.",
           "url": "https://ailey.org/events/african-dance-and-drum-festival-12227",
           "venue": "Ailey Extension",
           "neighborhood": "Midtown",
@@ -33364,24 +33228,6 @@
           "neighborhood": "Boerum Hill",
           "address": "87 3rd Ave",
           "uid": "e_996d642fd37e"
-        },
-        {
-          "day": "Sat",
-          "date": "Jan 23 2027",
-          "event": "African Dance and Drum Festival",
-          "where": "Ailey Extension, Midtown",
-          "cost": "TBD",
-          "category": "dance",
-          "flag": null,
-          "mode": "witness",
-          "start": "10:00",
-          "end": null,
-          "note": null,
-          "url": "https://ailey.org/events/african-dance-and-drum-festival-12327",
-          "venue": "Ailey Extension",
-          "neighborhood": "Midtown",
-          "address": null,
-          "uid": "e_bf3a7b821d72"
         }
       ]
     },
@@ -33459,24 +33305,6 @@
           "neighborhood": "Midtown West",
           "address": "312 W 36th St",
           "uid": "e_d161439fa65c"
-        },
-        {
-          "day": "Sun",
-          "date": "Jan 24 2027",
-          "event": "African Dance and Drum Festival",
-          "where": "Ailey Extension, Midtown",
-          "cost": "TBD",
-          "category": "dance",
-          "flag": null,
-          "mode": "witness",
-          "start": "10:00",
-          "end": null,
-          "note": null,
-          "url": "https://ailey.org/events/african-dance-and-drum-festival-12427",
-          "venue": "Ailey Extension",
-          "neighborhood": "Midtown",
-          "address": null,
-          "uid": "e_22723354c8b5"
         },
         {
           "day": "Sun",
@@ -36544,7 +36372,7 @@
           "mode": "witness",
           "start": null,
           "end": null,
-          "note": null,
+          "note": "Runs May 28–31.",
           "url": "https://www.bam.org/da50",
           "venue": "BAM",
           "neighborhood": "Fort Greene",
@@ -36556,42 +36384,6 @@
     {
       "label": "May 30–Jun 5 2027",
       "events": [
-        {
-          "day": "Sun",
-          "date": "May 30 2027",
-          "event": "DanceAfrica 50",
-          "where": "BAM, Fort Greene",
-          "cost": "TBD",
-          "category": "dance",
-          "flag": null,
-          "mode": "witness",
-          "start": null,
-          "end": null,
-          "note": null,
-          "url": "https://www.bam.org/da50",
-          "venue": "BAM",
-          "neighborhood": "Fort Greene",
-          "address": "30 Lafayette Ave",
-          "uid": "e_6e678d0bf66a"
-        },
-        {
-          "day": "Mon",
-          "date": "May 31 2027",
-          "event": "DanceAfrica 50",
-          "where": "BAM, Fort Greene",
-          "cost": "TBD",
-          "category": "dance",
-          "flag": null,
-          "mode": "witness",
-          "start": null,
-          "end": null,
-          "note": null,
-          "url": "https://www.bam.org/da50",
-          "venue": "BAM",
-          "neighborhood": "Fort Greene",
-          "address": "30 Lafayette Ave",
-          "uid": "e_5b5e735b0085"
-        },
         {
           "day": "Sun",
           "date": "May 31 2027",

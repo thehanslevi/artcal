@@ -295,3 +295,8 @@ test("a colon left by the line-up step comes off on the first pass", () => {
   }
   assert.equal(tidyTitle("Show:: Royel Otis + Ax"), "Show");
 });
+
+test("shouted possessives and names", () => {
+  assert.equal(tidyTitle("A PEOPLE'S HOLIDAY"), "A People's Holiday");
+  assert.equal(tidyTitle("O'BRIEN AT NIGHT"), "O'Brien at Night");
+});

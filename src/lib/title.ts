@@ -293,7 +293,9 @@ function unshout(t: string): string {
       let out: string;
       if (KEEP_CAPS.has(word) || /^[IVXL]+$/.test(word)) out = tok;
       else if (!afterBreak && SMALL.has(word.toLowerCase())) out = tok.toLowerCase();
-      else out = tok.toLowerCase().replace(/(^|[-/("“'])([a-z])/g, (_, b, c) => b + c.toUpperCase());
+      // Capital after a quote or an O'/D' ("'Twas", "O'Brien"), never after
+      // a possessive ("A PEOPLE'S HOLIDAY" → "A People's Holiday").
+      else out = tok.toLowerCase().replace(/(?<=^|[-/("“]|^['‘]|[-/("“]['‘]|^[a-z]')[a-z]/g, (c) => c.toUpperCase());
       afterBreak = /[:—–.!?]$/.test(tok) || /\($/.test(tok);
       return out;
     })
