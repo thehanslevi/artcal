@@ -136,3 +136,17 @@ test("pottery, jewelry and shoemaking classes stay off; exhibitions and other cl
   }
   assert.ok(!unwantedCraftClass({ event: "Vestiges: ceramics by YoonJee Kwak", mode: "witness" }));
 });
+
+test("cinemas keep special screenings only; one-night microcinemas keep everything", async () => {
+  const { regularScreening } = await import("./cinema.ts");
+  const at = (venue: string, url: string, event: string, note: string | null = null, category = "film") =>
+    ({ venue, where: venue, url, event, note, category, mode: "witness" }) as never;
+  assert.ok(regularScreening(at("Metrograph", "https://metrograph.com/film/x", "The Piano")));
+  assert.ok(regularScreening(at("IFC Center", "https://www.ifccenter.com/films/x", "Some New Release")));
+  assert.equal(regularScreening(at("Metrograph", "https://metrograph.com/film/x", "On Cinematography: A Conversation with Arthur Jafa")), null);
+  assert.equal(regularScreening(at("Museum of the Moving Image", "https://movingimage.org/x", "Desperately Seeking Susan with Susan Seidelman in person")), null);
+  assert.equal(regularScreening(at("Film at Lincoln Center", "https://www.filmlinc.org/x", "La Gradiva", "With Marine Atlan.")), null);
+  assert.equal(regularScreening(at("Spectacle", "https://www.spectacletheater.com/x", "DIGGING (Q and A Friday 12/4)")), null);
+  assert.equal(regularScreening(at("Light Industry", "https://lightindustry.org/x", "Pat O'Neill, Program 2")), null);
+  assert.equal(regularScreening(at("Museum of the Moving Image", "https://movingimage.org/x", "Jim Henson exhibition tour", null, "community")), null);
+});
