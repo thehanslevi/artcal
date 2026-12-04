@@ -238,7 +238,7 @@ async function callOpenAiCompat(
   }
 }
 
-const TRANSIENT_WAITS_MS = [15000, 45000];
+const TRANSIENT_WAITS_MS = [20000];
 
 /** A server-side hiccup that clears on its own, as opposed to quota or a retired model. */
 function isTransient(msg: string): boolean {
@@ -320,13 +320,26 @@ export async function callLlm(
     } catch (err) {
       const msg = err instanceof Error ? err.message : String(err);
 
-      // "High demand" (503) and other server hiccups pass. Retry this model
-      // after a wait, then the other models for this one call — but keep
-      // this model in the chain. Treating a 503 as "out of quota" dropped
-      // every Gemini model in turn and skipped 20 venues in one run.
+      // "High demand" (503) and other server hiccups pass. Try the other
+      // models for this one call first (each has its own capacity), then
+      // wait and retry this one — but keep every model in the chain.
+      // Treating a 503 as "out of quota" dropped every Gemini model in turn
+      // and skipped 20 venues in one run; waiting 15s+45s on each busy call
+      // first ran the Dec 4 2026 scan past its hour.
       if (isTransient(msg)) {
+        console.warn(`   ${spec.provider}:${spec.model} busy (${msg.slice(0, 160)})`);
+        for (const other of CHAIN.slice(idx + 1)) {
+          try {
+            console.warn(`   trying ${other.provider}:${other.model} for this one`);
+            const out = await paced(other, systemPrompt, userPrompt, shape);
+            consecutiveRateFails = 0;
+            return out;
+          } catch {
+            /* next */
+          }
+        }
         for (const wait of TRANSIENT_WAITS_MS) {
-          console.warn(`   ${spec.provider}:${spec.model} busy (${msg.slice(0, 160)}); retrying in ${wait / 1000}s`);
+          console.warn(`   every model busy; retrying ${spec.provider}:${spec.model} in ${wait / 1000}s`);
           await sleep(wait);
           try {
             const out = await paced(spec, systemPrompt, userPrompt, shape);
@@ -334,14 +347,6 @@ export async function callLlm(
             return out;
           } catch (again) {
             if (!isTransient(again instanceof Error ? again.message : String(again))) break;
-          }
-        }
-        for (const other of CHAIN.slice(idx + 1)) {
-          try {
-            console.warn(`   trying ${other.provider}:${other.model} for this one`);
-            return await paced(other, systemPrompt, userPrompt, shape);
-          } catch {
-            /* next */
           }
         }
         return null; // skip this page; every model stays in the chain

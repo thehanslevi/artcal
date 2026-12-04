@@ -76,11 +76,34 @@ async function main(): Promise<void> {
   } catch {
     /* first run */
   }
-  const venuesOrdered = [...VENUES].sort((a, b) =>
-    (scanState[a.name] ?? "").localeCompare(scanState[b.name] ?? ""),
-  );
+  // SCAN_VENUES="IFC Center, Light Industry" reads only those venues (and
+  // skips newsletters): a quick test of a venue's reading.
+  const only = (process.env.SCAN_VENUES ?? "")
+    .split(",")
+    .map((s) => s.trim().toLowerCase())
+    .filter(Boolean);
+  const unknown = only.filter((n) => !VENUES.some((v) => v.name.toLowerCase() === n));
+  if (unknown.length) throw new Error(`SCAN_VENUES names no venue called: ${unknown.join(", ")}`);
+  const venuesOrdered = [...VENUES]
+    .filter((v) => only.length === 0 || only.includes(v.name.toLowerCase()))
+    .sort((a, b) => (scanState[a.name] ?? "").localeCompare(scanState[b.name] ?? ""));
 
-  for (const venue of venuesOrdered) {
+  // Stop reading venues in time to save what was found. The CI step has an
+  // hour; a run that hit it (Gemini busy all afternoon, Dec 4 2026) saved
+  // nothing. Venues not reached keep their older turn, so they go first next
+  // run.
+  const venueBudgetMs = Number(process.env.SCAN_VENUE_MINUTES ?? 40) * 60000;
+  const started = Date.now();
+  let notReached: string[] = [];
+
+  for (const [i, venue] of venuesOrdered.entries()) {
+    if (Date.now() - started > venueBudgetMs) {
+      notReached = venuesOrdered.slice(i).map((v) => v.name);
+      console.log(
+        `::warning::Out of time for venues: ${notReached.length} left for the next run (${notReached.slice(0, 8).join(", ")}${notReached.length > 8 ? ", …" : ""})`,
+      );
+      break;
+    }
     console.log(`→ ${venue.name} · ${venue.url}`);
     perVenue[venue.name] = { accepted: 0, rejected: 0, source: "none" };
     try {
@@ -123,7 +146,7 @@ async function main(): Promise<void> {
   let emailAccepted = 0;
   let emailRejected = 0;
   try {
-    const emailCandidates = await extractFromEmail(todayISO);
+    const emailCandidates = only.length ? [] : await extractFromEmail(todayISO);
     for (const c of emailCandidates) {
       const gate = runGate(c);
       const tooMany = gate.pass ? admit(c.event) : null;
