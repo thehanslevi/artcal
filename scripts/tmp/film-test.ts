@@ -1,21 +1,19 @@
-// Temporary: real extraction + gates for the three film venues. Writes nothing.
-import { readFileSync } from "node:fs";
-import type { EventsData } from "../../src/types.ts";
-import { extractFromVenue } from "../scanner/extract.ts";
-import { closeBrowser } from "../scanner/fetchers.ts";
-import { makeGateRunner } from "../scanner/gates.ts";
+// Temporary: Light Industry list contents; Maysles calendar structure. Writes nothing.
+import { closeBrowser, fetchHtml } from "../scanner/fetchers.ts";
+import { pageText } from "../scanner/page-text.ts";
+import { extractYearHeadedList } from "../scanner/dated-list.ts";
 import { VENUES } from "../scanner/venues.ts";
-const events = JSON.parse(readFileSync("src/data/events.json", "utf8")) as EventsData;
-const today = new Date().toISOString().slice(0, 10);
-const gate = makeGateRunner(events, today, new Date().getFullYear(), []);
-for (const name of ["IFC Center", "Light Industry", "Maysles Documentary Center"]) {
-  const v = VENUES.find((x) => x.name === name)!;
-  console.log(`→ ${name} · ${v.url}`);
-  const cands = await extractFromVenue(v, today);
-  for (const c of cands) {
-    const g = gate(c);
-    console.log(`EV\t${name}\t${g.pass ? "PASS" : "FAIL " + g.reason}\t${c.event.date}\t${c.event.event}\t${c.event.note ?? ""}`);
-  }
-  console.log(`SUM\t${name}\t${cands.length} candidates (${cands[0]?.source ?? "none"})`);
+const li = VENUES.find((v) => v.name === "Light Industry")!;
+const html = (await fetchHtml("https://lightindustry.org/calendar/", "static"))!;
+const text = pageText(html, li.url);
+const lines = text.split("\n");
+console.log("LI years", lines.filter((l) => /^20\d\d$/.test(l.trim())).slice(0, 6).join(","));
+const i2026 = lines.findIndex((l) => l.trim() === "2026");
+console.log("LI 2026 block tail:", lines.slice(i2026, i2026 + 60).filter((l) => /^(january|february|march|april|may|june|july|august|september|october|november|december)\s/i.test(l.trim())).slice(-6).join(" | "));
+console.log("LI all-time parsed:", extractYearHeadedList(text, li, "2008-01-01").length, "upcoming:", extractYearHeadedList(text, li, new Date().toISOString().slice(0, 10)).length);
+for (const how of ["static", "playwright"] as const) {
+  const h = (await fetchHtml("https://maysles.org/maysles-calendar", how)) ?? "";
+  const cal = [...new Set([...h.matchAll(/href=["']([^"']*\/calendar\/[^"'#?]+)["']/g)].map((m) => m[1]))];
+  console.log(`MAYSLES ${how} len=${h.length} squarespace=${/squarespace/i.test(h)} calendarLinks=${cal.length} sample=${cal.slice(0, 5).join(" ")} text=${pageText(h, "https://maysles.org/").slice(0, 400).replace(/\n/g, " / ")}`);
 }
 await closeBrowser();
