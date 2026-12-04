@@ -6,6 +6,7 @@ import { extractPlatform } from "./extract-platform.ts";
 import { fetchHtml, type FetchStrategy } from "./fetchers.ts";
 import { countDates, excerptForModel, feedLinks, listingLinks, pageText } from "./page-text.ts";
 import { storeListingHtml } from "./store-json.ts";
+import { extractYearHeadedList } from "./dated-list.ts";
 import { callLlm, hasLlm, isQuotaExhausted } from "./llm.ts";
 import type { Venue } from "./venues";
 
@@ -61,6 +62,19 @@ Flag (pick one or null):
 For each event: fill day, date, event title verbatim, where (fall back to venue's provided location if none in source), cost ("FREE" / "$X" / "$X-Y" / "TBD"), category, mode, start/end HH:MM or null, note (null unless it adds a plain fact the other fields don't show, e.g. "Runs Nov 12–14." or "With Evan Bellantone."; never the venue's blurb, a plot summary, exclamation marks, or words like rare, landmark, world premiere), url (canonical event URL or fall back to venue page).`;
 
 export async function extractFromVenue(
+  venue: Venue,
+  todayISO: string,
+): Promise<Candidate[]> {
+  const found = await extractFromVenueRaw(venue, todayISO);
+  if (!venue.allSpecial) return found;
+  // A special-events page: say so on any listing that doesn't, so the cinema
+  // rule (cinema.ts) keeps it wherever it's checked again.
+  return found.map((c) =>
+    c.event.note ? c : { ...c, event: { ...c.event, note: "Special screening." } },
+  );
+}
+
+async function extractFromVenueRaw(
   venue: Venue,
   todayISO: string,
 ): Promise<Candidate[]> {
@@ -192,6 +206,12 @@ async function candidatesFrom(
       sourceHtml: html,
       source: "json-ld" as const,
     }));
+  }
+
+  // A program list under year headings (Light Industry): read exactly.
+  const listed = extractYearHeadedList(pageText(html, url), venue, todayISO);
+  if (listed.length > 0) {
+    return listed.map((event) => ({ event, venue, sourceHtml: html, source: "json-ld" as const }));
   }
 
   // A calendar feed the page links to (LiveCode.NYC's calendar.ics, a
