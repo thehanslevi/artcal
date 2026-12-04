@@ -53,7 +53,8 @@ export function extractYearHeadedList(text: string, venue: Venue, todayISO: stri
       mode,
       start: null,
       end: null,
-      note: /^presented by\s/i.test(rest) ? rest.charAt(0).toUpperCase() + rest.slice(1) + "." : null,
+      // "presented by …", "introduced by Hilton Als", "presented with …"
+      note: /^(presented|introduced) (by|with)\s/i.test(rest) ? rest.charAt(0).toUpperCase() + rest.slice(1) + "." : null,
       url: m[4] ?? venue.url,
     } as CalEvent);
   }

@@ -1345,8 +1345,9 @@ export const VENUES: Venue[] = [
   },
   {
     name: "Maysles Documentary Center",
-    // The homepage shows only the next few showtimes of one film.
-    url: "https://maysles.org/maysles-calendar",
+    // Its events collection (each showtime is /calendar/<slug>); the
+    // "Calendar" page embeds it and shows no dates of its own.
+    url: "https://maysles.org/calendar",
     category: "film",
     defaultMode: "witness",
     whereTemplate: "Maysles Documentary Center, 343 Malcolm X Blvd, Harlem",
