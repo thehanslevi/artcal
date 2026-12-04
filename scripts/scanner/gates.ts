@@ -5,6 +5,7 @@ import { judgeListing } from "./listing-check";
 import { comparableTitle } from "../../src/lib/title";
 import { parseEventDate, resolveUpcomingDate } from "../../src/lib/dates";
 import { offCalendar } from "./off-calendar.ts";
+import { regularScreening } from "./cinema.ts";
 
 // Art Cal is an adults' making/witnessing calendar. Children's programming
 // (story times, "Art for Tots", toddler classes) is a whole separate world and
@@ -137,6 +138,7 @@ export function makeGateRunner(
     const off = offCalendar(event);
     if (off) return fail("venue is off the calendar");
     if (unwantedCraftClass(event)) return fail("pottery, jewelry or shoemaking class");
+    if (regularScreening(event)) return fail("a cinema's regular screening (special screenings only)");
     if (KIDS_RE.test(event.event)) return fail("children's programming");
     if (NOT_ART_RE.test(event.event)) return fail("not an art event");
     if (ELSEWHERE_RE.test(event.event) || ELSEWHERE_RE.test(event.where)) {

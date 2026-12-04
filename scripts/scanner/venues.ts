@@ -1314,4 +1314,31 @@ export const VENUES: Venue[] = [
   // in scripts/scanner/off-calendar.ts; the classes themselves are gated
   // wherever they come from (CRAFT_CLASS_RE in gates.ts). All stay in the
   // Directory.
+  // ── Film, added 2026-12-04 at H.R.L.'s request ─────────────────────
+  // Cinemas count special screenings only (scripts/scanner/cinema.ts);
+  // Light Industry's programs are each a one-night event.
+  {
+    name: "IFC Center",
+    url: "https://www.ifccenter.com/",
+    category: "film",
+    defaultMode: "witness",
+    whereTemplate: "IFC Center, 323 Sixth Ave, West Village",
+    notes: "Added 2026-12-04; unprobed.",
+  },
+  {
+    name: "Light Industry",
+    url: "https://lightindustry.org/",
+    category: "film",
+    defaultMode: "witness",
+    whereTemplate: "Light Industry, Williamsburg",
+    notes: "Added 2026-12-04; unprobed.",
+  },
+  {
+    name: "Maysles Documentary Center",
+    url: "https://maysles.org/",
+    category: "film",
+    defaultMode: "witness",
+    whereTemplate: "Maysles Documentary Center, 343 Malcolm X Blvd, Harlem",
+    notes: "Added 2026-12-04; unprobed.",
+  },
 ];
