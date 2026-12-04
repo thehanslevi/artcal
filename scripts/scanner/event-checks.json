@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-04T02:17:55.368Z",
+  "ranAt": "2026-12-04T16:46:29.510Z",
   "rows": {
     "e_32f73e62b50a": {
       "last": "2026-12-04",
@@ -538,7 +538,7 @@
     },
     "e_a32044fbcee8": {
       "last": "2026-12-04",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_d3484977aa53": {
@@ -548,7 +548,7 @@
     },
     "e_6fac68a4cf0b": {
       "last": "2026-12-04",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_1db6943f7b63": {
@@ -568,8 +568,8 @@
     },
     "e_b40fcc6d2313": {
       "last": "2026-12-04",
-      "result": "ok",
-      "strikes": 0
+      "result": "dead",
+      "strikes": 1
     },
     "e_24f8f172b27c": {
       "last": "2026-12-04",
@@ -628,8 +628,8 @@
     },
     "e_7a817a4baca3": {
       "last": "2026-12-04",
-      "result": "ok",
-      "strikes": 0
+      "result": "dead",
+      "strikes": 1
     },
     "e_7e723e2a6209": {
       "last": "2026-12-04",
@@ -728,7 +728,7 @@
     },
     "e_4fe4081acc98": {
       "last": "2026-12-04",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_24b5b84aabfb": {
@@ -1003,7 +1003,7 @@
     },
     "e_bf7fc1c6b63e": {
       "last": "2026-12-04",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_f0ca3511afa5": {
@@ -1018,7 +1018,7 @@
     },
     "e_f29988964073": {
       "last": "2026-12-04",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_6d2bceae9f20": {
@@ -1033,7 +1033,7 @@
     },
     "e_90bca46728a0": {
       "last": "2026-12-04",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_9074018dab05": {
@@ -1074,7 +1074,7 @@
     "e_318eb9952b82": {
       "last": "2026-12-04",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_dd789af79787": {
       "last": "2026-12-04",
@@ -1238,7 +1238,7 @@
     },
     "e_fd2c02ff9750": {
       "last": "2026-12-04",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_1e977e9755ea": {
@@ -1324,7 +1324,7 @@
     "e_839bb0acd831": {
       "last": "2026-12-04",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_be11be36af97": {
       "last": "2026-12-04",
@@ -1373,7 +1373,7 @@
     },
     "e_73014c386cf1": {
       "last": "2026-12-04",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_84d33f0774b4": {
@@ -1443,12 +1443,12 @@
     },
     "e_b9315067313a": {
       "last": "2026-12-04",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_ad7c8a00cd7a": {
       "last": "2026-12-04",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_77e2aa6739ad": {
@@ -1574,7 +1574,7 @@
     "e_5899d65f7202": {
       "last": "2026-12-04",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_3170449e35a6": {
       "last": "2026-12-04",
@@ -1618,7 +1618,7 @@
     },
     "e_a81c6e8dcd30": {
       "last": "2026-12-04",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_143ba44af667": {
@@ -1688,7 +1688,7 @@
     },
     "e_afdc94ac5faf": {
       "last": "2026-12-04",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_952caf4174c8": {
@@ -1709,7 +1709,7 @@
     "e_2ace461d5fec": {
       "last": "2026-12-04",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_9ae5305e7466": {
       "last": "2026-12-04",
@@ -1724,7 +1724,7 @@
     "e_ab41803e956d": {
       "last": "2026-12-04",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_ce743c9f3b5b": {
       "last": "2026-12-04",
@@ -1899,7 +1899,7 @@
     "e_7f35bdeddc30": {
       "last": "2026-12-04",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_bfced33cf8c8": {
       "last": "2026-12-04",
@@ -1928,12 +1928,12 @@
     },
     "e_0efa5f1241eb": {
       "last": "2026-12-04",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_ba06ee6d29d9": {
       "last": "2026-12-04",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_1b9fcae68e45": {
@@ -1958,7 +1958,7 @@
     },
     "e_0b3188258487": {
       "last": "2026-12-04",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_ffa0f4a1665a": {
@@ -2013,7 +2013,7 @@
     },
     "e_1e39b1306f1d": {
       "last": "2026-12-04",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_163833b39a6a": {
@@ -2023,12 +2023,12 @@
     },
     "e_d74d8dcd7985": {
       "last": "2026-12-04",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_b0beaa13b0d2": {
       "last": "2026-12-04",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_4571f5ec5734": {
@@ -2067,113 +2067,33 @@
       "strikes": 0
     }
   },
-  "remove": [],
-  "fill": [
+  "remove": [
     {
-      "uid": "e_668b30a4d7bc",
-      "cost": "FREE",
-      "quote": "Become a member today! Join now to enjoy early access to exhibitions and events, unlimited free admission, guest privileges, and more.",
-      "page": "https://whitney.org/events/untitled-america-15min-ffn"
+      "uid": "e_318eb9952b82",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-04)"
     },
     {
-      "uid": "e_a05c1ec9628b",
-      "cost": "FREE",
-      "quote": "Tickets Free with Museum admission. … is free to all visitors every Friday evening from 5–10 pm. Though admission is free, tickets are required and capacity is limited. … Join now to enjoy early access to exhibitions and events, unlimited f",
-      "page": "https://whitney.org/events/friday-nights-artmaking-dec2026"
+      "uid": "e_839bb0acd831",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-04)"
     },
     {
-      "uid": "e_a9ceaade9ac9",
-      "cost": "FREE",
-      "quote": "Become a member today! Join now to enjoy early access to exhibitions and events, unlimited free admission, guest privileges, and more.",
-      "page": "https://whitney.org/events/15-min-tour-lichtenstein"
+      "uid": "e_5899d65f7202",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-04)"
     },
     {
-      "uid": "e_e24c28e73ea1",
-      "cost": "$35",
-      "quote": "Standard $35.00",
-      "page": "https://luma.com/78dnlm1b"
+      "uid": "e_2ace461d5fec",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-04)"
     },
     {
-      "uid": "e_65fec3b82718",
-      "cost": "FREE",
-      "quote": "Get Tickets This event is free with museum admission. No RSVP required for ICP",
-      "page": "https://www.icp.org/events/educator-led-exhibition-tour-december-5"
+      "uid": "e_ab41803e956d",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-04)"
     },
     {
-      "uid": "e_bc90b8fb6c3c",
-      "url": "https://bricartsmedia.org/event/brics-winter-wonderland-family-day-2026/",
-      "replaces": "https://go.bricartsmedia.org"
-    },
-    {
-      "uid": "e_117147ad3406",
-      "cost": "$40",
-      "quote": "Standard $40.00",
-      "page": "https://luma.com/zcr6l87z"
-    },
-    {
-      "uid": "e_97db7d4332ff",
-      "url": "https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-12-7-26",
-      "replaces": "https://wonderville.nyc/events"
-    },
-    {
-      "uid": "e_443473e7432c",
-      "url": "https://www.wonderville.nyc/events/player-unlocked-presha-12-8-26",
-      "replaces": "https://wonderville.nyc/events"
-    },
-    {
-      "uid": "e_11d884c46eaa",
-      "cost": "$75",
-      "quote": "Ticket Price $75.00",
-      "page": "https://luma.com/btazckje?lm_source=embed"
-    },
-    {
-      "uid": "e_4a739dd1d955",
-      "url": "https://www.wonderville.nyc/events/nostalgic-inference-12-10-26",
-      "replaces": "https://wonderville.nyc/events"
-    },
-    {
-      "uid": "e_ca0bea2d2489",
-      "cost": "$165",
-      "quote": "$165.00",
-      "page": "https://www.gowanusdarkroom.com/workshops-calendar/2022/10/5/basics-bampw-printing-group-workshop-ht5s2-krxdy-n2mgh-amj2c-2fjwf-kasd8-372en-gww3x-g846s-r7e89-wakpj-h47mz-lma4z-9fgfb-cnh2m-apm5f"
-    },
-    {
-      "uid": "e_af86a2b132f5",
-      "cost": "$7–25",
-      "quote": "PRICING Youth - $7 Adult - $15 Adult and Youth - $20 2x Adults - $25",
-      "page": "https://www.bronxriverart.org/events-detail.cfm?recordID=404"
-    },
-    {
-      "uid": "e_51a678829d3e",
-      "cost": "$35",
-      "quote": "Regular Price $35.00",
-      "page": "https://www.brooklyncraftcompany.com/products/create-celebrate-beaded-snowflake-ornmanents"
-    },
-    {
-      "uid": "e_259707b783a3",
-      "cost": "$35",
-      "quote": "Regular Price $35.00",
-      "page": "https://www.brooklyncraftcompany.com/products/create-celebrate-embossed-tin-ornaments"
-    },
-    {
-      "uid": "e_d032490be7bd",
-      "cost": "$35",
-      "quote": "Regular Price $35.00",
-      "page": "https://www.brooklyncraftcompany.com/products/create-celebrate-retro-baubles"
-    },
-    {
-      "uid": "e_caee5a7d86c4",
-      "cost": "$35",
-      "quote": "Regular Price $35.00",
-      "page": "https://www.brooklyncraftcompany.com/products/create-celebrate-embroidered-beanies"
-    },
-    {
-      "uid": "e_33d4114e21d0",
-      "cost": "$45",
-      "quote": "Regular Price $45.00",
-      "page": "https://www.brooklyncraftcompany.com/products/create-celebrate-snow-globes"
+      "uid": "e_7f35bdeddc30",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-04)"
     }
   ],
+  "fill": [],
   "filled": [
     {
       "uid": "e_bda23d706bd1",
@@ -2592,6 +2512,82 @@
     {
       "uid": "e_a98d0d185032",
       "cost": "$165"
+    },
+    {
+      "uid": "e_668b30a4d7bc",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_a05c1ec9628b",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_a9ceaade9ac9",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_e24c28e73ea1",
+      "cost": "$35"
+    },
+    {
+      "uid": "e_65fec3b82718",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_bc90b8fb6c3c",
+      "url": "https://bricartsmedia.org/event/brics-winter-wonderland-family-day-2026/",
+      "replaces": "https://go.bricartsmedia.org"
+    },
+    {
+      "uid": "e_117147ad3406",
+      "cost": "$40"
+    },
+    {
+      "uid": "e_97db7d4332ff",
+      "url": "https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-12-7-26",
+      "replaces": "https://wonderville.nyc/events"
+    },
+    {
+      "uid": "e_443473e7432c",
+      "url": "https://www.wonderville.nyc/events/player-unlocked-presha-12-8-26",
+      "replaces": "https://wonderville.nyc/events"
+    },
+    {
+      "uid": "e_11d884c46eaa",
+      "cost": "$75"
+    },
+    {
+      "uid": "e_4a739dd1d955",
+      "url": "https://www.wonderville.nyc/events/nostalgic-inference-12-10-26",
+      "replaces": "https://wonderville.nyc/events"
+    },
+    {
+      "uid": "e_ca0bea2d2489",
+      "cost": "$165"
+    },
+    {
+      "uid": "e_af86a2b132f5",
+      "cost": "$7–25"
+    },
+    {
+      "uid": "e_51a678829d3e",
+      "cost": "$35"
+    },
+    {
+      "uid": "e_259707b783a3",
+      "cost": "$35"
+    },
+    {
+      "uid": "e_d032490be7bd",
+      "cost": "$35"
+    },
+    {
+      "uid": "e_caee5a7d86c4",
+      "cost": "$35"
+    },
+    {
+      "uid": "e_33d4114e21d0",
+      "cost": "$45"
     }
   ],
   "declined": [],
