@@ -161,7 +161,8 @@ function dayNumber(dateStr: string, year: number): number | null {
  * Collapse dense performance runs (same show, same venue, night after
  * night — e.g. a 24-date theatre run) into a single entry annotated with
  * the run's end date. Recurring series with weekly+ spacing are left
- * alone: collapse requires ≥4 dates with a median gap of ≤3 days.
+ * alone: collapse requires ≥3 dates with a median gap of ≤3 days (a film
+ * shown three nights running is one entry, Dec 2026).
  */
 export function collapseRuns(
   data: EventsData,
@@ -197,7 +198,7 @@ export function collapseRuns(
     const uniqueDays = Array.from(new Set(refs.map((r) => r.t))).sort(
       (a, b) => a - b,
     );
-    if (uniqueDays.length < 4) continue;
+    if (uniqueDays.length < 3) continue;
     const gaps = uniqueDays.slice(1).map((d, i) => d - uniqueDays[i]!);
     const median = gaps.sort((a, b) => a - b)[Math.floor(gaps.length / 2)]!;
     if (median > 3) continue;
