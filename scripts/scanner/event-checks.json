@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-04T16:46:29.510Z",
+  "ranAt": "2026-12-04T16:57:42.897Z",
   "rows": {
     "e_32f73e62b50a": {
       "last": "2026-12-04",
@@ -217,6 +217,16 @@
       "strikes": 0
     },
     "e_e24c28e73ea1": {
+      "last": "2026-12-04",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_7c5998ff7edf": {
+      "last": "2026-12-04",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_6dbc27be9501": {
       "last": "2026-12-04",
       "result": "ok",
       "strikes": 0
@@ -491,6 +501,11 @@
       "result": "ok",
       "strikes": 0
     },
+    "e_4c3e1eda0216": {
+      "last": "2026-12-04",
+      "result": "ok",
+      "strikes": 0
+    },
     "e_8868f6a54175": {
       "last": "2026-12-04",
       "result": "ok",
@@ -569,7 +584,7 @@
     "e_b40fcc6d2313": {
       "last": "2026-12-04",
       "result": "dead",
-      "strikes": 1
+      "strikes": 2
     },
     "e_24f8f172b27c": {
       "last": "2026-12-04",
@@ -629,7 +644,7 @@
     "e_7a817a4baca3": {
       "last": "2026-12-04",
       "result": "dead",
-      "strikes": 1
+      "strikes": 2
     },
     "e_7e723e2a6209": {
       "last": "2026-12-04",
@@ -657,6 +672,11 @@
       "strikes": 0
     },
     "e_117147ad3406": {
+      "last": "2026-12-04",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_837ea265d4c6": {
       "last": "2026-12-04",
       "result": "ok",
       "strikes": 0
@@ -747,6 +767,11 @@
       "strikes": 0
     },
     "e_9a17c4db6459": {
+      "last": "2026-12-04",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_8f7115744730": {
       "last": "2026-12-04",
       "result": "ok",
       "strikes": 0
@@ -931,6 +956,11 @@
       "result": "ok",
       "strikes": 0
     },
+    "e_f4950be41a7a": {
+      "last": "2026-12-04",
+      "result": "ok",
+      "strikes": 0
+    },
     "e_791739cee41e": {
       "last": "2026-12-04",
       "result": "ok",
@@ -1003,7 +1033,7 @@
     },
     "e_bf7fc1c6b63e": {
       "last": "2026-12-04",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_f0ca3511afa5": {
@@ -1033,7 +1063,7 @@
     },
     "e_90bca46728a0": {
       "last": "2026-12-04",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_9074018dab05": {
@@ -1071,10 +1101,10 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_318eb9952b82": {
+    "e_99807b5ec884": {
       "last": "2026-12-04",
-      "result": "unconfirmed",
-      "strikes": 2
+      "result": "ok",
+      "strikes": 0
     },
     "e_dd789af79787": {
       "last": "2026-12-04",
@@ -1321,11 +1351,6 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_839bb0acd831": {
-      "last": "2026-12-04",
-      "result": "unconfirmed",
-      "strikes": 2
-    },
     "e_be11be36af97": {
       "last": "2026-12-04",
       "result": "ok",
@@ -1571,10 +1596,10 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_5899d65f7202": {
+    "e_2d2b8e06d902": {
       "last": "2026-12-04",
-      "result": "unconfirmed",
-      "strikes": 2
+      "result": "ok",
+      "strikes": 0
     },
     "e_3170449e35a6": {
       "last": "2026-12-04",
@@ -1706,11 +1731,6 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_2ace461d5fec": {
-      "last": "2026-12-04",
-      "result": "unconfirmed",
-      "strikes": 2
-    },
     "e_9ae5305e7466": {
       "last": "2026-12-04",
       "result": "ok",
@@ -1720,11 +1740,6 @@
       "last": "2026-12-04",
       "result": "unreachable",
       "strikes": 0
-    },
-    "e_ab41803e956d": {
-      "last": "2026-12-04",
-      "result": "unconfirmed",
-      "strikes": 2
     },
     "e_ce743c9f3b5b": {
       "last": "2026-12-04",
@@ -1816,6 +1831,11 @@
       "result": "ok",
       "strikes": 0
     },
+    "e_e442a623736f": {
+      "last": "2026-12-04",
+      "result": "ok",
+      "strikes": 0
+    },
     "e_cc4c890644dd": {
       "last": "2026-12-04",
       "result": "ok",
@@ -1895,11 +1915,6 @@
       "last": "2026-12-04",
       "result": "ok",
       "strikes": 0
-    },
-    "e_7f35bdeddc30": {
-      "last": "2026-12-04",
-      "result": "unconfirmed",
-      "strikes": 2
     },
     "e_bfced33cf8c8": {
       "last": "2026-12-04",
@@ -2043,8 +2058,8 @@
     },
     "e_496caa7da559": {
       "last": "2026-12-04",
-      "result": "too-early",
-      "strikes": 0
+      "result": "unconfirmed",
+      "strikes": 1
     },
     "e_d3677934d60e": {
       "last": "2026-12-04",
@@ -2069,31 +2084,80 @@
   },
   "remove": [
     {
-      "uid": "e_318eb9952b82",
-      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-04)"
+      "uid": "e_b40fcc6d2313",
+      "why": "Its page was gone on 2 checks in a row (last 2026-12-04)"
     },
     {
-      "uid": "e_839bb0acd831",
-      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-04)"
-    },
-    {
-      "uid": "e_5899d65f7202",
-      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-04)"
-    },
-    {
-      "uid": "e_2ace461d5fec",
-      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-04)"
-    },
-    {
-      "uid": "e_ab41803e956d",
-      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-04)"
-    },
-    {
-      "uid": "e_7f35bdeddc30",
-      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-04)"
+      "uid": "e_7a817a4baca3",
+      "why": "Its page was gone on 2 checks in a row (last 2026-12-04)"
     }
   ],
-  "fill": [],
+  "fill": [
+    {
+      "uid": "e_7c5998ff7edf",
+      "cost": "$7–15",
+      "url": "https://www.maysles.org/calendar/nuns-vs-vatican-12-4-7pm",
+      "replaces": "https://maysles.org/calendar",
+      "quote": "TICKETS ADMISSION $15 / REDUCED $7",
+      "page": "https://www.maysles.org/calendar/nuns-vs-vatican-12-4-7pm"
+    },
+    {
+      "uid": "e_4c3e1eda0216",
+      "cost": "$7–15",
+      "url": "https://www.maysles.org/calendar/nuns-vs-vatican-12-5-3pm",
+      "replaces": "https://maysles.org/calendar",
+      "quote": "TICKETS ADMISSION $15 / REDUCED $7",
+      "page": "https://www.maysles.org/calendar/nuns-vs-vatican-12-5-3pm"
+    },
+    {
+      "uid": "e_837ea265d4c6",
+      "cost": "$7–15",
+      "url": "https://www.maysles.org/calendar/nuns-vs-vatican-12-3-7pm",
+      "replaces": "https://maysles.org/calendar",
+      "quote": "TICKETS ADMISSION $15 / REDUCED $7",
+      "page": "https://www.maysles.org/calendar/nuns-vs-vatican-12-3-7pm"
+    },
+    {
+      "uid": "e_8f7115744730",
+      "cost": "$7–15",
+      "url": "https://www.maysles.org/calendar/west-side-familia",
+      "replaces": "https://maysles.org/calendar",
+      "quote": "TICKETS ADMISSION $15 / REDUCED $7",
+      "page": "https://www.maysles.org/calendar/west-side-familia"
+    },
+    {
+      "uid": "e_f4950be41a7a",
+      "cost": "$7–15",
+      "url": "https://www.maysles.org/calendar/judas-and-the-black-messiah",
+      "replaces": "https://maysles.org/calendar",
+      "quote": "TICKETS ADMISSION $15 / REDUCED $7",
+      "page": "https://www.maysles.org/calendar/judas-and-the-black-messiah"
+    },
+    {
+      "uid": "e_99807b5ec884",
+      "cost": "$7–15",
+      "url": "https://www.maysles.org/calendar/the-murder-of-fred-hampton",
+      "replaces": "https://maysles.org/calendar",
+      "quote": "TICKETS ADMISSION $15 / REDUCED $7",
+      "page": "https://www.maysles.org/calendar/the-murder-of-fred-hampton"
+    },
+    {
+      "uid": "e_2d2b8e06d902",
+      "cost": "$7–15",
+      "url": "https://www.maysles.org/calendar/the-bengali",
+      "replaces": "https://maysles.org/calendar",
+      "quote": "TICKETS ADMISSION $15 / REDUCED $7",
+      "page": "https://www.maysles.org/calendar/the-bengali"
+    },
+    {
+      "uid": "e_e442a623736f",
+      "cost": "FREE",
+      "url": "https://www.maysles.org/calendar/shoplifting-the-revolution-mill-in-boosters",
+      "replaces": "https://maysles.org/calendar",
+      "quote": "TICKETS FREE – DONATIONS WELCOME",
+      "page": "https://www.maysles.org/calendar/shoplifting-the-revolution-mill-in-boosters"
+    }
+  ],
   "filled": [
     {
       "uid": "e_bda23d706bd1",
