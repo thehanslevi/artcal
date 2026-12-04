@@ -20,6 +20,7 @@ import { balanceUpcoming } from "./scanner/balance.ts";
 import { canonicalVenueName } from "./scanner/venue-identity.ts";
 import { ELSEWHERE_RE, NOT_ART_RE, unwantedCraftClass } from "./scanner/gates.ts";
 import { offCalendar } from "./scanner/off-calendar.ts";
+import { regularScreening } from "./scanner/cinema.ts";
 
 const EVENTS = resolve("src/data/events.json");
 const REMOVED = resolve("scripts/scanner/removed-events.json");
@@ -67,6 +68,18 @@ for (const e of data.weeks.flatMap((w) => w.events)) {
   console.log(`remove  ${e.date.padEnd(11)} ${e.event} · ${e.venue ?? e.where}\n        ${why}`);
 }
 
+// A cinema's ordinary showtimes come off without being recorded as removed:
+// the gate keeps them out, and a showtime that later gains a Q&A can return.
+let screenings = 0;
+for (const e of data.weeks.flatMap((w) => w.events)) {
+  if (!upcoming(e) || gone.has(e)) continue;
+  const why = regularScreening(e);
+  if (!why) continue;
+  gone.add(e);
+  screenings += 1;
+  console.log(`drop    ${e.date.padEnd(11)} ${e.event} · ${e.venue ?? e.where} (${why})`);
+}
+
 const { dropped } = balanceUpcoming(
   data.weeks.flatMap((w) => w.events).filter((e) => !gone.has(e)),
   today,
@@ -85,5 +98,5 @@ if (!dry && (gone.size || renamed)) {
 }
 console.log(
   `${dry ? "Would take" : "Took"} ${gone.size} upcoming events off: ` +
-    `${gone.size - dropped.length} removed for good, ${dropped.length} over a venue's share; ${renamed} venue names tidied.`,
+    `${gone.size - dropped.length - screenings} removed for good, ${dropped.length} over a venue's share, ${screenings} regular screenings; ${renamed} venue names tidied.`,
 );
