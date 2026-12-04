@@ -24691,6 +24691,42 @@
           "uid": "e_e24c28e73ea1"
         },
         {
+          "day": "Fri",
+          "date": "Dec 4",
+          "event": "NUNS vs THE VATICAN",
+          "where": "Maysles Documentary Center",
+          "cost": "TBD",
+          "category": "film",
+          "flag": null,
+          "mode": "witness",
+          "start": "19:00",
+          "end": "21:30",
+          "note": null,
+          "url": "https://maysles.org/calendar",
+          "venue": "Maysles Documentary Center",
+          "neighborhood": null,
+          "address": "343 Lenox Ave. / Malcolm X Blvd. New York",
+          "uid": "e_7c5998ff7edf"
+        },
+        {
+          "day": "Fri",
+          "date": "Dec 4",
+          "event": "It’s a Wonderful Life",
+          "where": "IFC Center, West Village",
+          "cost": "TBD",
+          "category": "film",
+          "flag": null,
+          "mode": "witness",
+          "start": "19:00",
+          "end": null,
+          "note": "Special screening.",
+          "url": "https://www.ifccenter.com/films/its-a-wonderful-life/",
+          "venue": "IFC Center",
+          "neighborhood": "West Village",
+          "address": "323 Sixth Ave",
+          "uid": "e_6dbc27be9501"
+        },
+        {
           "day": "Sat",
           "date": "Dec 5",
           "event": "Ego Free Jam Acoustic",
@@ -25661,6 +25697,24 @@
           "neighborhood": "Brooklyn",
           "address": "647 Fulton Street",
           "uid": "e_bc90b8fb6c3c"
+        },
+        {
+          "day": "Sat",
+          "date": "Dec 5",
+          "event": "NUNS vs THE VATICAN",
+          "where": "Maysles Documentary Center",
+          "cost": "TBD",
+          "category": "film",
+          "flag": null,
+          "mode": "witness",
+          "start": "19:00",
+          "end": "21:30",
+          "note": null,
+          "url": "https://maysles.org/calendar",
+          "venue": "Maysles Documentary Center",
+          "neighborhood": null,
+          "address": "343 Lenox Ave. / Malcolm X Blvd. New York",
+          "uid": "e_4c3e1eda0216"
         }
       ]
     },
@@ -26280,6 +26334,24 @@
           "uid": "e_117147ad3406"
         },
         {
+          "day": "Sun",
+          "date": "Dec 6",
+          "event": "NUNS vs THE VATICAN",
+          "where": "Maysles Documentary Center",
+          "cost": "TBD",
+          "category": "film",
+          "flag": null,
+          "mode": "witness",
+          "start": "19:00",
+          "end": "21:30",
+          "note": null,
+          "url": "https://maysles.org/calendar",
+          "venue": "Maysles Documentary Center",
+          "neighborhood": null,
+          "address": "343 Lenox Ave. / Malcolm X Blvd. New York",
+          "uid": "e_837ea265d4c6"
+        },
+        {
           "day": "Mon",
           "date": "Dec 7",
           "event": "Angelica’s Room: The First Frost - Fairy Themed Figure Drawing",
@@ -26602,6 +26674,24 @@
           "neighborhood": null,
           "address": "21A Clinton Street",
           "uid": "e_9a17c4db6459"
+        },
+        {
+          "day": "Mon",
+          "date": "Dec 7",
+          "event": "West Side Familia",
+          "where": "Maysles Documentary Center",
+          "cost": "TBD",
+          "category": "film",
+          "flag": null,
+          "mode": "witness",
+          "start": "19:00",
+          "end": "21:45",
+          "note": null,
+          "url": "https://maysles.org/calendar",
+          "venue": "Maysles Documentary Center",
+          "neighborhood": null,
+          "address": "343 Lenox Ave. / Malcolm X Blvd. New York",
+          "uid": "e_8f7115744730"
         },
         {
           "day": "Tue",
@@ -27252,6 +27342,24 @@
           "uid": "e_d6092d2f1942"
         },
         {
+          "day": "Wed",
+          "date": "Dec 9",
+          "event": "JUDAS and THE BLACK MESSIAH",
+          "where": "Maysles Documentary Center",
+          "cost": "TBD",
+          "category": "film",
+          "flag": null,
+          "mode": "witness",
+          "start": "19:00",
+          "end": "21:45",
+          "note": null,
+          "url": "https://maysles.org/calendar",
+          "venue": "Maysles Documentary Center",
+          "neighborhood": null,
+          "address": "343 Lenox Ave. / Malcolm X Blvd. New York",
+          "uid": "e_f4950be41a7a"
+        },
+        {
           "day": "Thu",
           "date": "Dec 10",
           "event": "The Hot Sardines Holiday Stomp",
@@ -27754,6 +27862,24 @@
           "neighborhood": "Lower East Side",
           "address": "84 Ludlow St",
           "uid": "e_07b4ecc8608f"
+        },
+        {
+          "day": "Thu",
+          "date": "Dec 10",
+          "event": "The Murder of Fred Hampton",
+          "where": "Maysles Documentary Center",
+          "cost": "TBD",
+          "category": "film",
+          "flag": null,
+          "mode": "witness",
+          "start": "19:00",
+          "end": "21:45",
+          "note": null,
+          "url": "https://maysles.org/calendar",
+          "venue": "Maysles Documentary Center",
+          "neighborhood": null,
+          "address": "343 Lenox Ave. / Malcolm X Blvd. New York",
+          "uid": "e_99807b5ec884"
         },
         {
           "day": "Fri",
@@ -29525,6 +29651,24 @@
           "uid": "e_1e4e69022b43"
         },
         {
+          "day": "Tue",
+          "date": "Dec 15",
+          "event": "The Bengali",
+          "where": "Maysles Documentary Center",
+          "cost": "TBD",
+          "category": "film",
+          "flag": null,
+          "mode": "witness",
+          "start": "19:00",
+          "end": "21:45",
+          "note": null,
+          "url": "https://maysles.org/calendar",
+          "venue": "Maysles Documentary Center",
+          "neighborhood": null,
+          "address": "343 Lenox Ave. / Malcolm X Blvd. New York",
+          "uid": "e_2d2b8e06d902"
+        },
+        {
           "day": "Wed",
           "date": "Dec 16",
           "event": "Silkroad Up-Close",
@@ -30351,6 +30495,24 @@
           "neighborhood": "Brooklyn",
           "address": "159 Pioneer St",
           "uid": "e_66d9ea42533a"
+        },
+        {
+          "day": "Fri",
+          "date": "Dec 18",
+          "event": "A People'S Holiday",
+          "where": "Maysles Documentary Center",
+          "cost": "TBD",
+          "category": "film",
+          "flag": null,
+          "mode": "witness",
+          "start": "19:00",
+          "end": "21:45",
+          "note": null,
+          "url": "https://maysles.org/calendar",
+          "venue": "Maysles Documentary Center",
+          "neighborhood": null,
+          "address": "343 Lenox Ave. / Malcolm X Blvd. New York",
+          "uid": "e_e442a623736f"
         },
         {
           "day": "Sat",
