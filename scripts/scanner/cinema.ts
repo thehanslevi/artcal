@@ -22,13 +22,15 @@ const CINEMAS: { name: string; hosts: string[]; names: RegExp; filmOnly?: boolea
   { name: "Nitehawk Cinema", hosts: ["nitehawkcinema.com"], names: /\bnitehawk\b/i },
   { name: "Anthology Film Archives", hosts: ["anthologyfilmarchives.org"], names: /\banthology film archives\b/i },
   { name: "Spectacle Theater", hosts: ["spectacletheater.com"], names: /\bspectacle\b/i },
-  { name: "Maysles Documentary Center", hosts: ["maysles.org"], names: /\bmaysles\b/i },
   { name: "BAM", hosts: ["bam.org"], names: /\bbam rose cinemas?\b/i, filmOnly: true },
 ];
 
 /** Every program is a one-off event already: left whole. */
 export const EVENT_CINEMAS = [
   "Light Industry",
+  // Mostly single-night community programs; a run (5 showtimes of one film)
+  // still lands as one entry, since the scan folds runs into opening night.
+  "Maysles Documentary Center",
   "UnionDocs",
   "Mono No Aware",
   "Film-Makers' Cooperative",

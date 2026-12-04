@@ -150,3 +150,22 @@ test("cinemas keep special screenings only; one-night microcinemas keep everythi
   assert.equal(regularScreening(at("Light Industry", "https://lightindustry.org/x", "Pat O'Neill, Program 2")), null);
   assert.equal(regularScreening(at("Museum of the Moving Image", "https://movingimage.org/x", "Jim Henson exhibition tour", null, "community")), null);
 });
+
+test("a year-headed program list is read exactly, upcoming dates only", async () => {
+  const { extractYearHeadedList } = await import("./dated-list.ts");
+  const venue = { name: "Light Industry", url: "https://lightindustry.org/calendar/", category: "film", defaultMode: "witness", whereTemplate: "Light Industry, Williamsburg" } as never;
+  const text = [
+    "Calendar [https://lightindustry.org/calendar/]", "2026",
+    "January 20 : Early Films by Pat O'Neill [https://www.lightindustry.org/patoneill]",
+    "February 3 : Members' Night [https://www.lightindustry.org/membersnight]",
+    "March 14 : Sumiko Haneda's The Poem of the Hayachine Valley [https://www.lightindustry.org/haneda] presented by The Theater of the Matters",
+    "December 8 : Three by Anne Haugsgjerd [https://www.lightindustry.org/haugsgjerd]",
+    "December 15 : The Western from B-Z [https://www.lightindustry.org/western]", "2027",
+    "January 12 : Chris Marker + Alexander Medvedkin [https://www.lightindustry.org/marker]",
+  ].join("\n");
+  const got = extractYearHeadedList(text, venue, "2026-12-04");
+  assert.deepEqual(got.map((e) => `${e.date} ${e.event}`), [
+    "Dec 8 Three by Anne Haugsgjerd", "Dec 15 The Western from B-Z", "Jan 12 2027 Chris Marker + Alexander Medvedkin",
+  ]);
+  assert.equal(got[0]!.url, "https://www.lightindustry.org/haugsgjerd");
+});

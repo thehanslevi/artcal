@@ -12,6 +12,11 @@ export interface Venue {
   fetch?: FetchStrategy;
   altSources?: { url: string; fetch?: FetchStrategy }[];
   notes?: string;
+  /**
+   * Every listing on this page is a special event (a cinema's "Special
+   * Events" page), so the cinema rule keeps them all. See cinema.ts.
+   */
+  allSpecial?: boolean;
 }
 
 // Only venues that returned usable HTML during past sweeps.
@@ -1319,7 +1324,10 @@ export const VENUES: Venue[] = [
   // Light Industry's programs are each a one-night event.
   {
     name: "IFC Center",
-    url: "https://www.ifccenter.com/",
+    // Its "All Special Events" page: Q&As, guests, premieres. The homepage
+    // lists showtimes, whose titles don't carry the Q&A.
+    url: "https://www.ifccenter.com/special-events/",
+    allSpecial: true,
     category: "film",
     defaultMode: "witness",
     whereTemplate: "IFC Center, 323 Sixth Ave, West Village",
@@ -1327,7 +1335,9 @@ export const VENUES: Venue[] = [
   },
   {
     name: "Light Industry",
-    url: "https://lightindustry.org/",
+    // The homepage is a menu; the calendar lists every program under year
+    // headings, read exactly by dated-list.ts.
+    url: "https://lightindustry.org/calendar/",
     category: "film",
     defaultMode: "witness",
     whereTemplate: "Light Industry, Williamsburg",
@@ -1335,7 +1345,9 @@ export const VENUES: Venue[] = [
   },
   {
     name: "Maysles Documentary Center",
-    url: "https://maysles.org/",
+    // Its events collection (each showtime is /calendar/<slug>); the
+    // "Calendar" page embeds it and shows no dates of its own.
+    url: "https://maysles.org/calendar",
     category: "film",
     defaultMode: "witness",
     whereTemplate: "Maysles Documentary Center, 343 Malcolm X Blvd, Harlem",
