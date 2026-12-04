@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "0 12 * * 0"  # Sundays at 12:00 UTC (~7am ET / 8am ET DST)
   workflow_dispatch:      # allow manual runs from the Actions tab
+    inputs:
+      venues:
+        description: "Only these venues, comma-separated (e.g. IFC Center, Light Industry). Blank = all, plus newsletters."
+        required: false
+        default: ""
 
 concurrency:
   group: scan-events
@@ -44,8 +49,11 @@ jobs:
           IMAP_APP_PASSWORD: ${{ secrets.IMAP_APP_PASSWORD }}
           IMAP_HOST: ${{ secrets.IMAP_HOST }}
           IMAP_FOLDER: ${{ secrets.IMAP_FOLDER }}
+          # Venues stop after this many minutes so the run always saves.
+          SCAN_VENUE_MINUTES: "40"
+          SCAN_VENUES: ${{ inputs.venues }}
         run: npx tsx scripts/scan-events.ts
-        timeout-minutes: 60
+        timeout-minutes: 75
 
       - name: Commit changes
         run: |
