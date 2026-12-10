@@ -1,0 +1,16 @@
+name: tmp probe empty venues
+on:
+  push:
+    branches: [claude/magical-einstein-hix8hg]
+    paths: [".github/workflows/tmp-probe-empty.yml", "scripts/tmp/**"]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: "24", cache: "npm" }
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npx tsx scripts/tmp/probe-empty.mts
