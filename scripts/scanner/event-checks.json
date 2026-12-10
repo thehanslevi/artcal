@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-10T15:27:12.125Z",
+  "ranAt": "2026-12-10T15:45:45.798Z",
   "rows": {
     "e_791739cee41e": {
       "last": "2026-12-10",
@@ -73,7 +73,7 @@
     },
     "e_bf7fc1c6b63e": {
       "last": "2026-12-10",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_f0ca3511afa5": {
@@ -103,7 +103,7 @@
     },
     "e_90bca46728a0": {
       "last": "2026-12-10",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_9074018dab05": {
@@ -208,7 +208,7 @@
     },
     "e_4c89a58fbee4": {
       "last": "2026-12-10",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_0bdf23885756": {
@@ -287,6 +287,11 @@
       "strikes": 0
     },
     "e_8a3b84d8e19d": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_2ea4f32dd65e": {
       "last": "2026-12-10",
       "result": "ok",
       "strikes": 0
@@ -389,7 +394,7 @@
     "e_707016114026": {
       "last": "2026-12-10",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_e8d1fd3e4618": {
       "last": "2026-12-10",
@@ -399,7 +404,7 @@
     "e_74ba7fd2c73d": {
       "last": "2026-12-10",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_ca390aeb61bd": {
       "last": "2026-12-10",
@@ -431,11 +436,6 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_6ff3829b4e4f": {
-      "last": "2026-12-10",
-      "result": "unconfirmed",
-      "strikes": 2
-    },
     "e_4347fc4e4a26": {
       "last": "2026-12-10",
       "result": "ok",
@@ -455,11 +455,6 @@
       "last": "2026-12-10",
       "result": "ok",
       "strikes": 0
-    },
-    "e_30f5ca8f7722": {
-      "last": "2026-12-10",
-      "result": "dead",
-      "strikes": 2
     },
     "e_80437ab702c5": {
       "last": "2026-12-10",
@@ -658,7 +653,7 @@
     },
     "e_df0e38b0262a": {
       "last": "2026-12-10",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_af4904051b4b": {
@@ -702,6 +697,21 @@
       "strikes": 0
     },
     "e_2eee280b11e8": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_e558b2709659": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_8dcc7c4a7818": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_ad7d5ede9ba4": {
       "last": "2026-12-10",
       "result": "ok",
       "strikes": 0
@@ -858,7 +868,7 @@
     },
     "e_412b26546ed2": {
       "last": "2026-12-10",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_1779b0e3d667": {
@@ -919,7 +929,7 @@
     "e_21c285dad2bf": {
       "last": "2026-12-10",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_b04288423da8": {
       "last": "2026-12-10",
@@ -928,18 +938,18 @@
     },
     "e_e61a6fb25781": {
       "last": "2026-12-10",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_aadc27637e62": {
       "last": "2026-12-10",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_ac33a72a4c5d": {
       "last": "2026-12-10",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_5418218b8b39": {
       "last": "2026-12-10",
@@ -947,6 +957,16 @@
       "strikes": 0
     },
     "e_2125d74ebb21": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_f84980ef49dc": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_8640e1ceba2c": {
       "last": "2026-12-10",
       "result": "ok",
       "strikes": 0
@@ -1007,6 +1027,16 @@
       "strikes": 0
     },
     "e_ab890f2ad1a0": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_c19f757ff522": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_1bc5c3648e08": {
       "last": "2026-12-10",
       "result": "ok",
       "strikes": 0
@@ -1123,7 +1153,7 @@
     },
     "e_a7c2bb5cb0c8": {
       "last": "2026-12-10",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_dce4ca2c0038": {
@@ -1134,7 +1164,12 @@
     "e_e7a6c23b178c": {
       "last": "2026-12-10",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
+    },
+    "e_5a879494fa5c": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
     },
     "e_3170449e35a6": {
       "last": "2026-12-10",
@@ -1223,7 +1258,17 @@
     },
     "e_19a5b0eaece0": {
       "last": "2026-12-10",
-      "result": "unreachable",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_c052ac6667b7": {
+      "last": "2026-12-10",
+      "result": "unconfirmed",
+      "strikes": 1
+    },
+    "e_6bb1b20c1701": {
+      "last": "2026-12-10",
+      "result": "ok",
       "strikes": 0
     },
     "e_1eb9f0ef78f2": {
@@ -1298,12 +1343,12 @@
     },
     "e_bec21898fbfd": {
       "last": "2026-12-10",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_6821eac1f579": {
       "last": "2026-12-10",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_162ea698484b": {
@@ -1431,6 +1476,11 @@
       "result": "ok",
       "strikes": 0
     },
+    "e_58dd6695b6bf": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
     "e_cc4c890644dd": {
       "last": "2026-12-10",
       "result": "ok",
@@ -1532,6 +1582,16 @@
       "strikes": 0
     },
     "e_500a726197d5": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_b963707fc7e1": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_594ba08fbb7a": {
       "last": "2026-12-10",
       "result": "ok",
       "strikes": 0
@@ -1699,7 +1759,7 @@
     "e_6c4d86ae5feb": {
       "last": "2026-12-10",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_4571f5ec5734": {
       "last": "2026-12-10",
@@ -1729,7 +1789,7 @@
     "e_317d76b8db6d": {
       "last": "2026-12-10",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_6f92e2558fd9": {
       "last": "2026-12-10",
@@ -1744,175 +1804,56 @@
   },
   "remove": [
     {
-      "uid": "e_6ff3829b4e4f",
+      "uid": "e_707016114026",
       "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
     },
     {
-      "uid": "e_30f5ca8f7722",
-      "why": "Its page was gone on 2 checks in a row (last 2026-12-10)"
+      "uid": "e_74ba7fd2c73d",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
+    },
+    {
+      "uid": "e_21c285dad2bf",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
+    },
+    {
+      "uid": "e_aadc27637e62",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
+    },
+    {
+      "uid": "e_ac33a72a4c5d",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
+    },
+    {
+      "uid": "e_e7a6c23b178c",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
+    },
+    {
+      "uid": "e_6c4d86ae5feb",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
+    },
+    {
+      "uid": "e_317d76b8db6d",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
     }
   ],
   "fill": [
     {
-      "uid": "e_383494fd7390",
+      "uid": "e_e558b2709659",
+      "cost": "$70",
+      "quote": "$70.00",
+      "page": "https://www.alterworkstudios.com/purchase/gilding"
+    },
+    {
+      "uid": "e_ad7d5ede9ba4",
       "cost": "FREE",
-      "quote": "Become a member today! Join now to enjoy early access to exhibitions and events, unlimited free admission, guest privileges, and more.",
-      "page": "https://whitney.org/events/exhibition-tour-lichtenstein"
+      "quote": "admission tickets and may present their digital membership card for free entry!",
+      "page": "https://www.newmuseum.org/event/12-12-2026-2/"
     },
     {
-      "uid": "e_8ca690de1eb7",
-      "cost": "FREE",
-      "quote": "Become a member today! Join now to enjoy early access to exhibitions and events, unlimited free admission, guest privileges, and more.",
-      "page": "https://whitney.org/events/untitled-america-exh-tour-2026"
-    },
-    {
-      "uid": "e_554474211063",
-      "cost": "FREE",
-      "quote": "Tickets Free with Museum admission. No reservations are … Join now to enjoy early access to exhibitions and events, unlimited free admission, guest privileges, and more.",
-      "page": "https://whitney.org/events/minnie-evans-tour"
-    },
-    {
-      "uid": "e_b7fb50cfc6e8",
-      "cost": "FREE",
-      "quote": "Free Event … SEATING POLICY | Programs are free and open to all, but registration is requested. Check-in line",
-      "page": "https://www.nypl.org/events/programs/2026/12/10/your-arms-too-short-box-god-50th-anniversary-concert"
-    },
-    {
-      "uid": "e_5e3e2c289751",
-      "cost": "FREE",
-      "quote": "Check on the Orchestra level, House Left. Receivers are available free of charge, but guests will be asked to leave a form of ID",
-      "page": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker"
-    },
-    {
-      "uid": "e_7d400b9dd85e",
-      "cost": "FREE",
-      "quote": "Share Event There are three ways to access this free event:",
-      "page": "https://lincolncenter.org/series/lincoln-center-presents/sole-blue-michela-marino-lerman-395"
-    },
-    {
-      "uid": "e_24a3ec8776e6",
-      "cost": "$15–19.95",
-      "quote": "10 General Admission - $19.95 ( Price: $18.00 + Fees: $1.95 ) 0 1 2 3 4 5 6 7 8 9 10 Senior - $16.95 ( Price: $15.00 + Fees: $1.95 ) 0 1 2 3 4 5 6 7 8 9 10 Child - $16.95 ( Price: $15.00 + Fees: $1.95 )",
-      "page": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592074~8722a542-64c1-4c0b-af02-c3e8a239d769&"
-    },
-    {
-      "uid": "e_8a3b84d8e19d",
-      "cost": "$45",
-      "quote": "Standard $45.00",
-      "page": "https://luma.com/2tw5h0uy"
-    },
-    {
-      "uid": "e_1296e49db5f4",
-      "cost": "FREE",
-      "quote": "Tickets Free with Museum admission. … is free to all visitors every Friday evening from 5–10 pm. Though admission is free, tickets are required and capacity is limited. … Join now to enjoy early access to exhibitions and events, unlimited f",
-      "page": "https://whitney.org/events/printmaking-workshop-dec2026"
-    },
-    {
-      "uid": "e_e8d1fd3e4618",
-      "cost": "FREE",
-      "quote": "Tickets Free with Museum admission. Seating is first-come, … is free to all visitors every Friday evening from 5–10 pm. Though admission is free, tickets are required and capacity is limited. … Join now to enjoy early access to exhibitions ",
-      "page": "https://whitney.org/events/live-music-james-brandon-lewis"
-    },
-    {
-      "uid": "e_72c5be8cf4ed",
-      "cost": "$60",
-      "quote": "Standard $60.00",
-      "page": "https://luma.com/9fz7eo8l"
-    },
-    {
-      "uid": "e_ca7ed33feecc",
-      "cost": "FREE",
-      "url": "https://www.wonderville.nyc/events/smash-bash-12-12-26",
-      "replaces": "https://wonderville.nyc/events",
-      "quote": "Free to attend, $2 to enter tourney",
-      "page": "https://www.wonderville.nyc/events/smash-bash-12-12-26"
-    },
-    {
-      "uid": "e_d0deb77ad3e4",
-      "cost": "FREE",
-      "quote": "​​​🎟️ Registration ​This event is free to attend. Registration is subject to approval, and space",
-      "page": "https://luma.com/claude-3xkc"
-    },
-    {
-      "uid": "e_a277b165c9ef",
-      "cost": "$12",
-      "quote": "Ticket Price $12.00",
-      "page": "https://luma.com/4tn0pny0"
-    },
-    {
-      "uid": "e_2eee280b11e8",
-      "cost": "$30",
-      "quote": "Standard $30.00",
-      "page": "https://luma.com/wonjrh6y"
-    },
-    {
-      "uid": "e_ef24f25a5879",
-      "url": "https://www.wonderville.nyc/events/moderate-rock-/-fight-music-/-stillteddy-/-monk-mode-12-13-26",
-      "replaces": "https://wonderville.nyc/events"
-    },
-    {
-      "uid": "e_73fb85986284",
-      "cost": "FREE",
-      "quote": "Check on the Orchestra level, House Left. Receivers are available free of charge, but guests will be asked to leave a form of ID",
-      "page": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker"
-    },
-    {
-      "uid": "e_5418218b8b39",
-      "cost": "$40 sliding scale",
-      "quote": "Sliding Scale $40.00±",
-      "page": "https://luma.com/c8mlsx24"
-    },
-    {
-      "uid": "e_c3deb00ac8e3",
-      "url": "https://www.wonderville.nyc/events/unknown-sound-collective-show-12-14-26",
-      "replaces": "https://wonderville.nyc/events"
-    },
-    {
-      "uid": "e_f1ef9aed3fff",
-      "url": "https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-12-14-26",
-      "replaces": "https://wonderville.nyc/events"
-    },
-    {
-      "uid": "e_ab890f2ad1a0",
-      "cost": "$560",
-      "quote": "Furniture Making: Table - DEC $560.00",
-      "page": "https://www.makeville.com/classes/furniture-making-table"
-    },
-    {
-      "uid": "e_9584224961cb",
-      "url": "https://www.wonderville.nyc/events/playtest-12-15-26",
-      "replaces": "https://wonderville.nyc/events"
-    },
-    {
-      "uid": "e_1f5788307e5d",
-      "url": "https://www.judson.org/calendar/bible-study-group-12-15-26",
-      "replaces": "https://www.judson.org/calendar"
-    },
-    {
-      "uid": "e_9fd893e49393",
-      "url": "https://www.judson.org/calendar/notes-towards-12-15-26",
-      "replaces": "https://www.judson.org/calendar"
-    },
-    {
-      "uid": "e_95164469bbfe",
-      "url": "https://www.judson.org/calendar/nyc-friends-of-clearwater-monthly-gathering-12-18-26",
-      "replaces": "https://www.judson.org/calendar"
-    },
-    {
-      "uid": "e_660c8ffcce6b",
-      "url": "https://www.judson.org/calendar/fools-mass-12-18-26",
-      "replaces": "https://www.judson.org/calendar"
-    },
-    {
-      "uid": "e_7e4ef9379a9e",
-      "url": "https://www.judson.org/calendar/theatre-of-the-elephant-12-19-27",
-      "replaces": "https://www.judson.org/calendar"
-    },
-    {
-      "uid": "e_34a67e0b9ed1",
-      "cost": "$15–19.95",
-      "quote": "10 General Admission - $19.95 ( Price: $18.00 + Fees: $1.95 ) 0 1 2 3 4 5 6 7 8 9 10 Senior - $16.95 ( Price: $15.00 + Fees: $1.95 ) 0 1 2 3 4 5 6 7 8 9 10 Child - $16.95 ( Price: $15.00 + Fees: $1.95 )",
-      "page": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593224~8722a542-64c1-4c0b-af02-c3e8a239d769&"
+      "uid": "e_b963707fc7e1",
+      "cost": "$40",
+      "quote": "Round Robin Portrait Drawing $40.00",
+      "page": "https://www.alterworkstudios.com/purchase/portrait"
     }
   ],
   "filled": [
@@ -1933,11 +1874,6 @@
     {
       "uid": "e_46a2cecf2f98",
       "cost": "$20–30"
-    },
-    {
-      "uid": "e_6ff3829b4e4f",
-      "url": "https://www.theclementecenter.org/calendar/remesas-y-sobremesa-carry-for-historias",
-      "replaces": "https://www.theclementecenter.org/"
     },
     {
       "uid": "e_72207f368a79",
@@ -2228,6 +2164,129 @@
       "uid": "e_acd9d1e5b0ee",
       "url": "https://www.judson.org/calendar/excess-anonymous-12-14-26",
       "replaces": "https://www.judson.org/calendar"
+    },
+    {
+      "uid": "e_383494fd7390",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_8ca690de1eb7",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_554474211063",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_b7fb50cfc6e8",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_5e3e2c289751",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_7d400b9dd85e",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_24a3ec8776e6",
+      "cost": "$15–19.95"
+    },
+    {
+      "uid": "e_8a3b84d8e19d",
+      "cost": "$45"
+    },
+    {
+      "uid": "e_1296e49db5f4",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_e8d1fd3e4618",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_72c5be8cf4ed",
+      "cost": "$60"
+    },
+    {
+      "uid": "e_ca7ed33feecc",
+      "cost": "FREE",
+      "url": "https://www.wonderville.nyc/events/smash-bash-12-12-26",
+      "replaces": "https://wonderville.nyc/events"
+    },
+    {
+      "uid": "e_d0deb77ad3e4",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_a277b165c9ef",
+      "cost": "$12"
+    },
+    {
+      "uid": "e_2eee280b11e8",
+      "cost": "$30"
+    },
+    {
+      "uid": "e_ef24f25a5879",
+      "url": "https://www.wonderville.nyc/events/moderate-rock-/-fight-music-/-stillteddy-/-monk-mode-12-13-26",
+      "replaces": "https://wonderville.nyc/events"
+    },
+    {
+      "uid": "e_73fb85986284",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_5418218b8b39",
+      "cost": "$40 sliding scale"
+    },
+    {
+      "uid": "e_c3deb00ac8e3",
+      "url": "https://www.wonderville.nyc/events/unknown-sound-collective-show-12-14-26",
+      "replaces": "https://wonderville.nyc/events"
+    },
+    {
+      "uid": "e_f1ef9aed3fff",
+      "url": "https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-12-14-26",
+      "replaces": "https://wonderville.nyc/events"
+    },
+    {
+      "uid": "e_ab890f2ad1a0",
+      "cost": "$560"
+    },
+    {
+      "uid": "e_9584224961cb",
+      "url": "https://www.wonderville.nyc/events/playtest-12-15-26",
+      "replaces": "https://wonderville.nyc/events"
+    },
+    {
+      "uid": "e_1f5788307e5d",
+      "url": "https://www.judson.org/calendar/bible-study-group-12-15-26",
+      "replaces": "https://www.judson.org/calendar"
+    },
+    {
+      "uid": "e_9fd893e49393",
+      "url": "https://www.judson.org/calendar/notes-towards-12-15-26",
+      "replaces": "https://www.judson.org/calendar"
+    },
+    {
+      "uid": "e_95164469bbfe",
+      "url": "https://www.judson.org/calendar/nyc-friends-of-clearwater-monthly-gathering-12-18-26",
+      "replaces": "https://www.judson.org/calendar"
+    },
+    {
+      "uid": "e_660c8ffcce6b",
+      "url": "https://www.judson.org/calendar/fools-mass-12-18-26",
+      "replaces": "https://www.judson.org/calendar"
+    },
+    {
+      "uid": "e_7e4ef9379a9e",
+      "url": "https://www.judson.org/calendar/theatre-of-the-elephant-12-19-27",
+      "replaces": "https://www.judson.org/calendar"
+    },
+    {
+      "uid": "e_34a67e0b9ed1",
+      "cost": "$15–19.95"
     }
   ],
   "declined": [],
