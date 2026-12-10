@@ -140,6 +140,7 @@ async function fetchHtmlPlaywright(url: string): Promise<string | null> {
     await page.waitForLoadState("networkidle", { timeout: 6000 }).catch(() => {
       /* fine if some XHRs never settle */
     });
+    if (process.env.FETCH_DEBUG) console.log(`   [debug] after networkidle: ${pageText(await page.content(), url).length} chars`);
     await page.waitForTimeout(1200);
     // Widgets often load only once scrolled into view.
     await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight)).catch(() => {});
@@ -150,6 +151,7 @@ async function fetchHtmlPlaywright(url: string): Promise<string | null> {
     // own counts include script code and said the page was full.
     for (let i = 0; i < 8; i++) {
       const len = pageText(await page.content().catch(() => ""), url).length;
+      if (process.env.FETCH_DEBUG) console.log(`   [debug] wait ${i}: ${len} chars at ${page.url()}`);
       if (len > 600) break;
       await page.waitForTimeout(1000);
     }
@@ -157,6 +159,7 @@ async function fetchHtmlPlaywright(url: string): Promise<string | null> {
     // (Acuity, Sawyer, FareHarbor, Luma…), which page.content() leaves out.
     // Append each one's markup so the extractors and the model can read it.
     let html = await page.content();
+    if (process.env.FETCH_DEBUG) console.log(`   [debug] final: ${pageText(html, url).length} chars, ${html.length} bytes, inner ${await page.evaluate(() => document.body?.innerText.length ?? 0)}`);
     for (const frame of page.frames()) {
       if (frame === page.mainFrame() || !BOOKING_FRAME_RE.test(frame.url())) continue;
       await frame.waitForLoadState("domcontentloaded", { timeout: 8000 }).catch(() => {});

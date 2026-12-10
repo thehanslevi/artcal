@@ -14,3 +14,4 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       - run: npx tsx scripts/tmp/probe-sutra.mts
+        env: { FETCH_DEBUG: "1" }
