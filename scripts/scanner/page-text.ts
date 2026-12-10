@@ -106,7 +106,11 @@ export function listingLinks(html: string, baseUrl: string): string[] {
     const sameSite = h === host || h.endsWith("." + host) || host.endsWith("." + h);
     // A studio's schedule is often on its booking platform (sutrapro.com/
     // modega, luma.com/…, fareharbor.com/embeds/…), not on its own site.
-    const platform = PLATFORM_HOST_RE.test(h);
+    // …but one event's page or a checkout there isn't a listing: an
+    // Eventbrite event page shows other organizers' events beside it, and
+    // Fire Ensemble's past concert links put a New Jersey lights tour and a
+    // stranger's party on the calendar (Dec 10 2026).
+    const platform = PLATFORM_HOST_RE.test(h) && !/\/(e|event|events\/\d+|checkout|tickets?|order)\/[^/]/i.test(u.pathname);
     if (!/^https?:$/.test(u.protocol) || !(sameSite || platform)) continue;
     const path = u.pathname.replace(/\/$/, "");
     if (/\.(pdf|jpe?g|png|gif|zip|ics)$/i.test(path)) continue;

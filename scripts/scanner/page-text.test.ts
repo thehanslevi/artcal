@@ -51,6 +51,15 @@ test("a studio's schedule on its booking platform and its subdomain shop are lis
   assert.ok(!links.some((l) => /gift/.test(l)));
 });
 
+test("one event's page or a checkout on a platform isn't a listing", () => {
+  const html = `<a href="https://www.eventbrite.com/e/pericles-in-concert-tickets-2001775319868?aff=x">Tickets</a>
+    <a href="https://sutrapro.com/modega/checkout/Sd5niBnM1hm3kgHtNNJf">Sign Up</a>
+    <a href="https://www.eventbrite.com/o/fire-ensemble-123">Our events</a>`;
+  const links = listingLinks(html, "https://www.fireensemble.com/events");
+  assert.ok(!links.some((l) => /\/e\/|checkout/.test(l)), links.join(" "));
+  assert.ok(links.some((l) => /\/o\//.test(l)), "organizer page is a listing");
+});
+
 test("calendar feeds a page links to are found", async () => {
   const { feedLinks } = await import("./page-text.ts");
   const html = `<a href="/calendar.ics">Add</a> <a href="webcal://livecode.nyc/calendar.ics">Sub</a>
@@ -58,4 +67,12 @@ test("calendar feeds a page links to are found", async () => {
   const feeds = feedLinks(html, "https://livecode.nyc/events.html");
   assert.ok(feeds.includes("https://livecode.nyc/calendar.ics"));
   assert.ok(feeds.some((f) => f.startsWith("https://www.google.com/calendar/ical/")));
+});
+
+test("a payment frame naming the booking site in its query isn't a booking widget", async () => {
+  const { isBookingFrame } = await import("./fetchers.ts");
+  assert.ok(!isBookingFrame("https://js.stripe.com/v3/controller.html#parentOrigin=https%3A%2F%2Fsutrapro.com"));
+  assert.ok(!isBookingFrame("https://js.stripe.com/v3/controller.html?referrer=https%3A%2F%2Fsutrapro.com%2Fmodega"));
+  assert.ok(isBookingFrame("https://app.acuityscheduling.com/schedule.php?owner=1"));
+  assert.ok(isBookingFrame("https://www.sutrapro.com/embed/modega"));
 });

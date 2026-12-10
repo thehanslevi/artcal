@@ -45,8 +45,12 @@ export function withoutAddress(name: string): string {
  * The name to show: the address taken off, and when what's left is the
  * scanned venue's own name spelled another way, that venue's name.
  */
+// Names a venue goes by on its booking platform.
+const ALIASES: [RegExp, string][] = [[/^modega\b/i, "Mover's Bodega"]];
+
 export function canonicalVenueName(venue: string, url: string | null | undefined): string {
   const bare = withoutAddress(venue);
+  for (const [re, name] of ALIASES) if (re.test(bare)) return name;
   const scanned = scannedVenueFor(url);
   if (scanned && squash(bare) === squash(scanned)) return scanned;
   return bare;
