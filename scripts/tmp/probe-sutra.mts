@@ -8,3 +8,4 @@ for (let i = 0; i < 3; i++) for (const u of ["https://sutrapro.com/modega", "htt
   console.log(`RESULT ${u}: ${t.length} chars, ${countDates(t)} dates, ${Date.now() - t0}ms`);
 }
 await closeBrowser();
+// rerun
