@@ -169,3 +169,9 @@ test("a year-headed program list is read exactly, upcoming dates only", async ()
   ]);
   assert.equal(got[0]!.url, "https://www.lightindustry.org/haugsgjerd");
 });
+
+test("room bookings and internal meetings aren't events", async () => {
+  const { NOT_ART_RE } = await import("./gates.ts");
+  for (const t of ["Main Hall (reserved)", "BPC Programming Meeting", "Board Meeting"]) assert.ok(NOT_ART_RE.test(t), t);
+  for (const t of ["Sunday Sounds", "Reserved Seating Concert", "Meeting Place: a reading"]) assert.ok(!NOT_ART_RE.test(t), t);
+});

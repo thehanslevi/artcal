@@ -143,6 +143,13 @@ async function fetchHtmlPlaywright(url: string): Promise<string | null> {
     // Widgets often load only once scrolled into view.
     await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight)).catch(() => {});
     await page.waitForTimeout(1500);
+    // Booking apps (Sutra Pro for Mover's Bodega) paint the schedule a few
+    // seconds after load: on a near-empty page, wait up to 8s more for text.
+    for (let i = 0; i < 8; i++) {
+      const len = await page.evaluate(() => document.body?.innerText.length ?? 0).catch(() => 0);
+      if (len > 500) break;
+      await page.waitForTimeout(1000);
+    }
     // Studios' class calendars often live in a booking widget's iframe
     // (Acuity, Sawyer, FareHarbor, Luma…), which page.content() leaves out.
     // Append each one's markup so the extractors and the model can read it.
