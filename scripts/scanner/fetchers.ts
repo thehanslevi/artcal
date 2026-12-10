@@ -145,9 +145,13 @@ async function fetchHtmlPlaywright(url: string): Promise<string | null> {
     await page.waitForTimeout(1500);
     // Booking apps (Sutra Pro for Mover's Bodega) paint the schedule a few
     // seconds after load: on a near-empty page, wait up to 8s more for text.
+    // Count what the scanner will read (the page's markup as text), not
+    // what the browser reports showing: they disagreed on Sutra Pro.
     for (let i = 0; i < 8; i++) {
-      const len = await page.evaluate(() => document.body?.innerText.length ?? 0).catch(() => 0);
-      if (len > 500) break;
+      const len = await page
+        .evaluate(() => (document.body?.textContent ?? "").replace(/\s+/g, " ").length)
+        .catch(() => 0);
+      if (len > 1500) break;
       await page.waitForTimeout(1000);
     }
     // Studios' class calendars often live in a booking widget's iframe
