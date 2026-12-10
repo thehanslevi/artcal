@@ -28921,6 +28921,24 @@
           "uid": "e_2ea4f32dd65e"
         },
         {
+          "day": "Thu",
+          "date": "Dec 10",
+          "event": "Int./Adv. Heels",
+          "where": "Modega • NY",
+          "cost": "$24.00",
+          "category": "dance",
+          "flag": null,
+          "mode": "make",
+          "start": "18:00",
+          "end": "19:25",
+          "note": "With Irene Salvi.",
+          "url": "https://sutrapro.com/modega/checkout/cLm8tI7oI0JVDbSJBtwA",
+          "venue": "Modega • NY",
+          "neighborhood": null,
+          "address": null,
+          "uid": "e_7bb13a4308d0"
+        },
+        {
           "day": "Fri",
           "date": "Dec 11",
           "event": "Toad Mountain | Work-in-Progress by Jie-Hung Connie Shiau",
@@ -30395,6 +30413,24 @@
           "neighborhood": null,
           "address": null,
           "uid": "e_ad7d5ede9ba4"
+        },
+        {
+          "day": "Sat",
+          "date": "Dec 12",
+          "event": "NYC Pride Open House & Queer Holiday Party",
+          "where": "154 Christopher St suite 2a",
+          "cost": "FREE",
+          "category": "community",
+          "flag": null,
+          "mode": "make",
+          "start": "13:00",
+          "end": null,
+          "note": null,
+          "url": "https://www.eventbrite.com/e/nyc-pride-open-house-queer-holiday-party-tickets-2005475460087",
+          "venue": "154 Christopher St suite 2a",
+          "neighborhood": null,
+          "address": null,
+          "uid": "e_9564e7810934"
         }
       ]
     },
@@ -33066,6 +33102,24 @@
           "uid": "e_58dd6695b6bf"
         },
         {
+          "day": "Fri",
+          "date": "Dec 18",
+          "event": "NYC Holiday Lights Tour",
+          "where": "Hasbrouck Heights Swim Club",
+          "cost": "$98.68",
+          "category": "community",
+          "flag": null,
+          "mode": "witness",
+          "start": "18:00",
+          "end": null,
+          "note": null,
+          "url": "https://www.eventbrite.com/e/nyc-holiday-lights-tour-tickets-1985350145730",
+          "venue": "Hasbrouck Heights Swim Club",
+          "neighborhood": null,
+          "address": null,
+          "uid": "e_97b3a6279830"
+        },
+        {
           "day": "Sat",
           "date": "Dec 19",
           "event": "Leila Bordreuil: Numinosum",
@@ -33667,6 +33721,24 @@
           "neighborhood": "Gowanus",
           "address": null,
           "uid": "e_a98d0d185032"
+        },
+        {
+          "day": "Sun",
+          "date": "Dec 20",
+          "event": "Holiday Open House & Celebration",
+          "where": "The Free Black Women's Library, Brooklyn",
+          "cost": "FREE",
+          "category": "community",
+          "flag": null,
+          "mode": "make",
+          "start": "14:00",
+          "end": null,
+          "note": null,
+          "url": "https://www.eventbrite.com/e/the-free-black-womens-library-holiday-open-house-celebration-tickets-2005542959981",
+          "venue": "The Free Black Women's Library",
+          "neighborhood": "Brooklyn",
+          "address": null,
+          "uid": "e_bbeb610a4c58"
         },
         {
           "day": "Mon",
