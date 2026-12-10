@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-10T02:49:36.288Z",
+  "ranAt": "2026-12-10T15:27:12.125Z",
   "rows": {
     "e_791739cee41e": {
       "last": "2026-12-10",
@@ -33,7 +33,7 @@
     },
     "e_ff4d3f46128f": {
       "last": "2026-12-10",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_a62f64a4d688": {
@@ -181,6 +181,116 @@
       "result": "ok",
       "strikes": 0
     },
+    "e_383494fd7390": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_8ca690de1eb7": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_554474211063": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_6f6e16530639": {
+      "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_b51a7adcf271": {
+      "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_4c89a58fbee4": {
+      "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_0bdf23885756": {
+      "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_b7fb50cfc6e8": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_d729b7ceb57a": {
+      "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_a685c70a5dda": {
+      "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_fffffdc93c99": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_5e3e2c289751": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_d153b924df12": {
+      "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_7d400b9dd85e": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_dc5115413432": {
+      "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_beda645c3791": {
+      "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_24a3ec8776e6": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_7acff846ad59": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_fd76a6c50f6b": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_dcea412b572e": {
+      "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_91c4bffca8fe": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_8a3b84d8e19d": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
     "e_dd789af79787": {
       "last": "2026-12-10",
       "result": "ok",
@@ -226,11 +336,6 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_9d0a9b99e6da": {
-      "last": "2026-12-10",
-      "result": "ok",
-      "strikes": 0
-    },
     "e_d4a58df66acd": {
       "last": "2026-12-10",
       "result": "ok",
@@ -266,12 +371,62 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_11df6057e64a": {
+    "e_7ecaeeb241e2": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_9cffae82f67f": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_1296e49db5f4": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_707016114026": {
+      "last": "2026-12-10",
+      "result": "unconfirmed",
+      "strikes": 1
+    },
+    "e_e8d1fd3e4618": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_74ba7fd2c73d": {
+      "last": "2026-12-10",
+      "result": "unconfirmed",
+      "strikes": 1
+    },
+    "e_ca390aeb61bd": {
       "last": "2026-12-10",
       "result": "unreachable",
       "strikes": 0
     },
-    "e_7ecaeeb241e2": {
+    "e_e446ea0882f4": {
+      "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_88eed2084387": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_c8ded6a2b5e2": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_37b37a336365": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_72c5be8cf4ed": {
       "last": "2026-12-10",
       "result": "ok",
       "strikes": 0
@@ -279,7 +434,7 @@
     "e_6ff3829b4e4f": {
       "last": "2026-12-10",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_4347fc4e4a26": {
       "last": "2026-12-10",
@@ -304,7 +459,7 @@
     "e_30f5ca8f7722": {
       "last": "2026-12-10",
       "result": "dead",
-      "strikes": 1
+      "strikes": 2
     },
     "e_80437ab702c5": {
       "last": "2026-12-10",
@@ -347,11 +502,6 @@
       "strikes": 0
     },
     "e_ad8afabad1af": {
-      "last": "2026-12-10",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_8bec52deeed0": {
       "last": "2026-12-10",
       "result": "ok",
       "strikes": 0
@@ -471,11 +621,6 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_9d82a8202202": {
-      "last": "2026-12-10",
-      "result": "unreachable",
-      "strikes": 0
-    },
     "e_4eb9df230cbb": {
       "last": "2026-12-10",
       "result": "unreachable",
@@ -491,11 +636,6 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_acfb98ddba04": {
-      "last": "2026-12-10",
-      "result": "unconfirmed",
-      "strikes": 2
-    },
     "e_3d5a282cda1f": {
       "last": "2026-12-10",
       "result": "unreachable",
@@ -509,6 +649,61 @@
     "e_55439e90bffd": {
       "last": "2026-12-10",
       "result": "unreachable",
+      "strikes": 0
+    },
+    "e_ca7ed33feecc": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_df0e38b0262a": {
+      "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_af4904051b4b": {
+      "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_188fee6b61c9": {
+      "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_6371018aafcb": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_04f61848461e": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_d4d6d69932db": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_9b9a9a3edba4": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_d0deb77ad3e4": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_a277b165c9ef": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_2eee280b11e8": {
+      "last": "2026-12-10",
+      "result": "ok",
       "strikes": 0
     },
     "e_dba865770b18": {
@@ -666,11 +861,6 @@
       "result": "unreachable",
       "strikes": 0
     },
-    "e_24795a841217": {
-      "last": "2026-12-10",
-      "result": "unconfirmed",
-      "strikes": 2
-    },
     "e_1779b0e3d667": {
       "last": "2026-12-10",
       "result": "ok",
@@ -681,6 +871,86 @@
       "result": "unreachable",
       "strikes": 0
     },
+    "e_4d66c8943dce": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_464c77dc1834": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_ef24f25a5879": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_dfd73ed615ea": {
+      "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_8c94a56ebc13": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_61bd44bd5742": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_24e7ec7463dd": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_73fb85986284": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_808f2e3a8cd4": {
+      "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_21c285dad2bf": {
+      "last": "2026-12-10",
+      "result": "unconfirmed",
+      "strikes": 1
+    },
+    "e_b04288423da8": {
+      "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_e61a6fb25781": {
+      "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_aadc27637e62": {
+      "last": "2026-12-10",
+      "result": "unconfirmed",
+      "strikes": 1
+    },
+    "e_ac33a72a4c5d": {
+      "last": "2026-12-10",
+      "result": "unconfirmed",
+      "strikes": 1
+    },
+    "e_5418218b8b39": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_2125d74ebb21": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
     "e_33d23d5fa6f5": {
       "last": "2026-12-10",
       "result": "ok",
@@ -688,7 +958,7 @@
     },
     "e_fbdf79ab4514": {
       "last": "2026-12-10",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_cb662a88b341": {
@@ -712,6 +982,31 @@
       "strikes": 0
     },
     "e_acd9d1e5b0ee": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_c3deb00ac8e3": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_f1ef9aed3fff": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_e1bbb73088d2": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_bd76eb17cfa1": {
+      "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_ab890f2ad1a0": {
       "last": "2026-12-10",
       "result": "ok",
       "strikes": 0
@@ -798,6 +1093,46 @@
     },
     "e_328159ca1eb5": {
       "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 1
+    },
+    "e_da74bf1aa366": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_9584224961cb": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_1f5788307e5d": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_9fd893e49393": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_c0ab8539f749": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_a7c2bb5cb0c8": {
+      "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_dce4ca2c0038": {
+      "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_e7a6c23b178c": {
+      "last": "2026-12-10",
       "result": "unconfirmed",
       "strikes": 1
     },
@@ -871,10 +1206,25 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_fe377b34e399": {
+    "e_b8747c5e61c0": {
       "last": "2026-12-10",
-      "result": "unconfirmed",
-      "strikes": 2
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_a4a57b902c9f": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_8b42a379bdc0": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_19a5b0eaece0": {
+      "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 0
     },
     "e_1eb9f0ef78f2": {
       "last": "2026-12-10",
@@ -953,6 +1303,21 @@
     },
     "e_6821eac1f579": {
       "last": "2026-12-10",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_162ea698484b": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_4769b2f7eef5": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_7da4d6608763": {
+      "last": "2026-12-10",
       "result": "ok",
       "strikes": 0
     },
@@ -1003,8 +1368,8 @@
     },
     "e_c171e66a712a": {
       "last": "2026-12-10",
-      "result": "unconfirmed",
-      "strikes": 1
+      "result": "ok",
+      "strikes": 0
     },
     "e_1642341824bd": {
       "last": "2026-12-10",
@@ -1056,15 +1421,15 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_43c357cbc7ba": {
+    "e_95164469bbfe": {
       "last": "2026-12-10",
-      "result": "unconfirmed",
-      "strikes": 2
+      "result": "ok",
+      "strikes": 0
     },
-    "e_71970a53ae6e": {
+    "e_660c8ffcce6b": {
       "last": "2026-12-10",
-      "result": "unconfirmed",
-      "strikes": 2
+      "result": "ok",
+      "strikes": 0
     },
     "e_cc4c890644dd": {
       "last": "2026-12-10",
@@ -1151,14 +1516,29 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_10de76181c26": {
+    "e_999d98ee7aee": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_7e4ef9379a9e": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_f36eb6c73773": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_500a726197d5": {
       "last": "2026-12-10",
       "result": "ok",
       "strikes": 0
     },
     "e_056240e7ea36": {
       "last": "2026-12-10",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_e5376367e184": {
@@ -1211,16 +1591,6 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_653ab14c0e86": {
-      "last": "2026-12-10",
-      "result": "unconfirmed",
-      "strikes": 2
-    },
-    "e_5d15ea2a6b26": {
-      "last": "2026-12-10",
-      "result": "dead",
-      "strikes": 2
-    },
     "e_ffa0f4a1665a": {
       "last": "2026-12-10",
       "result": "ok",
@@ -1246,6 +1616,16 @@
       "result": "ok",
       "strikes": 0
     },
+    "e_dd4100ec922c": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_34a67e0b9ed1": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
     "e_1fce74239f6d": {
       "last": "2026-12-10",
       "result": "ok",
@@ -1253,17 +1633,17 @@
     },
     "e_67352eec1bf9": {
       "last": "2026-12-10",
-      "result": "unconfirmed",
+      "result": "unreachable",
       "strikes": 1
     },
     "e_3ce33f10c6b2": {
       "last": "2026-12-10",
-      "result": "unconfirmed",
+      "result": "unreachable",
       "strikes": 1
     },
     "e_29766817ff54": {
       "last": "2026-12-10",
-      "result": "unconfirmed",
+      "result": "unreachable",
       "strikes": 1
     },
     "e_87c15ab708c9": {
@@ -1285,11 +1665,6 @@
       "last": "2026-12-10",
       "result": "ok",
       "strikes": 0
-    },
-    "e_f800953f77e3": {
-      "last": "2026-12-10",
-      "result": "unconfirmed",
-      "strikes": 2
     },
     "e_f8ce4bb71faf": {
       "last": "2026-12-10",
@@ -1321,6 +1696,11 @@
       "result": "ok",
       "strikes": 0
     },
+    "e_6c4d86ae5feb": {
+      "last": "2026-12-10",
+      "result": "unconfirmed",
+      "strikes": 1
+    },
     "e_4571f5ec5734": {
       "last": "2026-12-10",
       "result": "ok",
@@ -1330,11 +1710,6 @@
       "last": "2026-12-10",
       "result": "ok",
       "strikes": 0
-    },
-    "e_496caa7da559": {
-      "last": "2026-12-10",
-      "result": "unconfirmed",
-      "strikes": 2
     },
     "e_d3677934d60e": {
       "last": "2026-12-10",
@@ -1351,6 +1726,11 @@
       "result": "ok",
       "strikes": 0
     },
+    "e_317d76b8db6d": {
+      "last": "2026-12-10",
+      "result": "unconfirmed",
+      "strikes": 1
+    },
     "e_6f92e2558fd9": {
       "last": "2026-12-10",
       "result": "ok",
@@ -1364,43 +1744,177 @@
   },
   "remove": [
     {
-      "uid": "e_acfb98ddba04",
+      "uid": "e_6ff3829b4e4f",
       "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
     },
     {
-      "uid": "e_24795a841217",
-      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
-    },
-    {
-      "uid": "e_fe377b34e399",
-      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
-    },
-    {
-      "uid": "e_43c357cbc7ba",
-      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
-    },
-    {
-      "uid": "e_71970a53ae6e",
-      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
-    },
-    {
-      "uid": "e_653ab14c0e86",
-      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
-    },
-    {
-      "uid": "e_5d15ea2a6b26",
+      "uid": "e_30f5ca8f7722",
       "why": "Its page was gone on 2 checks in a row (last 2026-12-10)"
-    },
-    {
-      "uid": "e_f800953f77e3",
-      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
-    },
-    {
-      "uid": "e_496caa7da559",
-      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
     }
   ],
-  "fill": [],
+  "fill": [
+    {
+      "uid": "e_383494fd7390",
+      "cost": "FREE",
+      "quote": "Become a member today! Join now to enjoy early access to exhibitions and events, unlimited free admission, guest privileges, and more.",
+      "page": "https://whitney.org/events/exhibition-tour-lichtenstein"
+    },
+    {
+      "uid": "e_8ca690de1eb7",
+      "cost": "FREE",
+      "quote": "Become a member today! Join now to enjoy early access to exhibitions and events, unlimited free admission, guest privileges, and more.",
+      "page": "https://whitney.org/events/untitled-america-exh-tour-2026"
+    },
+    {
+      "uid": "e_554474211063",
+      "cost": "FREE",
+      "quote": "Tickets Free with Museum admission. No reservations are … Join now to enjoy early access to exhibitions and events, unlimited free admission, guest privileges, and more.",
+      "page": "https://whitney.org/events/minnie-evans-tour"
+    },
+    {
+      "uid": "e_b7fb50cfc6e8",
+      "cost": "FREE",
+      "quote": "Free Event … SEATING POLICY | Programs are free and open to all, but registration is requested. Check-in line",
+      "page": "https://www.nypl.org/events/programs/2026/12/10/your-arms-too-short-box-god-50th-anniversary-concert"
+    },
+    {
+      "uid": "e_5e3e2c289751",
+      "cost": "FREE",
+      "quote": "Check on the Orchestra level, House Left. Receivers are available free of charge, but guests will be asked to leave a form of ID",
+      "page": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker"
+    },
+    {
+      "uid": "e_7d400b9dd85e",
+      "cost": "FREE",
+      "quote": "Share Event There are three ways to access this free event:",
+      "page": "https://lincolncenter.org/series/lincoln-center-presents/sole-blue-michela-marino-lerman-395"
+    },
+    {
+      "uid": "e_24a3ec8776e6",
+      "cost": "$15–19.95",
+      "quote": "10 General Admission - $19.95 ( Price: $18.00 + Fees: $1.95 ) 0 1 2 3 4 5 6 7 8 9 10 Senior - $16.95 ( Price: $15.00 + Fees: $1.95 ) 0 1 2 3 4 5 6 7 8 9 10 Child - $16.95 ( Price: $15.00 + Fees: $1.95 )",
+      "page": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592074~8722a542-64c1-4c0b-af02-c3e8a239d769&"
+    },
+    {
+      "uid": "e_8a3b84d8e19d",
+      "cost": "$45",
+      "quote": "Standard $45.00",
+      "page": "https://luma.com/2tw5h0uy"
+    },
+    {
+      "uid": "e_1296e49db5f4",
+      "cost": "FREE",
+      "quote": "Tickets Free with Museum admission. … is free to all visitors every Friday evening from 5–10 pm. Though admission is free, tickets are required and capacity is limited. … Join now to enjoy early access to exhibitions and events, unlimited f",
+      "page": "https://whitney.org/events/printmaking-workshop-dec2026"
+    },
+    {
+      "uid": "e_e8d1fd3e4618",
+      "cost": "FREE",
+      "quote": "Tickets Free with Museum admission. Seating is first-come, … is free to all visitors every Friday evening from 5–10 pm. Though admission is free, tickets are required and capacity is limited. … Join now to enjoy early access to exhibitions ",
+      "page": "https://whitney.org/events/live-music-james-brandon-lewis"
+    },
+    {
+      "uid": "e_72c5be8cf4ed",
+      "cost": "$60",
+      "quote": "Standard $60.00",
+      "page": "https://luma.com/9fz7eo8l"
+    },
+    {
+      "uid": "e_ca7ed33feecc",
+      "cost": "FREE",
+      "url": "https://www.wonderville.nyc/events/smash-bash-12-12-26",
+      "replaces": "https://wonderville.nyc/events",
+      "quote": "Free to attend, $2 to enter tourney",
+      "page": "https://www.wonderville.nyc/events/smash-bash-12-12-26"
+    },
+    {
+      "uid": "e_d0deb77ad3e4",
+      "cost": "FREE",
+      "quote": "​​​🎟️ Registration ​This event is free to attend. Registration is subject to approval, and space",
+      "page": "https://luma.com/claude-3xkc"
+    },
+    {
+      "uid": "e_a277b165c9ef",
+      "cost": "$12",
+      "quote": "Ticket Price $12.00",
+      "page": "https://luma.com/4tn0pny0"
+    },
+    {
+      "uid": "e_2eee280b11e8",
+      "cost": "$30",
+      "quote": "Standard $30.00",
+      "page": "https://luma.com/wonjrh6y"
+    },
+    {
+      "uid": "e_ef24f25a5879",
+      "url": "https://www.wonderville.nyc/events/moderate-rock-/-fight-music-/-stillteddy-/-monk-mode-12-13-26",
+      "replaces": "https://wonderville.nyc/events"
+    },
+    {
+      "uid": "e_73fb85986284",
+      "cost": "FREE",
+      "quote": "Check on the Orchestra level, House Left. Receivers are available free of charge, but guests will be asked to leave a form of ID",
+      "page": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker"
+    },
+    {
+      "uid": "e_5418218b8b39",
+      "cost": "$40 sliding scale",
+      "quote": "Sliding Scale $40.00±",
+      "page": "https://luma.com/c8mlsx24"
+    },
+    {
+      "uid": "e_c3deb00ac8e3",
+      "url": "https://www.wonderville.nyc/events/unknown-sound-collective-show-12-14-26",
+      "replaces": "https://wonderville.nyc/events"
+    },
+    {
+      "uid": "e_f1ef9aed3fff",
+      "url": "https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-12-14-26",
+      "replaces": "https://wonderville.nyc/events"
+    },
+    {
+      "uid": "e_ab890f2ad1a0",
+      "cost": "$560",
+      "quote": "Furniture Making: Table - DEC $560.00",
+      "page": "https://www.makeville.com/classes/furniture-making-table"
+    },
+    {
+      "uid": "e_9584224961cb",
+      "url": "https://www.wonderville.nyc/events/playtest-12-15-26",
+      "replaces": "https://wonderville.nyc/events"
+    },
+    {
+      "uid": "e_1f5788307e5d",
+      "url": "https://www.judson.org/calendar/bible-study-group-12-15-26",
+      "replaces": "https://www.judson.org/calendar"
+    },
+    {
+      "uid": "e_9fd893e49393",
+      "url": "https://www.judson.org/calendar/notes-towards-12-15-26",
+      "replaces": "https://www.judson.org/calendar"
+    },
+    {
+      "uid": "e_95164469bbfe",
+      "url": "https://www.judson.org/calendar/nyc-friends-of-clearwater-monthly-gathering-12-18-26",
+      "replaces": "https://www.judson.org/calendar"
+    },
+    {
+      "uid": "e_660c8ffcce6b",
+      "url": "https://www.judson.org/calendar/fools-mass-12-18-26",
+      "replaces": "https://www.judson.org/calendar"
+    },
+    {
+      "uid": "e_7e4ef9379a9e",
+      "url": "https://www.judson.org/calendar/theatre-of-the-elephant-12-19-27",
+      "replaces": "https://www.judson.org/calendar"
+    },
+    {
+      "uid": "e_34a67e0b9ed1",
+      "cost": "$15–19.95",
+      "quote": "10 General Admission - $19.95 ( Price: $18.00 + Fees: $1.95 ) 0 1 2 3 4 5 6 7 8 9 10 Senior - $16.95 ( Price: $15.00 + Fees: $1.95 ) 0 1 2 3 4 5 6 7 8 9 10 Child - $16.95 ( Price: $15.00 + Fees: $1.95 )",
+      "page": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593224~8722a542-64c1-4c0b-af02-c3e8a239d769&"
+    }
+  ],
   "filled": [
     {
       "uid": "e_1eb9f0ef78f2",
