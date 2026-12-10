@@ -1,4 +1,5 @@
 import type { Browser } from "playwright";
+import { pageText } from "./page-text.ts";
 
 export type FetchStrategy = "static" | "playwright";
 
@@ -144,14 +145,12 @@ async function fetchHtmlPlaywright(url: string): Promise<string | null> {
     await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight)).catch(() => {});
     await page.waitForTimeout(1500);
     // Booking apps (Sutra Pro for Mover's Bodega) paint the schedule a few
-    // seconds after load: on a near-empty page, wait up to 8s more for text.
-    // Count what the scanner will read (the page's markup as text), not
-    // what the browser reports showing: they disagreed on Sutra Pro.
+    // seconds after load: while the page reads as near-empty, wait up to 8s
+    // more. Counted as the scanner reads it (pageText), since the browser's
+    // own counts include script code and said the page was full.
     for (let i = 0; i < 8; i++) {
-      const len = await page
-        .evaluate(() => (document.body?.textContent ?? "").replace(/\s+/g, " ").length)
-        .catch(() => 0);
-      if (len > 1500) break;
+      const len = pageText(await page.content().catch(() => ""), url).length;
+      if (len > 600) break;
       await page.waitForTimeout(1000);
     }
     // Studios' class calendars often live in a booking widget's iframe
