@@ -64,6 +64,10 @@ const suspectVenues = [...venues.values()]
   .filter((t) => {
     const decisive = t.witness + t.make;
     if (decisive < 3) return false; // too little evidence to call
+    // 3 class titles among 20 listings (Brooklyn Peace Center, Dec 2026)
+    // say little about the other 17: call it only when the titles that say
+    // something are at least a third of the venue's listings.
+    if (decisive < (decisive + t.none) / 3) return false;
     const share = t.def === "make" ? t.witness / decisive : t.make / decisive;
     return share >= 0.7;
   })

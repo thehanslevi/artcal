@@ -680,6 +680,7 @@ export const VENUES: Venue[] = [
     category: "literature",
     defaultMode: "make",
     whereTemplate: "Center for Fiction, 15 Lafayette Ave, Fort Greene",
+    notes: "Turns away automated readers (Cloudflare check, 403) as of 2026-12-10; its events can only arrive by newsletter.",
   },
   {
     name: "Gotham Writers Workshop",
@@ -779,7 +780,7 @@ export const VENUES: Venue[] = [
   },
   {
     name: "Socrates Sculpture Park",
-    url: "https://socratessculpturepark.org/",
+    url: "https://socratessculpturepark.org/public-programs/",
     category: "making",
     defaultMode: "make",
     whereTemplate: "Socrates Sculpture Park, 32-01 Vernon Blvd, Astoria",
@@ -1023,19 +1024,23 @@ export const VENUES: Venue[] = [
   },
   {
     name: "Fire Ensemble",
-    url: "https://www.fireensemble.com/choir-form",
+    // choir-form is a Google Form; concerts and sings are listed here.
+    url: "https://www.fireensemble.com/events",
     category: "sound",
     defaultMode: "make",
     whereTemplate: "Fire Ensemble",
-    notes: "From Spaces; unprobed as of 2026-11-30.",
+    notes: "From Spaces. No upcoming events posted as of 2026-12-10.",
   },
   {
     name: "Mover's Bodega",
-    url: "https://moversbodega.com/",
+    // The class schedule lives on Sutra Pro, which fills in a few seconds
+    // after load; moversbodega.com itself lists no dates.
+    url: "https://sutrapro.com/modega",
+    fetch: "playwright",
     category: "dance",
     defaultMode: "make",
     whereTemplate: "Mover's Bodega",
-    notes: "From Spaces; unprobed as of 2026-11-30.",
+    notes: "From Spaces. Schedule read from sutrapro.com/modega (2026-12-10).",
   },
   {
     name: "Anthology Film Archives",
@@ -1096,11 +1101,14 @@ export const VENUES: Venue[] = [
   },
   {
     name: "MoMA + MoMA PS1",
-    url: "https://www.moma.org/calendar/",
+    // moma.org turns away automated readers (Cloudflare check, 403), so this
+    // reads MoMA PS1's calendar; MoMA's own events arrive by newsletter.
+    url: "https://www.momaps1.org/en/calendar",
+    fetch: "playwright",
     category: "making",
     defaultMode: "witness",
-    whereTemplate: "MoMA + MoMA PS1",
-    notes: "From Spaces; unprobed as of 2026-11-30.",
+    whereTemplate: "MoMA PS1, 22-25 Jackson Ave, Long Island City",
+    notes: "From Spaces. moma.org blocks the scanner (2026-12-10); PS1's calendar reads.",
   },
   {
     name: "Whitney Museum",
@@ -1124,7 +1132,7 @@ export const VENUES: Venue[] = [
     category: "theatre",
     defaultMode: "witness",
     whereTemplate: "Performa Biennial",
-    notes: "From Spaces; unprobed as of 2026-11-30.",
+    notes: "From Spaces. Shows readers a 'verifying your request' page (2026-12-10); the biennial runs in odd years.",
   },
   {
     name: "Caveat NYC",
@@ -1156,7 +1164,7 @@ export const VENUES: Venue[] = [
     category: "making",
     defaultMode: "make",
     whereTemplate: "Mobile Print Power, Corona",
-    notes: "From Directory; unprobed as of 2026-11-30.",
+    notes: "From Directory. Shows readers a 'verifying your request' page (2026-12-10).",
   },
   {
     name: "Secret Riso Club",
@@ -1168,11 +1176,11 @@ export const VENUES: Venue[] = [
   },
   {
     name: "Lucky Risograph",
-    url: "https://luckyrisograph.press",
+    url: "https://luckyrisograph.press/workshops",
     category: "making",
     defaultMode: "make",
     whereTemplate: "Lucky Risograph, DUMBO",
-    notes: "From Directory; unprobed as of 2026-11-30.",
+    notes: "From Directory. Group workshops are posted monthly; none upcoming on 2026-12-10.",
   },
   {
     name: "Brooklyn Spark",
