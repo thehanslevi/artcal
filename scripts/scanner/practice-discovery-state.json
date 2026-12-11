@@ -8,9 +8,9 @@
     "at": "2026-11-05T16:24:31.148Z"
   },
   "les-printshop": {
-    "hash": "0df10e200f865ef9",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "{\"cost\":[{\"kind\":\"range\",\"min\":150,\"max\":450,\"quote\":\"Fee: $250 including materials and 8 hours of studio time\"},{\"kind\":\"per-month\",\"amount\":375,\"quote\":\"MONTHLY RENTAL: $375 per month\"},{\"kind\":\"per-session\",\"amount\":20,\"quote\":\"HOURLY RENTAL: $20 per hour\"}],\"schedule\":[{\"kind\":\"session\",\"weeks\":2,\"note\":\"2-Day Weekend Workshop, 10am – 2pm January 9 - 10, 2027\",\"quote\":\"2-Day Weekend Workshop, 10am – 2pm\\nJanuary 9 - 10, 2027\"},{\"kind\":\"weekly\",\"days\":[\"sat\"],\"time\":\"12 – 4 pm\",\"quote\":\"4 Saturdays, 12 – 4 pm\\nJanuary 16 – February 6, 2027\"},{\"kind\":\"session\",\"weeks\":1,\"note\":\"One-day Sunday Workshop, 10am – 4pm February 7, 2027\",\"quote\":\"One-day Sunday Workshop, 10am – 4pm\\nFebruary 7, 2027\"},{\"kind\":\"weekly\",\"days\":[\"tue\"],\"time\":\"6 - 9pm\",\"quote\":\"5 Tuesdays , 6 - 9pm\\nFebruary 23 - March 23, 2027\"},{\"kind\":\"weekly\",\"days\":[\"thu\"],\"time\":\"6 – 9pm\",\"quote\":\"4 Thursdays, 6 – 9pm\\nMarch 4 – 25, 2027\"},{\"kind\":\"session\",\"weeks\":2,\"note\":\"2 Sundays, 12 – 4pm March 14 and 21, 2027\",\"quote\":\"2 Sundays, 12 – 4pm\\nMarch 14 and 21, 2027\"},{\"kind\":\"weekly\",\"days\":[\"mon\"],\"time\":\"6 - 9pm\",\"quote\":\"4 Mondays, 6 - 9pm\\nApril 5 - 26, 2027\"}],\"access\":[{\"kind\":\"enroll-ahead\",\"quote\":\"Reservations are required for ALL studio time.\"},{\"kind\":\"membership\",\"quote\":\"Studio Rental is available on an hourly, weekly, and monthly basis.\"}],\"what\":\"Artists use professional printmaking facilities for independently produced projects and workshops.\"}"
+    "hash": "3955f890c4b0011b",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"cost\": {\n    \"kind\": \"range\",\n    \"min\": 150,\n    \"max\": 585,\n    \"quote\": \"Fee: $150\"\n  },\n  \"schedule\": null,\n  \"access\": [\n    {\n      \"type\": \"membership\",\n      \"quote\": \"MONTHLY RENTAL: $375 per month\"\n    },\n    {\n      \"type\": \"drop-in\",\n      \"quote\": \"HOURLY RENTAL: $20 per hour\"\n    },\n    {\n      \"type\": \"enroll-ahead\",\n      \"quote\": \"To purchase your studio time, please email info@printshop.org for availability. Reservations are required for ALL studio time.\"\n    },\n    {\n      \"type\": \"contact-first\",\n      \"quote\": \"Please contact the Printshop to schedule your rental.\"\n    }\n  ],\n  \"what\": \"Lower East Side Printshop offers artists full access to professional printmaking facilities for independently produced projects.\"\n}"
   },
   "bushwick-print-lab": {
     "hash": "dc3074c42a874b34",
@@ -18,34 +18,34 @@
     "raw": "[\n  {\n    \"what\": \"Bushwick Print Lab is pleased to offer workshop opportunities for individuals and groups of all ages.\",\n    \"cost\": {\n      \"kind\": \"range\",\n      \"min\": 200,\n      \"max\": 500,\n      \"quote\": \"1 person: $200\\n2 people: $300\\n3 people: $375\\n4 people: $450\\n\\n1 person: $300\\n2 people: $500\"\n    },\n    \"schedule\": {\n      \"kind\": \"session\",\n      \"note\": \"Keep in mind we need a week\\u2019s time to arrange and schedule classes so please plan ahead!\",\n      \"quote\": \"Keep in mind we need a week\\u2019s time to arrange and schedule classes so please plan ahead!\"\n    },\n    \"access\": [\n      {\n        \"kind\": \"enroll-ahead\",\n        \"quote\": \"Beginners are required to take a workshop in order to rent personal print time in our studio.\"\n      },\n      {\n        \"kind\": \"contact-first\",\n        \"quote\": \"Email workshops@bushwickprintlab.org for more information or to schedule a group class or event!\"\n      }\n    ]\n  },\n  {\n    \"what\": \"Bushwick Print Lab is pleased to offer silkscreening on paper, canvas, apparel, totes, and a wide range of materials.\",\n    \"cost\": null,\n    \"schedule\": {\n      \"kind\": \"membership\",\n      \"note\": \"Our standard turnaround time is 10-14 business days from date of finalized quote and receipt of a 50% deposit. Rush jobs may require a fee.\",\n      \"quote\": \"Our standard turnaround time is 10-14 business days from date of finalized quote and receipt of a 50% deposit. Rush jobs may require a fee.\"\n    },\n    \"access\": [\n      {\n        \"kind\": \"contact-first\",\n        \"quote\": \"Please inquire about our rates using the Request a Quote tabs for flatstock, apparel, or custom production.\"\n      }\n    ]\n  },\n  {\n    \"what\": \"At Bushwick Print Lab we offer a range of screen processing services.\",\n    \"cost\": {\n      \"kind\": \"range\",\n      \"min\": 10,\n      \"max\": 110,\n      \"quote\": \"LAB Coat & Expose\\t$15\\t$20\\t$25\\t$30\\t$45\\t$60\\t$80\\nLAB Reclaim, Coat & Expose\\t$20\\t$25\\t$31\\t$40\\t$55\\t$75\\t$95\\nLAB Haze, Reclaim,Coat & Expose\\t$25\\t$30\\t$45\\t$50\\t$65\\t$90\\t$110\\nLAB Reclaim Only\\t$10\\t$15\\t$20\\t$25\\t$30\\t$50\\t$80\"\n    },\n    \"schedule\": {\n      \"kind\": \"session\",\n      \"note\": \"Normal turnaround time for screen processing is 2-3 days. Rush jobs can sometimes be accommodated for an additional fee of $25 for same day, or $15 for next day.\",\n      \"quote\": \"Normal turnaround time for screen processing is 2-3 days. Rush jobs can sometimes be accommodated for an additional fee of $25 for same day, or $15 for next day.\"\n    },\n    \"access\": [\n      {\n        \"kind\": \"contact-first\",\n        \"quote\": \"Click here to request a quote for screen services \\u2013 Make me a screen\"\n      }\n    ]\n  }\n]"
   },
   "secret-riso-club": {
-    "hash": "a79cf5b680740b89",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "[\n  {\n    \"cost\": {\n      \"kind\": \"per-month\",\n      \"amount\": 80,\n      \"quote\": \"$80/month\"\n    },\n    \"schedule\": {\n      \"kind\": \"membership\",\n      \"note\": \"monthly & yearly memberships\",\n      \"quote\": \"We offer monthly & yearly memberships to our print shop\"\n    },\n    \"access\": [\n      \"membership\",\n      \"drop-in\",\n      \"enroll-ahead\"\n    ],\n    \"what\": \"Secret Riso Club is an artist-run space that fosters a creative practice at the intersection of art—design—learning—publishing—printing—activism and community building.\"\n  }\n]"
+    "hash": "d65dff386fa07646",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "[\n  {\n    \"cost\": {\n      \"kind\": \"range\",\n      \"min\": 50,\n      \"max\": 80,\n      \"quote\": \"$80/month\\n\\nFor experienced Risograph printers who want full access to our studio and equipment to produce their work.\\n\\n\\n\\nSign Up Here︎︎︎\\nBenefits Include:\\nFREE intro to studio course—a $75 value\\n4 hours of studio time every month—a $220 value\\n50% off masters ($2 member price, $4 studio price)\\n40% off Assisted Studio Time\\n10% Retail Discount\\n10% workshop discount\\n20% event discount\\nInvite to Member-only events including field trips, member mixers, and share-outs. \\nSecret Riso Club member ID card\\n\\n\\n...\\n\\n🤝 Print Partner Membership\\n\\n$50/month\"\n    },\n    \"schedule\": {\n      \"kind\": \"membership\",\n      \"note\": \"monthly & yearly memberships\",\n      \"quote\": \"We offer monthly & yearly memberships to our print shop and host regular public programs and events.\"\n    },\n    \"access\": [\n      {\n        \"type\": \"membership\",\n        \"quote\": \"We offer monthly & yearly memberships to our print shop and host regular public programs and events.\"\n      },\n      {\n        \"type\": \"drop-in\",\n        \"quote\": \"Every Wednesday and Sunday by appointment or drop-in.\"\n      },\n      {\n        \"type\": \"scholarship\",\n        \"quote\": \"If you identify as queer, Black, POC, or Indigenous and the workshop is not financially accessible for you, please email us and we can offer a community ticket if available.\"\n      }\n    ],\n    \"what\": \"Secret Riso Club is an artist-run space that fosters a creative practice at the intersection of art—design—learning—publishing—printing—activism and community building.\"\n  }\n]"
   },
   "lucky-risograph": {
-    "hash": "07c4d47e97196433",
-    "at": "2026-11-26T21:18:11.575Z",
-    "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [\n    {\n      \"enroll-ahead\": \"New themed group workshops–as well as time slots for private workshops and DIY–will be released monthly, so keep an eye out for those updates!\"\n    },\n    {\n      \"contact-first\": \"If you have any questions regarding workshop types or would like to become eligible to book DIY printing, please reach out to community@luckyrisograph.press.\"\n    }\n  ],\n  \"what\": \"At lucky’s studio, we offer a variety of workshops to help you learn more about all aspects of risograph printing!\"\n}"
+    "hash": "1078ca71a4d077c3",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [\n    {\n      \"type\": \"drop-in\",\n      \"quote\": \"time slots for private workshops and DIY–will be released monthly\"\n    },\n    {\n      \"type\": \"contact-first\",\n      \"quote\": \"please reach out to community@luckyrisograph.press.\"\n    },\n    {\n      \"type\": \"enroll-ahead\",\n      \"quote\": \"To request a quote, please fill out a form here.\"\n    }\n  ],\n  \"what\": \"You learn about and create risograph printing through art books, zines, prints, and community projects.\"\n}"
   },
   "makeville": {
-    "hash": "3150eb10d3ccd4a3",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "{\n  \"cost\": [\n    {\n      \"kind\": \"per-session\",\n      \"amount\": 15,\n      \"quote\": \"Pay as you go for $15/hr or purchase 30-day discounted packages of hours.\"\n    }\n  ],\n  \"schedule\": [],\n  \"access\": [\n    {\n      \"type\": \"scholarship\",\n      \"quote\": \"NEW! MAKEVILLE SCHOLARSHIP ✶ APPLY FOR CLASS FUNDS\"\n    },\n    {\n      \"type\": \"membership\",\n      \"quote\": \"Become a member and enjoy affordable access to an awesome shop while joining a friendly and inspiring community of makers.\"\n    }\n  ],\n  \"what\": \"A community wood shop with classes, private lessons and events.\"\n}"
+    "hash": "67d58a5c09684079",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"name\": \"Makeville Studio\",\n  \"url\": \"https://makeville.com/\",\n  \"location\": {\n    \"address\": \"125 8th St Brooklyn NY 11215\",\n    \"neighborhood\": null,\n    \"borough\": \"Brooklyn\"\n  },\n  \"cost\": [\n    {\n      \"kind\": \"per-session\",\n      \"amount\": 15,\n      \"quote\": \"Pay as you go for $15/hr\"\n    }\n  ],\n  \"schedule\": [],\n  \"access\": [\n    {\n      \"type\": \"membership\",\n      \"quote\": \"Become a member and enjoy affordable access to an awesome shop\"\n    },\n    {\n      \"type\": \"scholarship\",\n      \"quote\": \"NEW! MAKEVILLE SCHOLARSHIP ✶ APPLY FOR CLASS FUNDS\"\n    }\n  ],\n  \"what\": \"A community wood shop with classes, private lessons and events.\"\n}"
   },
   "brooklyn-glass": {
-    "hash": "9bd2f76a94e97331",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "[\n  {\n    \"cost\": {\n      \"kind\": \"fixed\",\n      \"amount\": 250,\n      \"quote\": \"$250 +\"\n    },\n    \"schedule\": null,\n    \"access\": [\n      \"contact-first\",\n      \"enroll-ahead\"\n    ],\n    \"what\": \"You make glass art such as paperweights, tumblers, bowls, wine glasses, and holiday ornaments, or take courses in glassblowing, flameworking, and neon.\"\n  }\n]"
+    "hash": "3e2856d48c4d8299",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\"cost\": {\"kind\": \"fixed\", \"amount\": 250, \"quote\": \"$250 +\"}, \"schedule\": null, \"access\": [\"enroll-ahead\", \"contact-first\"], \"what\": \"You learn the fundamentals of gathering, shaping, and blowing molten glass while creating your very own handmade bowl.\"}"
   },
   "urbanglass": {
-    "hash": "9f99c53f64d0c696",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "[\n  {\n    \"cost\": {\n      \"kind\": \"per-session\",\n      \"amount\": 10,\n      \"quote\": \"If you are unable to pay for a $10 ticket and free Community Access tickets are sold out, please email karina@urbanglass.org for a free ticket.\"\n    },\n    \"schedule\": {\n      \"kind\": \"monthly-nth\",\n      \"nth\": 1,\n      \"day\": \"fri\",\n      \"time\": \"6:00 pm - 6:00 pm\",\n      \"quote\": \"Come hang with us on first Fridays! ... CLASS SCHEDULE \\n 13 Sessions: December 4 — December 3 \\n Friday, 6:00 pm - 6:00 pm\"\n    },\n    \"access\": [\n      {\n        \"type\": \"scholarship\",\n        \"quote\": \"Scholarships\"\n      },\n      {\n        \"type\": \"free\",\n        \"quote\": \"free Community Access tickets\"\n      }\n    ],\n    \"what\": \"Hot Glass Hangout is a glass art performance series starring our multi-talented studio technicians, administrators and artist community doing what they love to do.\"\n  }\n]"
+    "hash": "7c7ec790ac5cf37a",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"cost\": {\n    \"kind\": \"per-session\",\n    \"amount\": 10,\n    \"quote\": \"If you are unable to pay for a $10 ticket and free Community Access tickets are sold out, please email karina@urbanglass.org for a free ticket.\"\n  },\n  \"schedule\": {\n    \"kind\": \"monthly-nth\",\n    \"nth\": 1,\n    \"day\": \"fri\",\n    \"time\": \"6:00 pm - 6:00 pm\",\n    \"quote\": \"Come hang with us on first Fridays!\"\n  },\n  \"access\": [\n    {\n      \"type\": \"free\",\n      \"quote\": \"free Community Access tickets\"\n    }\n  ],\n  \"what\": \"Hot Glass Hangout is a glass art performance series starring our multi-talented studio technicians, administrators and artist community doing what they love to do.\"\n}"
   },
   "penumbra": {
-    "hash": "9022a7f505391025",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "[\n  {\n    \"cost\": {\n      \"kind\": \"range\",\n      \"min\": 165,\n      \"max\": 345,\n      \"quote\": \"Tuition: $293 (Members) $345 (Non-Members)\"\n    },\n    \"schedule\": null,\n    \"access\": [\n      \"enroll-ahead\",\n      \"contact-first\"\n    ],\n    \"what\": \"You take photography and book arts workshops covering historic and contemporary processes.\"\n  }\n]"
+    "hash": "12ea66f83a901e24",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "[\n  {\n    \"cost\": {\n      \"kind\": \"range\",\n      \"min\": 503,\n      \"max\": 568,\n      \"quote\": \"Tuition: $503 (Members) $558 (Non-Members)\"\n    },\n    \"schedule\": {\n      \"kind\": \"weekly\",\n      \"days\": [\n        \"wed\"\n      ],\n      \"time\": \"6-9 PM EST\",\n      \"quote\": \"Dates: Wednesdays, January 13 - February 3  | Time:  6-9  PM EST\"\n    },\n    \"access\": [\n      \"enroll-ahead\",\n      \"contact-first\"\n    ],\n    \"what\": \"You learn photography and alternative processes through workshops, classes, and library resources.\"\n  }\n]"
   },
   "gowanus-darkroom": {
     "hash": "abc18d604061d324",
@@ -53,19 +53,19 @@
     "raw": "{\n  \"cost\": [\n    {\n      \"kind\": \"fixed\",\n      \"amount\": 725.00,\n      \"quote\": \"$725.00\"\n    },\n    {\n      \"kind\": \"per-month\",\n      \"amount\": 295.00,\n      \"quote\": \"$295/MONTH\"\n    },\n    {\n      \"kind\": \"fixed\",\n      \"amount\": 165.00,\n      \"quote\": \"$165.00\"\n    }\n  ],\n  \"schedule\": [\n    {\n      \"kind\": \"weekly\",\n      \"days\": [\n        \"mon\"\n      ],\n      \"time\": \"6PM - 9PM\",\n      \"quote\": \"Mondays, 6PM - 9PM\"\n    },\n    {\n      \"kind\": \"membership\",\n      \"note\": \"24 hour, 7 days a week access\",\n      \"quote\": \"Members of Gowanus Darkroom are granted 24 hour, 7 days a week access to everything we have to offer in our space.\"\n    }\n  ],\n  \"access\": [\n    {\n      \"kind\": \"membership\",\n      \"quote\": \"MEMBERSHIP\"\n    },\n    {\n      \"kind\": \"contact-first\",\n      \"quote\": \"Feel free to contact us any time with further questions.\"\n    }\n  ],\n  \"what\": \"You process film, use black and white or color darkrooms, and learn analog photography techniques.\"\n}"
   },
   "mono-no-aware": {
-    "hash": "90a2055bafbb07f2",
-    "at": "2026-11-26T21:18:11.575Z",
-    "raw": "{\n  \"cost\": null,\n  \"schedule\": {\n    \"kind\": \"session\",\n    \"note\": \"PRIVATE OFFERINGS ** YEAR ROUND **\",\n    \"quote\": \"PRIVATE OFFERINGS ** YEAR ROUND **\"\n  },\n  \"access\": [\n    {\n      \"kind\": \"contact-first\",\n      \"quote\": \"Contact us for more details.\"\n    }\n  ],\n  \"what\": \"LEARN TRADITIONAL FILM MAKING WITH MONO NO AWARE\"\n}"
+    "hash": "1e25413b1650020c",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [\n    {\n      \"type\": \"enroll-ahead\",\n      \"quote\": \"Participants must register in advance for MONO NO AWARE workshops.\"\n    },\n    {\n      \"type\": \"contact-first\",\n      \"quote\": \"Contact us for more details.\"\n    }\n  ],\n  \"what\": \"Learn traditional film making with hands-on workshops covering film stock, chemical processing, cameras, editing, and projection equipment.\"\n}"
   },
   "icp": {
-    "hash": "c649810db163b1aa",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "[\n  {\n    \"cost\": {\n      \"kind\": \"range\",\n      \"min\": 12560,\n      \"max\": 28702,\n      \"quote\": \"Online Programs\\nTotal Tuition Cost: $12,560\\n\\nOn-Site Programs  \\nTotal Tuition Cost: $28,702\"\n    },\n    \"schedule\": null,\n    \"access\": [\n      \"scholarship\",\n      \"membership\"\n    ],\n    \"what\": \"Students study documentary practice, visual journalism, creative practices, and related photography disciplines through certificate programs, courses, and workshops.\"\n  }\n]"
+    "hash": "69553741ad4e0efe",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "[\n  {\n    \"cost\": {\n      \"kind\": \"range\",\n      \"min\": 12560,\n      \"max\": 28702,\n      \"quote\": \"Online Programs\\nTotal Tuition Cost: $12,560\\n\\nOn-Site Programs  \\nTotal Tuition Cost: $28,702\"\n    },\n    \"schedule\": null,\n    \"access\": [\n      \"membership\",\n      \"scholarship\"\n    ],\n    \"what\": \"Students study documentary practice, creative practices, or visual storytelling through photography certificate programs.\"\n  }\n]"
   },
   "bkcm": {
-    "hash": "687a1ffcc4911bc3",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "[\n  {\n    \"cost\": null,\n    \"schedule\": null,\n    \"access\": [\n      {\n        \"type\": \"scholarship\",\n        \"quote\": \"Full & partial scholarships available!\"\n      },\n      {\n        \"type\": \"enroll-ahead\",\n        \"quote\": \"Registration for Summer 2026 weeklong music camps is open now!\"\n      }\n    ],\n    \"what\": \"You receive instrumental music instruction, private lessons, group classes, and ensemble performance opportunities.\"\n  }\n]"
+    "hash": "69288aedef50a3b8",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [\n    {\n      \"type\": \"scholarship\",\n      \"quote\": \"Full & partial scholarships available!\"\n    },\n    {\n      \"type\": \"enroll-ahead\",\n      \"quote\": \"Registration for Summer 2026 weeklong music camps is open now!\"\n    }\n  ],\n  \"what\": \"Students take music lessons, join ensembles, and participate in camps covering instruments, theory, composition, and performance.\"\n}"
   },
   "343-labs": {
     "hash": "97c29039fadf6832",
@@ -77,19 +77,19 @@
     "raw": "[\n  {\n    \"cost\": {\n      \"kind\": \"range\",\n      \"min\": 10,\n      \"max\": 30,\n      \"quote\": \"Sliding scale $10-$30\"\n    },\n    \"schedule\": {\n      \"kind\": \"monthly-nth\",\n      \"nth\": -1,\n      \"day\": \"sat\",\n      \"time\": \"1-3pm\",\n      \"quote\": \"Every last Saturday of the month (Feb 21, March 28, April 25), 1-3pm\"\n    },\n    \"access\": [\n      {\n        \"kind\": \"sliding-scale\",\n        \"quote\": \"Sliding scale $10-$30\"\n      },\n      {\n        \"kind\": \"contact-first\",\n        \"quote\": \"Please contact flukemogul@creativemusic.org with any questions.\"\n      }\n    ],\n    \"what\": \"Join multimedia composer-improviser Aliya Ultan every last Saturday of the month at the Shirt Factory in Kingston, NY to explore how your creative practice can evolve through interdisciplinary collaboration.\"\n  },\n  {\n    \"cost\": {\n      \"kind\": \"range\",\n      \"min\": 10,\n      \"max\": 30,\n      \"quote\": \"Sliding scale $10-$30\"\n    },\n    \"schedule\": {\n      \"kind\": \"session\",\n      \"weeks\": null,\n      \"note\": \"The Loud House Workshop Series presents If $i1 == 440 Then: An Introduction to Pitch Tracking and Dynamic Triggering in Max MSP\",\n      \"quote\": \"Sunday, August 30, 3 PM:\"\n    },\n    \"access\": [\n      {\n        \"kind\": \"sliding-scale\",\n        \"quote\": \"Sliding scale $10-$30\"\n      },\n      {\n        \"kind\": \"contact-first\",\n        \"quote\": \"Please contact flukemogul@creativemusic.org with any questions.\"\n      }\n    ],\n    \"what\": \"Bassist, improviser, and composer Conner Simmons hosts a workshop on new methods for pitch tracking, and dynamic triggering of effects and sounds using Max MSP software.\"\n  },\n  {\n    \"cost\": {\n      \"kind\": \"range\",\n      \"min\": 10,\n      \"max\": 30,\n      \"quote\": \"Sliding scale $10-$30\"\n    },\n    \"schedule\": {\n      \"kind\": \"session\",\n      \"weeks\": null,\n      \"note\": \"The Loud House Workshop Series presents Resonant Breath: Breathwork in Improvisation\",\n      \"quote\": \"Friday, July 12, 3 PM:\"\n    },\n    \"access\": [\n      {\n        \"kind\": \"sliding-scale\",\n        \"quote\": \"Sliding scale $10-$30\"\n      },\n      {\n        \"kind\": \"contact-first\",\n        \"quote\": \"Please contact flukemogul@creativemusic.org with any questions.\"\n      }\n    ],\n    \"what\": \"Flutist, improviser, and composer Samantha Kochis hosts a workshop focusing on how breathwork can aid one’s improvisational practice.\"\n  },\n  {\n    \"cost\": {\n      \"kind\": \"range\",\n      \"min\": 10,\n      \"max\": 30,\n      \"quote\": \"Sliding scale $10-$30\"\n    },\n    \"schedule\": {\n      \"kind\": \"session\",\n      \"weeks\": null,\n      \"note\": \"The Loud House Workshop Series presents Noise is Riot: Community Organizing in the Avant Garde\",\n      \"quote\": \"Saturday, June 23, 3 PM:\"\n    },\n    \"access\": [\n      {\n        \"kind\": \"sliding-scale\",\n        \"quote\": \"Sliding scale $10-$30\"\n      },\n      {\n        \"kind\": \"contact-first\",\n        \"quote\": \"Please contact flukemogul@creativemusic.org with any questions.\"\n      }\n    ],\n    \"what\": \"Guitarist and composer alana amore colvin hosts a workshop on the role of community organizing in avant garde music.\"\n  },\n  {\n    \"cost\": {\n      \"kind\": \"range\",\n      \"min\": 10,\n      \"max\": 30,\n      \"quote\": \"Sliding scale $10-$30\"\n    },\n    \"schedule\": {\n      \"kind\": \"session\",\n      \"weeks\": null,\n      \"note\": \"The Loud House Workshop Series presents Composition: In General And For Vibraphone\",\n      \"quote\": \"Sunday, May 24, 5PM:\"\n    },\n    \"access\": [\n      {\n        \"kind\": \"sliding-scale\",\n        \"quote\": \"Sliding scale $10-$30\"\n      },\n      {\n        \"kind\": \"contact-first\",\n        \"quote\": \"Please contact flukemogul@creativemusic.org with any questions.\"\n      }\n    ],\n    \"what\": \"Vibraphonist, trombonist, and composer Selendis Sebastian Alexander Johnson hosts a workshop on composition for the vibraphone, and as it applies to her practice broadly.\"\n  }\n]"
   },
   "sfpc": {
-    "hash": "35b8691a929d4a5f",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "{\n  \"cost\": {\n    \"kind\": \"fixed\",\n    \"amount\": 1200,\n    \"quote\": \"$1200 Or pay $600, $300, or $0 with scholarship\"\n  },\n  \"schedule\": {\n    \"kind\": \"session\",\n    \"weeks\": 10,\n    \"note\": \"Section 1: Sundays, 1:00 – 4:00pm ET; Section 2: Wednesdays, 12:00 – 3:00pm ET\",\n    \"quote\": \"10 weeks\\nlocation\\nOnline (Zoom)\\ncost\\n$1200 Or pay $600, $300, or $0 with scholarship\\ndeadline\\nApplications closed on November 20, 2026\\nDescription\\n\\nThe Whore Singularity asks: if everyone is naked on the internet, is no one naked on the internet? Made for students new to sex worker history and theory as well as those with prior knowledge, this class traces the history of online sex work, censorship, and surveillance.\"\n  },\n  \"access\": [\n    {\n      \"type\": \"scholarship\",\n      \"quote\": \"$1200 Or pay $600, $300, or $0 with scholarship\"\n    },\n    {\n      \"type\": \"enroll-ahead\",\n      \"quote\": \"applications closed\"\n    }\n  ],\n  \"what\": \"Support interdisciplinary study in art, code, hardware and critical theory.\"\n}"
+    "hash": "7a66cedd04371b4c",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "[\n  {\n    \"cost\": {\n      \"kind\": \"fixed\",\n      \"amount\": 1200,\n      \"quote\": \"$1200 Or pay $600, $300, or $0 with scholarship\"\n    },\n    \"schedule\": {\n      \"kind\": \"session\",\n      \"weeks\": 10,\n      \"note\": \"Section 1: Sundays, 1:00 – 4:00pm ET; Section 2: Wednesdays, 12:00 – 3:00pm ET\",\n      \"quote\": \"Section 1: Sundays, 1:00 – 4:00pm ET\\nJanuary 17, 2027 to March 21, 2027\\nSection 2: Wednesdays, 12:00 – 3:00pm ET\\nJanuary 20, 2027 to March 24, 2027\\n\\nlength\\n10 weeks\"\n    },\n    \"access\": [\n      {\n        \"type\": \"scholarship\",\n        \"quote\": \"$1200 Or pay $600, $300, or $0 with scholarship\"\n      },\n      {\n        \"type\": \"enroll-ahead\",\n        \"quote\": \"applications closed\"\n      }\n    ],\n    \"what\": \"The School for Poetic Computation is an experimental school in New York City and online supporting interdisciplinary study in art, code, hardware and critical theory.\"\n  }\n]"
   },
   "interference-archive": {
-    "hash": "40087817e507951e",
-    "at": "2026-12-04T07:42:36.262Z",
+    "hash": "94a2b47fc3f07666",
+    "at": "2026-12-11T05:41:03.181Z",
     "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [],\n  \"what\": null\n}"
   },
   "center-for-fiction": {
-    "hash": "6e7de95e71bbc858",
-    "at": "2026-11-26T21:18:11.575Z",
-    "raw": "{\n  \"cost\": null,\n  \"schedule\": {\n    \"kind\": \"session\",\n    \"weeks\": 10,\n    \"note\": \"ONCE A WEEK TUESDAYS, 6:00 PM EST - 8:00 PM EST\",\n    \"quote\": \"ONCE A WEEK TUESDAYS, 6:00 PM EST - 8:00 PM EST JANUARY 12 TO MARCH 16, 2027\"\n  },\n  \"access\": [\n    {\n      \"kind\": \"membership\",\n      \"quote\": \"Members enjoy invitations to social events; access to our Library collection and members floor; discounts on in-person and virtual events, reading groups, and writing workshops, as well as purchases from our Bookstore and Café & Bar; and much more.\"\n    }\n  ],\n  \"what\": \"Learn the core tools of fiction through close readings, accessible prompts, and supportive workshopping that helps you generate...\",\n  \"what_quote\": \"Learn the core tools of fiction through close readings, accessible prompts, and supportive workshopping that helps you generate...\"\n}"
+    "hash": "fbe535b35031ee2f",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"cost\": null,\n  \"schedule\": [],\n  \"access\": [\n    {\n      \"type\": \"membership\",\n      \"quote\": \"Become a member to stay connected to everything happening at The Center for Fiction\"\n    }\n  ],\n  \"what\": \"You participate in writing workshops and reading groups to develop fiction, memoir, and other literary works.\"\n}"
   },
   "belladonna": {
     "hash": "45bb3f4b8a091e72",
@@ -97,9 +97,9 @@
     "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": null,\n  \"what\": \"Belladonna* is a feminist avant-garde collaborative and literary press.\"\n}"
   },
   "gotham-writers": {
-    "hash": "673a390253a3f9c6",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [\n    {\n      \"type\": \"scholarship\",\n      \"quote\": \"Scholarships for Writers of Color\"\n    }\n  ],\n  \"what\": \"Students learn and develop the craft of writing fiction, nonfiction, scriptwriting, comedy, poetry, and professional writing.\"\n}"
+    "hash": "10a0bee7416ee749",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [\n    {\n      \"type\": \"scholarship\",\n      \"quote\": \"Scholarships for Writers of Color are available to all people of color who aspire to improve their writing skills\"\n    },\n    {\n      \"type\": \"enroll-ahead\",\n      \"quote\": \"Winter classes are now available for enrollment\"\n    }\n  ],\n  \"what\": \"You take creative and business writing courses in fiction, nonfiction, scriptwriting, comedy, poetry, and professional development.\"\n}"
   },
   "capoeira-luanda": {
     "hash": "56a3c100e888e1ee",
@@ -111,19 +111,19 @@
     "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": null,\n  \"what\": null\n}"
   },
   "bushwick-starr": {
-    "hash": "e90cc0a0c4c8a284",
-    "at": "2026-11-26T21:18:11.575Z",
-    "raw": "[\n  {\n    \"cost\": null,\n    \"schedule\": {\n      \"kind\": \"weekly\",\n      \"days\": [\n        \"sat\"\n      ],\n      \"time\": \"morning\",\n      \"quote\": \"Weekly Saturday morning theater games classes\"\n    },\n    \"access\": {\n      \"kind\": \"sliding\",\n      \"quote\": \"sliding scale\"\n    },\n    \"what\": \"Weekly Saturday morning theater games classes for Pre-K – 8th graders\"\n  },\n  {\n    \"cost\": {\n      \"kind\": \"free\",\n      \"quote\": \"Free Admission\"\n    },\n    \"schedule\": {\n      \"kind\": \"session\",\n      \"weeks\": null,\n      \"note\": \"November 30 – December 9\",\n      \"quote\": \"Readings November 30 – December 9\"\n    },\n    \"access\": {\n      \"kind\": \"free\",\n      \"quote\": \"Free Admission\"\n    },\n    \"what\": \"Free readings of new plays by artists experimenting with form, language, and theatrical possibility.\"\n  }\n]"
+    "hash": "9bb83bc427f59fcf",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"cost\": {\n    \"kind\": \"sliding\",\n    \"min\": null,\n    \"max\": null,\n    \"quote\": \"Weekly Saturday morning theater games classes for Pre-K – 8th graders, sliding scale\"\n  },\n  \"schedule\": {\n    \"kind\": \"weekly\",\n    \"days\": [\n      \"sat\"\n    ],\n    \"time\": \"morning\",\n    \"quote\": \"Weekly Saturday morning theater games classes for Pre-K – 8th graders, sliding scale\"\n  },\n  \"access\": [\n    {\n      \"type\": \"sliding-scale\",\n      \"quote\": \"Weekly Saturday morning theater games classes for Pre-K – 8th graders, sliding scale\"\n    },\n    {\n      \"type\": \"membership\",\n      \"quote\": \"Your annual gift sustains our season and community programs while offering access to the creative life of the theater.\"\n    }\n  ],\n  \"what\": \"Pre-K to 8th graders take weekly Saturday morning theater games classes.\"\n}"
   },
   "art-students-league": {
-    "hash": "3e9d86766de7990f",
-    "at": "2026-12-04T07:42:36.262Z",
+    "hash": "716498c67f7f06e2",
+    "at": "2026-12-11T05:41:03.181Z",
     "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [],\n  \"what\": null\n}"
   },
   "flux-factory": {
-    "hash": "46e3426fe381af26",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "{\n  \"cost\": {\n    \"kind\": \"per-session\",\n    \"amount\": 10,\n    \"quote\": \"Studios cost $10/hr.\"\n  },\n  \"schedule\": null,\n  \"access\": [\n    {\n      \"type\": \"contact-first\",\n      \"quote\": \"To inquire further, email Program Director Susan Katz (susan@fluxfactory.org).\"\n    }\n  ],\n  \"what\": \"You can reserve music rehearsal spaces and practice music.\"\n}"
+    "hash": "228343151515b982",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"cost\": {\n    \"kind\": \"per-session\",\n    \"amount\": 10,\n    \"quote\": \"Studios cost $10/hr.\"\n  },\n  \"schedule\": null,\n  \"access\": [\n    {\n      \"type\": \"contact-first\",\n      \"quote\": \"To inquire further, email Program Director Susan Katz (susan@fluxfactory.org).\"\n    }\n  ],\n  \"what\": \"Musicians reserve studios for music practice space.\"\n}"
   },
   "taller-boricua": {
     "hash": "a800bc23253c1643",
@@ -131,27 +131,27 @@
     "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [\n    {\n      \"kind\": \"contact-first\",\n      \"quote\": \"Visits by Appointment\"\n    }\n  ],\n  \"what\": null\n}"
   },
   "mfta": {
-    "hash": "868a134387a0f8e2",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "{\n  \"cost\": {\n    \"kind\": \"fixed\",\n    \"amount\": 240,\n    \"quote\": \"$240.00\"\n  },\n  \"schedule\": {\n    \"kind\": \"session\",\n    \"weeks\": 6,\n    \"note\": \"November 14 - December 19\",\n    \"quote\": \"November 14 - December 19\"\n  },\n  \"access\": [\n    {\n      \"type\": \"enroll-ahead\",\n      \"quote\": \"Sign up for the course on the MFTA website\"\n    }\n  ],\n  \"what\": \"You learn animation projects and make characters, props, and backgrounds from upcycled materials.\"\n}"
+    "hash": "3d8425f778361b02",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"cost\": {\n    \"kind\": \"fixed\",\n    \"amount\": 240,\n    \"quote\": \"$240.00\"\n  },\n  \"schedule\": {\n    \"kind\": \"weekly\",\n    \"days\": [],\n    \"time\": null,\n    \"quote\": \"November 14 - December 19\"\n  },\n  \"access\": [\n    {\n      \"type\": \"enroll-ahead\",\n      \"quote\": \"sign up for the course on the MFTA website\"\n    }\n  ],\n  \"what\": \"Learn animation projects to bring back to your classroom by making characters, props, and backgrounds from upcycled materials.\"\n}"
   },
   "art-lab-snug-harbor": {
     "hash": "cf1f9cfbdd942163",
     "at": "2026-11-05T16:24:31.148Z"
   },
   "mugi-pottery": {
-    "hash": "46c2ef268b46d42c",
-    "at": "2026-11-26T21:18:11.575Z",
-    "raw": "{\n  \"cost\": null,\n  \"schedule\": {\n    \"kind\": \"session\",\n    \"weeks\": 8,\n    \"note\": \"Winter\\u00a0 - 1/5-3/1/2026\",\n    \"quote\": \"Winter\\u00a0 - 1/5-3/1/2026 - \\u00a08 weeks\"\n  },\n  \"access\": {\n    \"kind\": \"membership\",\n    \"quote\": \"You must be a current registered Adult Class Student.\"\n  },\n  \"what\": \"Mugi Pottery Studio is a unique gem on the Upper West Side of Manhattan (NYC) having been part of the neighborhood community since 1987. We proudly provide a relaxed and comfortable pottery studio for learning and making pottery in a fun and creative atmosphere guided by our team of friendly, skilled and patient instructors, and we offer classes for kids and adult of all ages and skill levels.\"\n}"
+    "hash": "0b7f0be5528e8c30",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"cost\": null,\n  \"schedule\": [\n    {\n      \"kind\": \"weekly\",\n      \"days\": [\n        \"thu\"\n      ],\n      \"time\": \"3:30-5:30\",\n      \"quote\": \"3:30-5:30 Handbuilding\"\n    },\n    {\n      \"kind\": \"weekly\",\n      \"days\": [\n        \"thu\"\n      ],\n      \"time\": \"6:00 - 8:00\",\n      \"quote\": \"6:00 - 8:00 Porcelain\"\n    },\n    {\n      \"kind\": \"weekly\",\n      \"days\": [\n        \"thu\"\n      ],\n      \"time\": \"8:00 - 10:00\",\n      \"quote\": \"8:00 - 10:00 Porcelain\"\n    },\n    {\n      \"kind\": \"weekly\",\n      \"days\": [\n        \"sun\"\n      ],\n      \"time\": \"5:00 - 7:00\",\n      \"quote\": \"5:00 - 7:00 Stoneware\"\n    },\n    {\n      \"kind\": \"weekly\",\n      \"days\": [\n        \"sun\"\n      ],\n      \"time\": \"7:00 - 9:00\",\n      \"quote\": \"7:00 - 9:00 Stoneware\"\n    },\n    {\n      \"kind\": \"weekly\",\n      \"days\": [\n        \"mon\"\n      ],\n      \"time\": \"2:00 - 4:00\",\n      \"quote\": \"2:00 - 4:00 Stoneware\"\n    },\n    {\n      \"kind\": \"weekly\",\n      \"days\": [\n        \"mon\"\n      ],\n      \"time\": \"6:00 - 8:00\",\n      \"quote\": \"6:00 - 8:00 Stoneware\"\n    },\n    {\n      \"kind\": \"weekly\",\n      \"days\": [\n        \"mon\"\n      ],\n      \"time\": \"8:00 - 10:00\",\n      \"quote\": \"8:00 - 10:00 Stoneware\"\n    },\n    {\n      \"kind\": \"weekly\",\n      \"days\": [\n        \"tue\"\n      ],\n      \"time\": \"3:30 - 5:30\",\n      \"quote\": \"3:30 - 5:30 Handbuilding\"\n    },\n    {\n      \"kind\": \"weekly\",\n      \"days\": [\n        \"tue\"\n      ],\n      \"time\": \"6:00 - 8:00\",\n      \"quote\": \"6:00 - 8:00 Stoneware\"\n    },\n    {\n      \"kind\": \"weekly\",\n      \"days\": [\n        \"tue\"\n      ],\n      \"time\": \"8:00 - 10:00\",\n      \"quote\": \"8:00 - 10:00 Stoneware\"\n    },\n    {\n      \"kind\": \"weekly\",\n      \"days\": [\n        \"wed\"\n      ],\n      \"time\": \"10:00 - 12:00\",\n      \"quote\": \"10:00 - 12:00 Stoneware\"\n    },\n    {\n      \"kind\": \"weekly\",\n      \"days\": [\n        \"wed\"\n      ],\n      \"time\": \"1:00 - 3:00\",\n      \"quote\": \"1:00 - 3:00 Stoneware\"\n    },\n    {\n      \"kind\": \"weekly\",\n      \"days\": [\n        \"wed\"\n      ],\n      \"time\": \"6:00 - 8:00\",\n      \"quote\": \"6:00 - 8:00 Stoneware\"\n    },\n    {\n      \"kind\": \"weekly\",\n      \"days\": [\n        \"wed\"\n      ],\n      \"time\": \"8:00 - 10:00\",\n      \"quote\": \"8:00 - 10:00 Stoneware\"\n    }\n  ],\n  \"access\": [\n    {\n      \"kind\": \"enroll-ahead\",\n      \"quote\": \"When registering for a pottery class, please choose the class day and time that fits your schedule for the entire session.\"\n    }\n  ],\n  \"what\": \"Adult pottery classes focus on wheel-throwing techniques and accommodate skill levels from a total beginner to very advanced pottery veteran.\"\n}"
   },
   "clayworks-on-columbia": {
     "hash": "daf253bb86e42291",
     "at": "2026-11-05T16:24:31.148Z"
   },
   "potters-wheel-nyc": {
-    "hash": "3c5348dbbf29572a",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "{\n  \"cost\": {\n    \"kind\": \"range\",\n    \"min\": 400,\n    \"max\": 450,\n    \"quote\": \"Our courses are $450 for each session, and our Independent Artist courses are $400 per session.\"\n  },\n  \"schedule\": {\n    \"kind\": \"session\",\n    \"weeks\": 7,\n    \"note\": \"Each session runs for 7 weeks.\",\n    \"quote\": \"Each session runs for 7 weeks.\"\n  },\n  \"access\": [\n    {\n      \"type\": \"enroll-ahead\",\n      \"quote\": \"ALL WORKSHOP TIME REQUESTS MUST BE BOOKED ONLINE\"\n    }\n  ],\n  \"what\": \"Adult sessions consist of seven three-hour long classes in hand building or wheel throwing over a two-month period.\"\n}"
+    "hash": "56d11d49d6d2dae8",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"cost\": {\n    \"kind\": \"range\",\n    \"min\": 400,\n    \"max\": 450,\n    \"quote\": \"Our courses are $450 for each session, and our Independent Artist courses are $400 per session.\"\n  },\n  \"schedule\": {\n    \"kind\": \"session\",\n    \"weeks\": 7,\n    \"note\": \"Adult sessions consist of seven three-hour long classes in hand building or wheel throwing over a two-month period.\",\n    \"quote\": \"Each session runs for 7 weeks.\"\n  },\n  \"access\": [\n    {\n      \"type\": \"enroll-ahead\",\n      \"quote\": \"ALL WORKSHOP TIME REQUESTS MUST BE BOOKED ONLINE\"\n    }\n  ],\n  \"what\": \"You learn hand building or wheel throwing ceramic arts in courses and utilize studio facilities for independent pursuits.\"\n}"
   },
   "myrtles-clayhouse": {
     "hash": "4b100231109f8dbb",
@@ -181,19 +181,19 @@
     "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [\n    {\n      \"type\": \"sliding-scale\",\n      \"quote\": \"POWRPLNT offers sliding scale courses from emerging artists\"\n    }\n  ],\n  \"what\": \"Students learn emerging creative skills like music production, creative coding, and digital design through workshops.\"\n}"
   },
   "new:genspace.org": {
-    "hash": "649dfa5f2c68c739",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [\n    {\n      \"type\": \"membership\",\n      \"quote\": \"Lab Members receive access to Genspace's facility, equipment, and basic lab training from our staff.\"\n    },\n    {\n      \"type\": \"contact-first\",\n      \"quote\": \"For more information, please reach out to info@genspace.org.\"\n    }\n  ],\n  \"what\": \"You conduct hands-on research and projects in the life sciences, biotechnology, and biofabrication at a community biology lab.\"\n}"
+    "hash": "89372cf3eb9a08fe",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"costs\": [],\n  \"schedule\": null,\n  \"access\": [\n    {\n      \"type\": \"membership\",\n      \"quote\": \"Lab Members receive access to Genspace's facility, equipment, and basic lab training from our staff.\"\n    }\n  ],\n  \"what\": \"You conduct hands-on life sciences projects and biotechnology research in a community lab facility.\"\n}"
   },
   "dieu-donne": {
-    "hash": "40fda4b1ec20ecca",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "[\n  {\n    \"cost\": {\n      \"kind\": \"per-month\",\n      \"amount\": 1500,\n      \"quote\": \"SUPPORTER - $1,500\"\n    },\n    \"schedule\": null,\n    \"access\": [\n      {\n        \"type\": \"scholarship\",\n        \"quote\": \"Scholarship opportunities are available annually.\"\n      },\n      {\n        \"type\": \"membership\",\n        \"quote\": \"As a member, you make it possible for Dieu Donné to collaborate with artists on new handmade paper creations and open our studios to students from all backgrounds.\"\n      }\n    ],\n    \"what\": \"Dieu Donné offers virtual and in-person artist talks, panel discussions, and hands-on papermaking workshops exploring the art of hand papermaking and the collaborative artistic process.\"\n  }\n]"
+    "hash": "0b48288bdcf6c455",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "[]"
   },
   "brooklyn-shoe-space": {
-    "hash": "17e590a92a1fa6eb",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "[\n  {\n    \"cost\": {\n      \"kind\": \"range\",\n      \"min\": 100,\n      \"max\": 6500,\n      \"quote\": \"$150\"\n    },\n    \"schedule\": null,\n    \"access\": [\n      {\n        \"type\": \"scholarship\",\n        \"quote\": \"Scholarships\"\n      },\n      {\n        \"type\": \"enroll-ahead\",\n        \"quote\": \"Book a class\"\n      }\n    ],\n    \"what\": \"You make shoes, boots, and leather goods in shoemaking classes and workshops.\"\n  }\n]"
+    "hash": "320217de35a45248",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "[\n  {\n    \"cost\": [\n      {\n        \"kind\": \"range\",\n        \"min\": 100,\n        \"max\": 6500,\n        \"quote\": \"$150\"\n      },\n      {\n        \"kind\": \"per-month\",\n        \"amount\": 250,\n        \"quote\": \"$250\\n/ month\"\n      }\n    ],\n    \"schedule\": null,\n    \"access\": [\n      {\n        \"kind\": \"membership\",\n        \"quote\": \"Work at our shoemaking studio, on your own time\\n\\nWorkspace, specialized equipment, lasts, tools and 24/7 access for independent makers.\"\n      },\n      {\n        \"kind\": \"enroll-ahead\",\n        \"quote\": \"Book a class\"\n      },\n      {\n        \"kind\": \"contact-first\",\n        \"quote\": \"Ask about joining\"\n      },\n      {\n        \"kind\": \"scholarship\",\n        \"quote\": \"Scholarships\"\n      }\n    ],\n    \"what\": \"Make shoes, sandals, sneakers, and leather goods through workshops, classes, and independent studio access.\"\n  }\n]"
   },
   "loop-of-the-loom": {
     "hash": "9afd224de9a17cee",
@@ -201,14 +201,14 @@
     "raw": "{\n  \"cost\": {\n    \"kind\": \"per-month\",\n    \"amount\": 600,\n    \"quote\": \"$600 / 30 DAYS\"\n  },\n  \"schedule\": {\n    \"kind\": \"membership\",\n    \"note\": \"Weave at your own pace with access to our looms and weaving tools.\",\n    \"quote\": \"Weave at your own pace with access to our looms and weaving tools.\"\n  },\n  \"access\": {\n    \"drop-in\": \"FOR BEGINNERS AND DROP-IN STUDENTS\",\n    \"membership\": \"One Month Studio Pass\"\n  },\n  \"what\": \"You’ll be weaving within minutes.\"\n}"
   },
   "mostly-good-studios": {
-    "hash": "6644784549a20ea8",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "{\n  \"cost\": null,\n  \"schedule\": {\n    \"kind\": \"session\",\n    \"weeks\": 6,\n    \"note\": \"Over 6 weeks, learn and explore various hand building methods\",\n    \"quote\": \"Over 6 weeks, learn and explore various hand building methods like slab building, coiling, pinching, and modeling.\"\n  },\n  \"access\": [\n    {\n      \"type\": \"membership\",\n      \"quote\": \"Studio Membership!\"\n    }\n  ],\n  \"what\": \"You learn and explore various hand building methods like slab building, coiling, pinching, and modeling in a hand building course.\"\n}"
+    "hash": "134bf86e25152f0c",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"cost\": null,\n  \"schedule\": {\n    \"kind\": \"session\",\n    \"weeks\": 6,\n    \"note\": \"Over 6 weeks\",\n    \"quote\": \"Over 6 weeks, learn and explore various hand building methods like slab building, coiling, pinching, and modeling.\"\n  },\n  \"access\": [\n    {\n      \"type\": \"membership\",\n      \"quote\": \"join Mostly Good Studios with a Studio Membership!\"\n    },\n    {\n      \"type\": \"enroll-ahead\",\n      \"quote\": \"REGISTER\"\n    }\n  ],\n  \"what\": \"Over 6 weeks, learn and explore various hand building methods like slab building, coiling, pinching, and modeling.\"\n}"
   },
   "new:chezbushwick.net": {
-    "hash": "9112b4054679d1bb",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "[]"
+    "hash": "418412779743c7db",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"cost\": {\n    \"kind\": \"fixed\",\n    \"amount\": 8,\n    \"quote\": \"$8 Dance Rehearsals\"\n  },\n  \"schedule\": null,\n  \"access\": [\n    {\n      \"type\": \"contact-first\",\n      \"quote\": \"All rental requests must be emailed to studio@jonahbokaer.net.\"\n    }\n  ],\n  \"what\": \"Chez Bushwick provides affordable rehearsal space, classes, workshops, auditions, and dance film/photo studio rentals.\"\n}"
   },
   "new:manhattangraphicscenter.org": {
     "hash": "d855b7a52c35db92",
@@ -226,9 +226,9 @@
     "raw": "[\n  {\n    \"cost\": null,\n    \"schedule\": null,\n    \"access\": [],\n    \"what\": \"Students receive master classes and individual training in digital media tools, code-based sound, performance, visual arts, and spatial audio.\"\n  }\n]"
   },
   "new:dctvny.org": {
-    "hash": "ea8550acb99f280b",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [\n    {\n      \"type\": \"contact-first\",\n      \"quote\": \"For all post-production inquiries, please contact us at post@dctvny.org.\"\n    }\n  ],\n  \"what\": \"You take hands-on workshops in filmmaking and post-production, or access edit suites, color correction, and screening rooms.\"\n}"
+    "hash": "c86623bc1f4c361e",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [\n    {\n      \"type\": \"contact-first\",\n      \"quote\": \"For all post-production inquiries, please contact us at post@dctvny.org.\"\n    }\n  ],\n  \"what\": \"You learn documentary filmmaking and media arts, including camera work, editing, and directing.\"\n}"
   },
   "new:bluestockings.com": {
     "hash": "041e3a72155c4d36",
@@ -236,14 +236,14 @@
     "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [\n    {\n      \"kind\": \"membership\",\n      \"quote\": \"MEMBERSHIP\"\n    }\n  ],\n  \"what\": null\n}"
   },
   "new:fatcatfablab.org": {
-    "hash": "4a91cc18ad5c6160",
-    "at": "2026-12-04T07:42:36.262Z",
+    "hash": "e441d9ef4ce700be",
+    "at": "2026-12-11T05:41:03.181Z",
     "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [],\n  \"what\": null\n}"
   },
   "new:jcal.org": {
-    "hash": "7e99b90858df4ac7",
-    "at": "2026-11-12T19:46:23.314Z",
-    "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [\n    {\n      \"kind\": \"scholarship\",\n      \"quote\": \"JCAL now offers need-based scholarships for Spring 2027 students\"\n    },\n    {\n      \"kind\": \"membership\",\n      \"quote\": \"Our year-long Membership provides free or deeply discounted access to our events, classes, and workshops!\"\n    },\n    {\n      \"kind\": \"enroll-ahead\",\n      \"quote\": \"registration for our spring semester will open this winter\"\n    }\n  ],\n  \"what\": null\n}"
+    "hash": "548e53bfb7e017d1",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [\n    {\n      \"type\": \"membership\",\n      \"quote\": \"Our year-long Membership provides free or deeply discounted access to our events, classes, and workshops!\"\n    }\n  ],\n  \"what\": \"Students participate in arts classes and workshops spanning drawing, painting, songwriting, acting, storytelling, and figure drawing.\"\n}"
   },
   "new:hackmanhattan.com": {
     "hash": "88338fc2b902dacb",
@@ -251,29 +251,29 @@
     "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": null,\n  \"what\": null\n}"
   },
   "new:noguchi.org": {
-    "hash": "df6ebdcb38ad826c",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [\n    {\n      \"type\": \"free\",\n      \"quote\": \"Free First Friday\"\n    },\n    {\n      \"type\": \"enroll-ahead\",\n      \"quote\": \"Advance registration is not required.\"\n    }\n  ],\n  \"what\": \"Visitors explore Isamu Noguchi's work and current exhibitions through gallery conversations and art-making activities.\"\n}"
+    "hash": "c06d130177d9163a",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"cost\": {\n    \"kind\": \"free\",\n    \"quote\": \"free distance learning drawing program\"\n  },\n  \"schedule\": {\n    \"kind\": \"monthly-nth\",\n    \"nth\": -1,\n    \"day\": \"mon\",\n    \"time\": \"7:30 pm–9 pm\",\n    \"quote\": \"held monthly on Mondays\"\n  },\n  \"access\": [\n    {\n      \"type\": \"free\",\n      \"quote\": \"free\"\n    },\n    {\n      \"type\": \"enroll-ahead\",\n      \"quote\": \"Register\"\n    }\n  ],\n  \"what\": \"Participants learn about Isamu Noguchi’s work and find community through a distance learning drawing program.\"\n}"
   },
   "new:socratessculpturepark.org": {
-    "hash": "d91dc41f281af910",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "[]"
+    "hash": "8a7b696ce66977aa",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [],\n  \"what\": null\n}"
   },
   "new:buildingbeats.org": {
-    "hash": "9cf7481529592d91",
-    "at": "2026-11-26T21:18:11.575Z",
-    "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": {\n    \"kind\": \"contact-first\",\n    \"quote\": \"If you have questions about bbWorkshops and our offerings, you can email us at programming@buildingbeats.org\"\n  },\n  \"what\": \"bbWorkshops delivers hands-on programs in music production, DJ’ing, podcasting, and music coding for students from kindergarten through young adulthood.\"\n}"
+    "hash": "0512614d26740631",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "[]"
   },
   "new:studiomuseum.org": {
-    "hash": "57be9c5346c5d90d",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "{\n  \"cost\": [],\n  \"schedule\": [],\n  \"access\": [\n    {\n      \"kind\": \"enroll-ahead\",\n      \"quote\": \"Advanced ticket reservations are recommended.\"\n    },\n    {\n      \"kind\": \"free\",\n      \"quote\": \"Though admission is free, tickets are required.\"\n    }\n  ],\n  \"what\": null\n}"
+    "hash": "cd80f69bcd15e64c",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"cost\": [],\n  \"schedule\": [],\n  \"access\": [\n    {\n      \"type\": \"enroll-ahead\",\n      \"quote\": \"Advanced ticket reservations are recommended.\"\n    }\n  ],\n  \"what\": null\n}"
   },
   "new:movingimage.org": {
-    "hash": "b9d891eae2ef41ca",
-    "at": "2026-11-26T21:18:11.575Z",
-    "raw": "{\n  \"cost\": null,\n  \"schedule\": {\n    \"kind\": \"weekly\",\n    \"days\": [\n      \"sat\",\n      \"sun\"\n    ],\n    \"time\": \"during Museum hours\",\n    \"quote\": \"Our game lab is open Saturdays and Sundays during Museum hours.\"\n  },\n  \"access\": [\n    {\n      \"kind\": \"drop-in\",\n      \"quote\": \"Visitors of all ages can drop into this gallery-adjacent lab space for hands on media-making.\"\n    },\n    {\n      \"kind\": \"free\",\n      \"quote\": \"With free access during regular Museum hours, visitors to MoMI LAB will encounter drop-in interactive experiences\"\n    },\n    {\n      \"kind\": \"free\",\n      \"quote\": \"Free with RSVP. Tours are limited to 15 participants.\"\n    }\n  ],\n  \"what\": \"Moving Image Studio is a drop-in media-making space where visitors can experiment and create media as well as arts and crafts, inspired by characters and subjects featured in the Museum’s galleries and screening programs.\"\n}"
+    "hash": "eaf7a06cc8020731",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"cost\": {\n    \"kind\": \"free\",\n    \"quote\": \"Free with RSVP.\"\n  },\n  \"schedule\": null,\n  \"access\": [\n    {\n      \"kind\": \"free\",\n      \"quote\": \"Free with RSVP.\"\n    }\n  ],\n  \"what\": \"Visitors can experience interactive media-making labs, workshops, tours, and demonstrations related to technology and art.\"\n}"
   },
   "new:wendyssubway.com": {
     "hash": "3d94637ef63f2265",
@@ -281,9 +281,9 @@
     "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [\n    {\n      \"kind\": \"membership\",\n      \"quote\": \"Member Workshop\"\n    }\n  ],\n  \"what\": null\n}"
   },
   "bushwick-ceramics": {
-    "hash": "93f113d0932873b0",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "{\n  \"cost\": [\n    {\n      \"kind\": \"range\",\n      \"min\": 95,\n      \"max\": 550,\n      \"quote\": \"$400\"\n    },\n    {\n      \"kind\": \"per-month\",\n      \"amount\": 275,\n      \"quote\": \"$275/Month\"\n    }\n  ],\n  \"schedule\": [\n    {\n      \"kind\": \"session\",\n      \"weeks\": 6,\n      \"note\": \"6 Week Monday Afternoon Beginner Wheel\",\n      \"quote\": \"6 Week Monday Afternoon Beginner Wheel\"\n    },\n    {\n      \"kind\": \"membership\",\n      \"note\": \"8am-10pm studio access\",\n      \"quote\": \"8am-10pm studio access\"\n    }\n  ],\n  \"access\": [\n    {\n      \"type\": \"membership\",\n      \"quote\": \"Studio Membership $275/Month\"\n    },\n    {\n      \"type\": \"enroll-ahead\",\n      \"quote\": \"Book A Studio Tour\"\n    }\n  ],\n  \"what\": \"Bushwick Ceramics is a Brooklyn based ceramics studio that offers monthly memberships, classes in pottery wheel throwing and ceramic handbuilding.\"\n}"
+    "hash": "1c0ea1d3a442383f",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"cost\": {\n    \"kind\": \"per-month\",\n    \"amount\": 275,\n    \"quote\": \"Studio Membership $275/Month\"\n  },\n  \"schedule\": {\n    \"kind\": \"membership\",\n    \"note\": \"8am-10pm studio access\",\n    \"quote\": \"8am-10pm studio access\"\n  },\n  \"access\": [\n    {\n      \"type\": \"membership\",\n      \"quote\": \"Studio Membership $275/Month\"\n    },\n    {\n      \"type\": \"enroll-ahead\",\n      \"quote\": \"Book Now\"\n    }\n  ],\n  \"what\": \"Bushwick Ceramics is a Brooklyn based ceramics studio that offers monthly memberships, classes in pottery wheel throwing and ceramic handbuilding.\"\n}"
   },
   "choplet": {
     "hash": "a91f64cab72496f1",
@@ -291,9 +291,9 @@
     "raw": "{\n  \"cost\": [\n    {\n      \"kind\": \"per-session\",\n      \"amount\": 90,\n      \"quote\": \"Select evenings, Monday–Friday, 7–9 PM: $90\"\n    },\n    {\n      \"kind\": \"fixed\",\n      \"amount\": 420,\n      \"quote\": \"1/04/27 - 2/14/27 (6 Week): $420\"\n    },\n    {\n      \"kind\": \"fixed\",\n      \"amount\": 750,\n      \"quote\": \"1/04/27 - 3/28/27 (12 Week): $750\"\n    },\n    {\n      \"kind\": \"fixed\",\n      \"amount\": 573,\n      \"quote\": \"1/06/27 - 3/02/27: $573\"\n    }\n  ],\n  \"schedule\": [\n    {\n      \"kind\": \"weekly\",\n      \"days\": [\n        \"mon\",\n        \"tue\",\n        \"wed\",\n        \"thu\",\n        \"fri\"\n      ],\n      \"time\": \"7-9 PM\",\n      \"quote\": \"Select evenings, Monday–Friday, 7–9 PM: $90\"\n    },\n    {\n      \"kind\": \"session\",\n      \"weeks\": 6,\n      \"note\": \"1/04/27 - 2/14/27 (6 Week)\",\n      \"quote\": \"1/04/27 - 2/14/27 (6 Week): $420\"\n    },\n    {\n      \"kind\": \"session\",\n      \"weeks\": 12,\n      \"note\": \"1/04/27 - 3/28/27 (12 Week)\",\n      \"quote\": \"1/04/27 - 3/28/27 (12 Week): $750\"\n    },\n    {\n      \"kind\": \"session\",\n      \"weeks\": 8,\n      \"note\": \"1/06/27 - 3/02/27\",\n      \"quote\": \"1/06/27 - 3/02/27: $573\"\n    }\n  ],\n  \"access\": [\n    {\n      \"kind\": \"enroll-ahead\",\n      \"quote\": \"Register for our January 2027 6 & 12 Week and 8 Week Session\"\n    },\n    {\n      \"kind\": \"membership\",\n      \"quote\": \"EXPLORE STUDIO MEMBERSHIPS AT OUR 3 LOCATIONS\"\n    },\n    {\n      \"kind\": \"drop-in\",\n      \"quote\": \"MEMBERSHIPS & DROP INS\"\n    }\n  ],\n  \"what\": \"Students and studio members work with clay through wheel throwing, handbuilding, and independent practice.\"\n}"
   },
   "brooklyn-clay-industries": {
-    "hash": "6140d6f363c5421c",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "[\n  {\n    \"cost\": {\n      \"kind\": \"range\",\n      \"min\": 85,\n      \"max\": 785,\n      \"quote\": \"$ 85\\n December 4, 2026, 6:30 pm\"\n    },\n    \"schedule\": null,\n    \"access\": [],\n    \"what\": \"Students learn pottery wheel, hand building, and sculpture techniques through multi-week courses and one-time classes.\"\n  }\n]"
+    "hash": "4f5e1c23f07521f8",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"cost\": [\n    {\n      \"kind\": \"per-session\",\n      \"amount\": 85,\n      \"quote\": \"$ 85\\n December 12, 2026, 4:30 pm\\nBYOB Hand Building (Dec 12)\"\n    },\n    {\n      \"kind\": \"fixed\",\n      \"amount\": 575,\n      \"quote\": \"Price\\n$ 575\"\n    },\n    {\n      \"kind\": \"fixed\",\n      \"amount\": 785,\n      \"quote\": \"Price\\n$ 785\"\n    }\n  ],\n  \"schedule\": [\n    {\n      \"kind\": \"session\",\n      \"weeks\": 8,\n      \"note\": \"8 Week Pottery Classes (Mondays)\",\n      \"quote\": \"8 Week Pottery Classes (Mondays) (Jan 4th - Mar 1st)\"\n    },\n    {\n      \"kind\": \"session\",\n      \"weeks\": 12,\n      \"note\": \"12 Week Pottery Classes (Tuesdays)\",\n      \"quote\": \"12 Week Pottery Classes (Tuesdays) - (Jan 5th - Mar 12th)\"\n    }\n  ],\n  \"access\": [\n    {\n      \"type\": \"drop-in\",\n      \"quote\": \"Blue dots indicate listed one-time class availability for 2 weeks to a month .\"\n    }\n  ],\n  \"what\": \"You take pottery classes, hand building, and sculpture workshops.\"\n}"
   },
   "mgc": {
     "hash": "657567e3f43f5963",
@@ -311,14 +311,14 @@
     "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [],\n  \"what\": \"Students take courses in wheel throwing, handbuilding, sculpture, and technical topics in ceramics.\"\n}"
   },
   "new:luma.com": {
-    "hash": "6f658a5e17180236",
-    "at": "2026-12-04T07:42:36.262Z",
+    "hash": "170c40ed1362850e",
+    "at": "2026-12-11T05:41:03.181Z",
     "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [],\n  \"what\": null\n}"
   },
   "new:wavefield.media": {
-    "hash": "c4f9c1125e39feb1",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [\n    {\n      \"type\": \"enroll-ahead\",\n      \"quote\": \"To attend events, register on Withfriends.\"\n    }\n  ],\n  \"what\": null\n}"
+    "hash": "77b5dc9dcb4ce55e",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "[\n  {\n    \"cost\": null,\n    \"schedule\": null,\n    \"access\": [],\n    \"what\": null\n  }\n]"
   },
   "new:livecode.nyc": {
     "hash": "e8dca6b928cab607",
@@ -331,8 +331,13 @@
     "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [],\n  \"what\": null\n}"
   },
   "new:brooklynzen.org": {
-    "hash": "9d51b0ac18a65867",
-    "at": "2026-12-04T07:42:36.262Z",
-    "raw": "{\n  \"cost\": null,\n  \"schedule\": [],\n  \"access\": [],\n  \"what\": \"Brooklyn Zen Center embodies compassionate community, just relationship, and liberatory practice in the Soto Zen tradition.\"\n}"
+    "hash": "7d01eae0592c9722",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "{\n  \"cost\": null,\n  \"schedule\": null,\n  \"access\": [],\n  \"what\": null\n}"
+  },
+  "new:sutrapro.com": {
+    "hash": "9874204f15b65e20",
+    "at": "2026-12-11T05:41:03.181Z",
+    "raw": "[]"
   }
 }
