@@ -10,22 +10,22 @@ import { regularScreening } from "./cinema.ts";
 // Art Cal is an adults' making/witnessing calendar. Children's programming
 // (story times, "Art for Tots", toddler classes) is a whole separate world and
 // was never the point, so it's rejected at the gate rather than scrubbed later.
-const KIDS_RE =
-  /\b(kids?|tots?|toddlers?|babies|baby|preschool|pre-?k|nursery|children'?s?|story ?time|ages?\s*\d|for teens|little ones|munchkins?|socrateens|teens?|young people'?s?|youth)\b/i;
+export const KIDS_RE =
+  /\b(kids?|tots?|toddlers?|babies|baby|preschool|pre-?k|nursery|children'?s?|story ?time|ages?:?\s*\d|for teens|little ones|munchkins?|socrateens|teens?|young people'?s?|youth|(for|&|and) famil(y|ies)|family (day|days|show|program|programs|workshop|workshops|night|village|dance|art|festival|fun|concert|studio|sunday|saturday|matinee|series|tour)|en familia|for all ages|all[- ]ages (art|artmaking|art-making|family|workshop|class|brunch))\b/i;
 
 // Art Cal is about being in an NYC room. Anything you watch or attend from home
 // — a stream, a livestream, a webinar, a virtual class, a TV special — is gated.
 // A title marker ("… (livestream)", "(virtual)", "stand-up special") or an
 // online location both count. Kept off bare "broadcast"/"TV" so it doesn't
 // catch an in-person night like Wonderville's "FORT90 BROADCAST SYSTEM".
-const STREAMING_RE =
+export const STREAMING_RE =
   /\b(livestream(ed|ing)?|streaming|webinar)\b|\((?:virtual|online|recorded|streaming[^)]*)\)|\b(online|virtual)\s+(workshop|class|session|info session|event|talk|reading|course)s?\b|\bstand-?up special\b|watch party|bandcamp friday|\bon (netflix|hulu|hallmark|hbo|peacock|disney\+?)\b/i;
 
 // Things a venue lists that aren't art: the bar's karaoke and trivia, its
 // closures and private hires, a bakery pop-up, a sing-along to a cast album.
 // Wonderville and DADA post all of it beside their shows.
 export const NOT_ART_RE =
-  /\b(closed for|closed\b.*\b(wedding|private|holiday)|private (event|party|booking)|karaoke|trivia|bingo|sing-?along|happy hour|bake sale|cake pop|bakery|baked ?by|brunch|open hive|watch party|game night|holiday (sale|market)|(art|craft|holiday|makers?|flea|vintage|annual) market|pottery sale|(pre-?|public |early )?registration( opens| deadline)?|info(rmation)? session|alcoholics anonymous|12[- ]step|recovery meeting|^aa$|(?<=\()reserved(?=\))|(programming|staff|board|planning) meeting|sunday service|worship|bible study|prayer|sermon|sesshin|zazen|dharma talk|sangha|love feast|(alcoholics|narcotics|overeaters|debtors|excess|sex|love addicts|co-?dependents) anonymous|al-?anon|support group|^hold(?=\s*:)|\bclosed$|private shopping|speed[- ]dating|singles|dating|(holiday|networking|social|singles|industry) mixer|networking|(christmas|holiday|office) party|holiday social|gift exchange|breath-?work|sound bath|yoga|qigong|tai chi|zumba|pilates|reiki|sound healing|meditation|(member(ship)?|members'?|general|council|working group|committee|town hall) meeting|working group|work party|open house|(family|parent|prospective|new member|student) orientation|prospective|admissions|is this the right school|toy drive|meetup|^(christmas (eve|day)|new year['’]?s (eve|day)|thanksgiving( day)?|independence day|memorial day|labor day)$|(eve|day|morning|evening|silent|all-day|half-day)\s+sit$)\b/i;
+  /\b(closed for|closed\b.*\b(wedding|private|holiday)|private (event|party|booking)|karaoke|trivia|bingo|sing-?along|happy hour|bake sale|cake pop|bakery|baked ?by|brunch|open hive|watch party|game night|holiday (sale|market)|(art|craft|holiday|makers?|flea|vintage|annual) market|pottery sale|(pre-?|public |early )?registration( opens| deadline)?|info(rmation)? session|alcoholics anonymous|12[- ]step|recovery meeting|^aa$|(?<=\()reserved(?=\))|(programming|staff|board|planning) meeting|sunday service|worship|bible study|prayer|sermon|sesshin|zazen|dharma talk|sangha|love feast|(alcoholics|narcotics|overeaters|debtors|excess|sex|love addicts|co-?dependents) anonymous|al-?anon|support group|^hold(?=\s*:)|\bclosed$|private shopping|speed[- ]dating|singles|dating|(holiday|networking|social|singles|industry) mixer|networking|(christmas|holiday|office) party|holiday social|gift exchange|breath-?work|sound bath|yoga|qigong|tai chi|zumba|pilates|reiki|sound healing|meditation|(member(ship)?|members'?|general|council|working group|committee|town hall) meeting|working group|work party|open house|(family|parent|prospective|new member|student) orientation|prospective|admissions|is this the right school|toy drive|meetup|member(s|ship)? (morning|evening|night|preview|hours)|members[- ]only|^(christmas (eve|day)|new year['’]?s (eve|day)|thanksgiving( day)?|independence day|memorial day|labor day)$|(eve|day|morning|evening|silent|all-day|half-day)\s+sit$)\b/i;
 
 // A New York calendar. "Selected Shorts on Tour: … Pine Plains" and an Iowa
 // museum's show of a Brooklyn paper mill are elsewhere.
@@ -36,7 +36,7 @@ export const ELSEWHERE_RE =
 // pottery and ceramics, jewelry and metalsmithing, shoemaking. Only classes
 // (mode "make"): a ceramics exhibition or an artist's talk still passes.
 export const CRAFT_CLASS_RE =
-  /\b(pottery|potter'?s|ceramics?|clay|wheel[- ]?throw(n|ing)?|on the wheel|(intro(duction)? to|beginner|beginning|basic|open) (the )?wheel|wheel (class|course|basics|101|series|session)|hand-?build(ing)?|handbuilt|glaz(e|es|ing)|raku|slip[- ]?cast(ing)?|pinch pots?|jewel(l)?ry|jeweler|metalsmith(ing)?|silversmith(ing)?|goldsmith|enamel(l)?ing|lost[- ]wax|ring[- ]making|stone setting|bezels?|earrings?|gem ?stones?|shoe ?making|shoemaker|sneakers?|cobbl(er|ing)|slippers?|boot[- ]making|mules?)\b/i;
+  /\b(pottery|potter'?s|ceramics?|ceramicists?|porcelain|stoneware|earthenware|clay|wheel|wheel[- ]?throw(n|ing)?|on the wheel|(intro(duction)? to|beginner|beginning|basic|open) (the )?wheel|wheel (class|course|basics|101|series|session|bootcamp|intensive|workshop)|hand[- ]?build(ing)?|handbuilt|make an? (\w+ )?(mug|bowl|plate|vase|planter)s?|glaz(e|es|ing)|raku|slip[- ]?cast(ing)?|pinch pots?|jewel(l)?ry|jeweler|metalsmith(ing)?|silversmith(ing)?|goldsmith|enamel(l)?ing|lost[- ]wax|ring[- ]making|stone setting|bezels?|earrings?|gem ?stones?|shoe ?making|shoemaker|sneakers?|cobbl(er|ing)|slippers?|boot[- ]making|mules?)\b/i;
 
 export function unwantedCraftClass(e: { event: string; mode: string }): boolean {
   return e.mode === "make" && CRAFT_CLASS_RE.test(e.event);

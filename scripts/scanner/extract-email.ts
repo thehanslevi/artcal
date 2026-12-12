@@ -19,7 +19,7 @@ Rules:
 - Times: 24-hour "HH:MM" or null.
 - Skip anything without a firm date and a venue name. Skip past events (before today).
 - Return at most 40 events.
-- Only public arts programming in New York City. Skip room rentals, religious services, support groups, dating, singles, networking events and parties, yoga, breathwork and fitness, meetings, open houses, orientations, markets, fundraising drives, online-only events and events in other cities.
+- Only public arts programming in New York City. Skip room rentals, religious services, support groups, dating, singles, networking events and parties, yoga, breathwork and fitness, meetings, open houses, orientations, markets, fundraising drives, children's and family programs, pottery and ceramics classes, online-only events and events in other cities.
 
 Category (pick one): sound, dance, film, tech, making, theatre, literature, community
 Mode: make (class, workshop, participatory) · witness (show, screening, concert, reading)
