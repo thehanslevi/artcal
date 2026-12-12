@@ -11,7 +11,7 @@ import { regularScreening } from "./cinema.ts";
 // (story times, "Art for Tots", toddler classes) is a whole separate world and
 // was never the point, so it's rejected at the gate rather than scrubbed later.
 export const KIDS_RE =
-  /\b(kids?|tots?|toddlers?|babies|baby|preschool|pre-?k|nursery|children'?s?|story ?time|ages?:?\s*\d|for teens|little ones|munchkins?|socrateens|teens?|young people'?s?|youth|(for|&|and) famil(y|ies)|family (day|days|show|program|programs|workshop|workshops|night|village|dance|art|festival|fun|concert|studio|sunday|saturday|matinee|series|tour)|en familia|for all ages|all[- ]ages (art|artmaking|art-making|family|workshop|class|brunch))\b/i;
+  /\b(kids?|tots?|toddlers?|babies|baby|preschool|pre-?k|nursery|children'?s?|story ?time|ages?:?\s*\d+|pre-?college|for teens|little ones|munchkins?|socrateens|teens?|young people'?s?|youth|(for|&|and) famil(y|ies)|family (day|days|show|program|programs|workshop|workshops|night|village|dance|art|festival|fun|concert|studio|sunday|saturday|matinee|series|tour)|en familia|for all ages|all[- ]ages (?!(show|shows|concert|gig|matinee|dance party)\b)\w+)\b/i;
 
 // Art Cal is about being in an NYC room. Anything you watch or attend from home
 // — a stream, a livestream, a webinar, a virtual class, a TV special — is gated.

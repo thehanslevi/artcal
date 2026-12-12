@@ -156,13 +156,13 @@ export function placeOf(where: string, scanned: Venue | null) {
   const tpl = parseVenue(scanned.whereTemplate);
   // A venue with several sites: the page naming another borough ("Staten
   // Island Makerspace" from Makerspace NYC) keeps that borough.
-  const borough = parts.venue.match(/\b(staten island|the bronx|bronx|queens|manhattan|brooklyn)\b/i)?.[1];
+  const borough = `${parts.venue} ${parts.neighborhood ?? ""}`.match(/\b(staten island|the bronx|bronx|queens|manhattan|brooklyn)\b/i)?.[1];
   const elsewhere = borough && !new RegExp(borough, "i").test(scanned.name + " " + scanned.whereTemplate) ? borough.replace(/\b\w/g, (c) => c.toUpperCase()) : null;
   const neighborhood = elsewhere ?? tpl.neighborhood ?? parts.neighborhood;
   return {
     venue: name,
     neighborhood,
-    address: tpl.address ?? parts.address,
+    address: elsewhere ? parts.address : (tpl.address ?? parts.address),
     where: [name, neighborhood].filter(Boolean).join(", "),
     scanned: true,
   };

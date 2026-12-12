@@ -115,8 +115,15 @@ export function venueOfSource(extracted: string, source: string | null | undefin
 /** For stored events: the one scanned venue this name is a spelling of, if exactly one. */
 export function scannedVenueNamed(name: string): Venue | null {
   if (!name || /^\d/.test(name.trim())) return null;
-  const se = squash(withoutAddress(name));
-  const exact = VENUES.filter((v) => squash(v.name.replace(/\([^)]*\)/g, "")) === se);
+  // Its own name, or the name its location line goes by, before any looser
+  // match ("Lincoln Center (Summer for the City)" is Lincoln Center's, not
+  // Film at Lincoln Center's).
+  const bare0 = (s: string): string => squash(s.replace(/\([^)]*\)/g, ""));
+  const own = VENUES.filter((v) => bare0(v.name) === bare0(name) || bare0(v.whereTemplate.split(",")[0]!) === bare0(name));
+  if (own.length === 1) return own[0]!;
+  const bare = (s: string): string => squash(s.replace(/\([^)]*\)/g, ""));
+  const se = bare(withoutAddress(name));
+  const exact = VENUES.filter((v) => bare(v.name) === se);
   if (exact.length === 1) return exact[0]!;
   // No website to go on, so only the same words, not one shared word.
   const hits = VENUES.filter((v) => sameWords(withoutAddress(name), v.name));
