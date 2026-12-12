@@ -1361,4 +1361,14 @@ export const VENUES: Venue[] = [
     whereTemplate: "Maysles Documentary Center, 343 Malcolm X Blvd, Harlem",
     notes: "Added 2026-12-04; unprobed.",
   },
+  {
+    // Its events are posted on Mato, not its own site. Mato's venue page
+    // links each event, and each event page carries Event JSON-LD.
+    name: "Klaus von Nichtssagend Gallery",
+    url: "https://ma.to/venue/klausgallery",
+    category: "making",
+    defaultMode: "witness",
+    whereTemplate: "Klaus von Nichtssagend Gallery",
+    notes: "Added 2026-12-12 at H.R.L.'s ask (Nick Hallett: Voice Portraits). Read from this session: the Mato venue page gives the Dec 12 event via JSON-LD.",
+  },
 ];
