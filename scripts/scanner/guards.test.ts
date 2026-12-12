@@ -217,7 +217,7 @@ test("a holiday's name alone and a zen sit aren't events", async () => {
 
 test("no gate turns an event away for being on a booking platform", async () => {
   const { NOT_ART_RE, ELSEWHERE_RE } = await import("./gates.ts");
-  for (const t of ["luma.com/abc", "eventbrite.com/e/x", "pools.events/event/y", "partiful.com/e/z"]) {
+  for (const t of ["luma.com/abc", "eventbrite.com/e/x", "pools.events/event/y", "partiful.com/e/z", "ma.to/event/nick-hallett-voice-portraits-12-dec-2026"]) {
     assert.ok(!NOT_ART_RE.test(t) && !ELSEWHERE_RE.test(t), t);
   }
 });
