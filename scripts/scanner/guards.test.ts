@@ -175,3 +175,49 @@ test("room bookings and internal meetings aren't events", async () => {
   for (const t of ["Main Hall (reserved)", "BPC Programming Meeting", "Board Meeting"]) assert.ok(NOT_ART_RE.test(t), t);
   for (const t of ["Sunday Sounds", "Reserved Seating Concert", "Meeting Place: a reading"]) assert.ok(!NOT_ART_RE.test(t), t);
 });
+
+test("a building's calendar, socials and wellness aren't art events (Dec 2026)", async () => {
+  const { NOT_ART_RE, DATE_TITLE_RE, ELSEWHERE_RE } = await import("./gates.ts");
+  for (const t of [
+    "Christian Singles Group Speed Dating", "Sunday Service", "Bible Study Group", "Excess Anonymous",
+    "HOLD: Intro to Pneumatics with Programmable Air", "Recirculation CLOSED", "RED SHIFT Breathwork Journey",
+    "Cancer Survivor Sound Bath Ceremony", "Zumba® Holiday Dance Party", "Godmade Christmas Party",
+    "Artists of Color Council Meeting", "Suzuki Prospective Family Orientation", "Green Elephant Holiday Mixer & Gift Exchange",
+  ]) assert.ok(NOT_ART_RE.test(t), t);
+  for (const t of [
+    "Solder Your Own Gear: The Glitchy Video Mixer", "Fools Mass", "Anonymous Sonic Artist Creates",
+    "Darkroom Orientation", "Open Studios", "Hold Me Closer: a dance piece", "Closed Circuit",
+  ]) assert.ok(!NOT_ART_RE.test(t), t);
+  for (const t of ["Sunday, December 13,", "DEC 14", "Sat Dec 19 2026"]) assert.ok(DATE_TITLE_RE.test(t), t);
+  for (const t of ["December Open Mic", "Dec 14: Holiday on Ice"]) assert.ok(!DATE_TITLE_RE.test(t), t);
+  for (const w of ["Washington, DC", "Solar Myth, Philadelphia", "Durham | Claude Community x Tavily Build Day", "TechWalk | Phoenix, 12/12"]) {
+    assert.ok(ELSEWHERE_RE.test(w), w);
+  }
+  for (const w of ["Washington Heights", "Phoenix (band) at DADA", "The Philadelphia Story"]) assert.ok(!ELSEWHERE_RE.test(w), w);
+});
+
+test("an event on a venue's own page is at that venue unless the page names another place", async () => {
+  const { isScannedVenue, scannedVenueNamed } = await import("./venue-identity.ts");
+  for (const [e, v] of [
+    ["Judson Meeting Room", "Judson Memorial Church"], ["Caveat", "Caveat NYC"], ["34 W 37th St", "Hack Manhattan"],
+    ["ErF", "ERF Gallery"], ["Footlight Underground at the Windjammer", "Footlight Presents (Windjammer)"],
+  ]) assert.ok(isScannedVenue(e!, v!), `${e} / ${v}`);
+  for (const [e, v] of [["Hex House", "Wavefield"], ["Solar Myth", "The Arm"], ["Brooklyn Army Terminal", "The Arm"], ["Prospect Park", "Socrates Sculpture Park"]]) {
+    assert.ok(!isScannedVenue(e!, v!), `${e} / ${v}`);
+  }
+  assert.equal(scannedVenueNamed("Lincoln Center Presents"), null);
+  assert.equal(scannedVenueNamed("Starr Bar"), null);
+});
+
+test("a holiday's name alone and a zen sit aren't events", async () => {
+  const { NOT_ART_RE } = await import("./gates.ts");
+  for (const t of ["Christmas Eve", "Christmas Day", "New Year’s Eve Sit", "Hack Manhattan Goes to the 2600 Meetup"]) assert.ok(NOT_ART_RE.test(t), t);
+  for (const t of ["A Christmas Eve Concert", "Sit-In: a sound piece"]) assert.ok(!NOT_ART_RE.test(t), t);
+});
+
+test("no gate turns an event away for being on a booking platform", async () => {
+  const { NOT_ART_RE, ELSEWHERE_RE } = await import("./gates.ts");
+  for (const t of ["luma.com/abc", "eventbrite.com/e/x", "pools.events/event/y", "partiful.com/e/z", "ma.to/event/nick-hallett-voice-portraits-12-dec-2026"]) {
+    assert.ok(!NOT_ART_RE.test(t) && !ELSEWHERE_RE.test(t), t);
+  }
+});

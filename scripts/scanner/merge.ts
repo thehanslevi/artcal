@@ -1,7 +1,8 @@
 import { randomBytes } from "node:crypto";
 import type { CalEvent, EventsData, Week } from "../../src/types";
 import { findDuplicateOf } from "./dedupe";
-import { canonicalVenueName } from "./venue-identity.ts";
+import { canonicalVenueName, venueOfSource } from "./venue-identity.ts";
+import type { Venue } from "./venues.ts";
 import { cleanText } from "../../src/lib/entities";
 import { parseVenue, stripVenuePrefix } from "../../src/lib/venue";
 import { seriesPrefixes, tidyTitle } from "../../src/lib/title";
@@ -104,13 +105,14 @@ export function mergeIntoEvents(
     // prefixes, paste a full postal address into the display string, or carry
     // entities and tags through. Every source passes here, whatever its
     // extractor remembered to decode.
-    const parts = parseVenue(cleanText(event.where));
+    const { sourceVenue, ...rest } = event as CalEvent & { sourceVenue?: string };
+    const parts = placeOf(cleanText(event.where), venueOfSource(parseVenue(cleanText(event.where)).venue, sourceVenue));
     const normalized: CalEvent = {
-      ...event,
+      ...rest,
       event: tidyTitle(stripVenuePrefix(cleanText(event.event), parts.venue), { series }),
       note: typeof event.note === "string" && isPublicNote(cleanText(event.note)) ? cleanText(event.note) : null,
       where: parts.where,
-      venue: canonicalVenueName(parts.venue, event.url),
+      venue: parts.scanned ? parts.venue : canonicalVenueName(parts.venue, event.url),
       neighborhood: parts.neighborhood,
       address: parts.address,
     };
@@ -137,5 +139,31 @@ function byDateAsc(year: number) {
     const db = parseEventDate(b.date, year);
     if (!da || !db) return 0;
     return da.getTime() - db.getTime();
+  };
+}
+
+/**
+ * Where an event is, spelled one way per venue. An event read off a venue's
+ * own page is at that venue unless the page names another place, so it gets
+ * the venue's name and neighbourhood, not the page's spelling of the day
+ * ("Caveat NYC", "Judson Meeting Room", "34 W 37th St"). Shared by stored
+ * events in balance-events.ts.
+ */
+export function placeOf(where: string, scanned: Venue | null) {
+  const parts = parseVenue(where);
+  if (!scanned) return { ...parts, scanned: false };
+  const name = scanned.name.replace(/\s*\([^)]*\)\s*/g, " ").trim();
+  const tpl = parseVenue(scanned.whereTemplate);
+  // A venue with several sites: the page naming another borough ("Staten
+  // Island Makerspace" from Makerspace NYC) keeps that borough.
+  const borough = parts.venue.match(/\b(staten island|the bronx|bronx|queens|manhattan|brooklyn)\b/i)?.[1];
+  const elsewhere = borough && !new RegExp(borough, "i").test(scanned.name + " " + scanned.whereTemplate) ? borough.replace(/\b\w/g, (c) => c.toUpperCase()) : null;
+  const neighborhood = elsewhere ?? tpl.neighborhood ?? parts.neighborhood;
+  return {
+    venue: name,
+    neighborhood,
+    address: tpl.address ?? parts.address,
+    where: [name, neighborhood].filter(Boolean).join(", "),
+    scanned: true,
   };
 }

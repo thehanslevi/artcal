@@ -14,11 +14,12 @@ This is a curated arts calendar. Extract ONLY events that are art or creative pr
 
 Rules:
 - ONLY include events with a specific date in ${THIS_YEAR} or ${THIS_YEAR + 1}.
-- Date format: three-letter month + day, e.g. "Jul 26", "Nov 4".
+- Date format: three-letter month + day + the year whenever the email states or clearly implies it, e.g. "Jul 26 2027". Leave the year off only when the email gives none.
 - Day format: three-letter weekday (Mon/Tue/Wed/Thu/Fri/Sat/Sun).
 - Times: 24-hour "HH:MM" or null.
 - Skip anything without a firm date and a venue name. Skip past events (before today).
 - Return at most 40 events.
+- Only public arts programming in New York City. Skip room rentals, religious services, support groups, dating, singles, networking events and parties, yoga, breathwork and fitness, meetings, open houses, orientations, markets, fundraising drives, online-only events and events in other cities.
 
 Category (pick one): sound, dance, film, tech, making, theatre, literature, community
 Mode: make (class, workshop, participatory) · witness (show, screening, concert, reading)

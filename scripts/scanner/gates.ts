@@ -19,18 +19,18 @@ const KIDS_RE =
 // online location both count. Kept off bare "broadcast"/"TV" so it doesn't
 // catch an in-person night like Wonderville's "FORT90 BROADCAST SYSTEM".
 const STREAMING_RE =
-  /\b(livestream(ed|ing)?|streaming|webinar)\b|\((?:virtual|online|recorded|streaming[^)]*)\)|\b(online|virtual)\s+(workshop|class|session|info session|event|talk|reading|course)s?\b|\bstand-?up special\b|watch party|\bon (netflix|hulu|hallmark|hbo|peacock|disney\+?)\b/i;
+  /\b(livestream(ed|ing)?|streaming|webinar)\b|\((?:virtual|online|recorded|streaming[^)]*)\)|\b(online|virtual)\s+(workshop|class|session|info session|event|talk|reading|course)s?\b|\bstand-?up special\b|watch party|bandcamp friday|\bon (netflix|hulu|hallmark|hbo|peacock|disney\+?)\b/i;
 
 // Things a venue lists that aren't art: the bar's karaoke and trivia, its
 // closures and private hires, a bakery pop-up, a sing-along to a cast album.
 // Wonderville and DADA post all of it beside their shows.
 export const NOT_ART_RE =
-  /\b(closed for|closed\b.*\b(wedding|private|holiday)|private (event|party|booking)|karaoke|trivia|bingo|sing-?along|happy hour|bake sale|cake pop|bakery|baked ?by|brunch|open hive|watch party|game night|holiday (sale|market)|(art|craft|holiday|makers?|flea|vintage|annual) market|pottery sale|(pre-?|public |early )?registration( opens| deadline)?|info(rmation)? session|alcoholics anonymous|12[- ]step|recovery meeting|^aa$|(?<=\()reserved(?=\))|(programming|staff|board|planning) meeting)\b/i;
+  /\b(closed for|closed\b.*\b(wedding|private|holiday)|private (event|party|booking)|karaoke|trivia|bingo|sing-?along|happy hour|bake sale|cake pop|bakery|baked ?by|brunch|open hive|watch party|game night|holiday (sale|market)|(art|craft|holiday|makers?|flea|vintage|annual) market|pottery sale|(pre-?|public |early )?registration( opens| deadline)?|info(rmation)? session|alcoholics anonymous|12[- ]step|recovery meeting|^aa$|(?<=\()reserved(?=\))|(programming|staff|board|planning) meeting|sunday service|worship|bible study|prayer|sermon|sesshin|zazen|dharma talk|sangha|love feast|(alcoholics|narcotics|overeaters|debtors|excess|sex|love addicts|co-?dependents) anonymous|al-?anon|support group|^hold(?=\s*:)|\bclosed$|private shopping|speed[- ]dating|singles|dating|(holiday|networking|social|singles|industry) mixer|networking|(christmas|holiday|office) party|holiday social|gift exchange|breath-?work|sound bath|yoga|qigong|tai chi|zumba|pilates|reiki|sound healing|meditation|(member(ship)?|members'?|general|council|working group|committee|town hall) meeting|working group|work party|open house|(family|parent|prospective|new member|student) orientation|prospective|admissions|is this the right school|toy drive|meetup|^(christmas (eve|day)|new year['’]?s (eve|day)|thanksgiving( day)?|independence day|memorial day|labor day)$|(eve|day|morning|evening|silent|all-day|half-day)\s+sit$)\b/i;
 
 // A New York calendar. "Selected Shorts on Tour: … Pine Plains" and an Iowa
 // museum's show of a Brooklyn paper mill are elsewhere.
 export const ELSEWHERE_RE =
-  /\b(in|at) (miami|sydney|london|paris|berlin|los angeles|san francisco|chicago|tokyo|toronto|philadelphia|boston|mexico city)\b|\b(miami|sydney|basel|berlin|tokyo|toronto)\s*$|\bon tour\b|\b(iowa|pine plains|purchase, ny|upstate)\b|,\s*(A[LKZR]|C[AOT]|DE|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHMV]|O[HKR]|PA|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY])\s*$/i;
+  /\b(in|at) (miami|sydney|london|paris|berlin|los angeles|san francisco|chicago|tokyo|toronto|philadelphia|boston|mexico city)\b|\b(miami|sydney|basel|berlin|tokyo|toronto)\s*$|\bon tour\b|\b(iowa|pine plains|purchase, ny|upstate|arizona|north carolina|miami beach|hasbrouck heights|washington,? d\.?c\.?)\b|[|,]\s*(phoenix|durham|philadelphia)\b|^\s*(durham|phoenix|philadelphia|austin|denver|seattle|portland|atlanta|chicago|boston|miami|los angeles|san francisco|washington|dc)\s*[|:]|\b(philadelphia|phoenix|durham|washington|dtphx)\s*$|,\s*(DC|A[LKZR]|C[AOT]|DE|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHMV]|O[HKR]|PA|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY])\s*$/i;
 
 // Classes H.R.L. doesn't want on the calendar, from any venue or newsletter:
 // pottery and ceramics, jewelry and metalsmithing, shoemaking. Only classes
@@ -41,6 +41,11 @@ export const CRAFT_CLASS_RE =
 export function unwantedCraftClass(e: { event: string; mode: string }): boolean {
   return e.mode === "make" && CRAFT_CLASS_RE.test(e.event);
 }
+
+// A title that is only a date ("Sunday, December 13,", "DEC 14"): the model
+// took a listing's date line for its name.
+export const DATE_TITLE_RE =
+  /^(?:(?:mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?,?\s+)?(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+\d{1,2}(?:st|nd|rd|th)?,?(?:\s+\d{4})?[,.]?\s*$/i;
 
 // The location itself is online — "Online", "Virtual", "Zoom".
 const ONLINE_WHERE_RE = /^\s*(online|virtual\b|zoom\b|livestream)/i;
@@ -141,6 +146,7 @@ export function makeGateRunner(
     if (regularScreening(event)) return fail("a cinema's regular screening (special screenings only)");
     if (KIDS_RE.test(event.event)) return fail("children's programming");
     if (NOT_ART_RE.test(event.event)) return fail("not an art event");
+    if (DATE_TITLE_RE.test(event.event)) return fail("title is only a date");
     if (ELSEWHERE_RE.test(event.event) || ELSEWHERE_RE.test(event.where)) {
       return fail("not in New York City");
     }

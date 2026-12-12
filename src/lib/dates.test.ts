@@ -94,3 +94,11 @@ test("week labels round-trip, including the week that crosses New Year", async (
     assert.deepEqual(parseWeekRange(label), { start, end });
   }
 });
+
+test("a date that passed in the last four months is past, not next year", async () => {
+  const { resolveUpcomingDate } = await import("./dates");
+  const dec10 = new Date(2026, 11, 10, 9);
+  assert.equal(resolveUpcomingDate("Dec 9", dec10), "Dec 9");
+  assert.equal(resolveUpcomingDate("Nov 28", dec10), "Nov 28");
+  assert.equal(resolveUpcomingDate("Feb 14", dec10), "Feb 14 2027");
+});

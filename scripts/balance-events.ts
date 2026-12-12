@@ -17,8 +17,11 @@ import { resolve } from "node:path";
 import type { CalEvent, EventsData } from "../src/types.ts";
 import { parseEventDate, today as startOfToday } from "../src/lib/dates.ts";
 import { balanceUpcoming } from "./scanner/balance.ts";
-import { canonicalVenueName } from "./scanner/venue-identity.ts";
-import { ELSEWHERE_RE, NOT_ART_RE, unwantedCraftClass } from "./scanner/gates.ts";
+import { canonicalVenueName, isScannedVenue, scannedVenueFor, scannedVenueNamed } from "./scanner/venue-identity.ts";
+import { VENUES } from "./scanner/venues.ts";
+import { placeOf } from "./scanner/merge.ts";
+import { stripVenuePrefix } from "../src/lib/venue.ts";
+import { DATE_TITLE_RE, ELSEWHERE_RE, NOT_ART_RE, unwantedCraftClass } from "./scanner/gates.ts";
 import { offCalendar } from "./scanner/off-calendar.ts";
 import { regularScreening } from "./scanner/cinema.ts";
 
@@ -32,9 +35,11 @@ const removed = JSON.parse(readFileSync(REMOVED, "utf8")) as (CalEvent & { why: 
 const today = startOfToday();
 const todayISO = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
 
+// The week on screen still shows its past days, so this week's are tidied too.
+const weekAgo = new Date(today.getTime() - 7 * 86400000);
 const upcoming = (e: CalEvent) => {
   const d = parseEventDate(e.date);
-  return d !== null && d >= today;
+  return d !== null && d >= weekAgo;
 };
 
 function whyRemove(e: CalEvent): string | null {
@@ -43,17 +48,39 @@ function whyRemove(e: CalEvent): string | null {
   if (unwantedCraftClass(e)) return "No pottery, jewelry or shoemaking classes on the calendar (H.R.L., 2026-12-03)";
   if (NOT_ART_RE.test(e.event)) return "Not an art event (a venue's bar night, closure or pop-up)";
   if (ELSEWHERE_RE.test(e.event) || ELSEWHERE_RE.test(e.where)) return "Not in New York City";
+  if (DATE_TITLE_RE.test(e.event)) return "Title is only a date: the listing's name wasn't read";
   return null;
 }
 
-// One name per venue on what's stored, too (see venue-identity.ts).
+// A past listing read as next year's ("Dec 9" read on Dec 10 became Dec 9
+// 2027). More than seven months out with no sign of that year on its link is
+// one of those; they come off without being recorded, so a real one returns.
+function misdated(e: CalEvent): boolean {
+  const d = parseEventDate(e.date);
+  if (!d) return false;
+  const horizon = new Date(today);
+  horizon.setMonth(horizon.getMonth() + 7);
+  return d > horizon && !(e.url ?? "").includes(String(d.getFullYear()));
+}
+
+// One name per venue on what's stored, too (see venue-identity.ts): an event
+// on a scanned venue's own site, or under a spelling of its name, gets that
+// venue's name and location line, the same as a new one does in merge.ts.
 let renamed = 0;
 for (const e of data.weeks.flatMap((w) => w.events)) {
   if (!upcoming(e) || !e.venue) continue;
-  const name = canonicalVenueName(e.venue, e.url);
-  if (name !== e.venue) {
-    console.log(`rename  ${e.date.padEnd(11)} ${e.venue} → ${name}`);
-    if (!dry) e.venue = name;
+  const byHost = VENUES.find((v) => v.name === scannedVenueFor(e.url)) ?? null;
+  const scanned = byHost && isScannedVenue(e.venue, byHost.name) ? byHost : scannedVenueNamed(e.venue);
+  const place = scanned ? placeOf(e.where, scanned) : null;
+  const name = place ? place.venue : canonicalVenueName(e.venue, e.url);
+  const title = stripVenuePrefix(e.event, name);
+  if (name !== e.venue || (place && place.where !== e.where) || title !== e.event) {
+    console.log(`rename  ${e.date.padEnd(11)} ${e.venue} | ${e.where} | ${e.event}\n     →  ${name} | ${place?.where ?? e.where} | ${title}`);
+    if (!dry) {
+      e.venue = name;
+      e.event = title;
+      if (place) Object.assign(e, { where: place.where, neighborhood: place.neighborhood, address: place.address });
+    }
     renamed += 1;
   }
 }
@@ -66,6 +93,14 @@ for (const e of data.weeks.flatMap((w) => w.events)) {
   gone.add(e);
   removed.push({ ...e, why, removedOn: todayISO });
   console.log(`remove  ${e.date.padEnd(11)} ${e.event} · ${e.venue ?? e.where}\n        ${why}`);
+}
+
+let misread = 0;
+for (const e of data.weeks.flatMap((w) => w.events)) {
+  if (!upcoming(e) || gone.has(e) || !misdated(e)) continue;
+  gone.add(e);
+  misread += 1;
+  console.log(`drop    ${e.date.padEnd(11)} ${e.event} · ${e.venue ?? e.where} (a past listing read as next year)`);
 }
 
 // A cinema's ordinary showtimes come off without being recorded as removed:
@@ -98,5 +133,5 @@ if (!dry && (gone.size || renamed)) {
 }
 console.log(
   `${dry ? "Would take" : "Took"} ${gone.size} upcoming events off: ` +
-    `${gone.size - dropped.length - screenings} removed for good, ${dropped.length} over a venue's share, ${screenings} regular screenings; ${renamed} venue names tidied.`,
+    `${gone.size - dropped.length - screenings - misread} removed for good, ${dropped.length} over a venue's share, ${screenings} regular screenings, ${misread} misdated; ${renamed} venue names tidied.`,
 );
