@@ -30,13 +30,14 @@ export const VENUES: Venue[] = [
     whereTemplate: "314 7th St, Park Slope",
   },
   {
-    // Lincoln Center's big free summer festival — concerts, dance parties,
-    // silent discos, social dancing. JS-rendered, so playwright + LLM.
-    name: "Summer for the City",
+    // Lincoln Center's calendar: its free summer festival (concerts, dance
+    // parties, social dancing) and, the rest of the year, the Met, NYCB,
+    // Juilliard and the rest. JS-rendered, so playwright + LLM.
+    name: "Lincoln Center",
     url: "https://lincolncenter.org/series/summer-for-the-city",
     category: "sound",
     defaultMode: "witness",
-    whereTemplate: "Lincoln Center (Summer for the City)",
+    whereTemplate: "Lincoln Center, Upper West Side",
     fetch: "playwright",
   },
   {
