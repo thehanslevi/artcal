@@ -221,3 +221,10 @@ test("no gate turns an event away for being on a booking platform", async () => 
     assert.ok(!NOT_ART_RE.test(t) && !ELSEWHERE_RE.test(t), t);
   }
 });
+
+test("pottery classes by another name, kids' ages with a colon, members-only mornings (Dec 12 scan)", async () => {
+  const { CRAFT_CLASS_RE, NOT_ART_RE } = await import("./gates.ts");
+  for (const t of ["Hand Building Course", "Wheel Bootcamp w/Tiffany Saw", "Make a Soup Bowl", "Make a Mug"]) assert.ok(CRAFT_CLASS_RE.test(t), t);
+  for (const t of ["Screen Printing", "Introduction to Kiln Cast Glass", "Light Up: Lamp Design and Assembly"]) assert.ok(!CRAFT_CLASS_RE.test(t), t);
+  for (const t of ["Member Morning", "Members-Only Preview"]) assert.ok(NOT_ART_RE.test(t), t);
+});
