@@ -77,7 +77,7 @@ export function excerptForModel(text: string, max: number): string {
 }
 
 export const PLATFORM_HOST_RE =
-  /(^|\.)(luma\.com|lu\.ma|sutrapro\.com|hisawyer\.com|fareharbor\.com|acuityscheduling\.com|eventbrite\.com|withfriends\.events|pools\.events|tockify\.com|meetup\.com|dice\.fm|momence\.com|punchpass\.com)$/i;
+  /(^|\.)(luma\.com|lu\.ma|sutrapro\.com|hisawyer\.com|fareharbor\.com|acuityscheduling\.com|eventbrite\.com|withfriends\.events|pools\.events|tockify\.com|meetup\.com|dice\.fm|momence\.com|punchpass\.com|partiful\.com)$/i;
 
 const LISTING_WORDS =
   /\b(calendar|events?|upcoming|what'?s[- ]on|shows?|performances?|programs?|programming|season|screenings?|classes|courses|workshops?|schedule|series|readings?|concerts?|tickets?)\b/i;
