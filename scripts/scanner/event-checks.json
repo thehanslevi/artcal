@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-10T15:45:45.798Z",
+  "ranAt": "2026-12-10T16:25:03.143Z",
   "rows": {
     "e_791739cee41e": {
       "last": "2026-12-10",
@@ -23,7 +23,7 @@
     },
     "e_347e3569da73": {
       "last": "2026-12-10",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_06b57d357e0c": {
@@ -73,7 +73,7 @@
     },
     "e_bf7fc1c6b63e": {
       "last": "2026-12-10",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_f0ca3511afa5": {
@@ -103,7 +103,7 @@
     },
     "e_90bca46728a0": {
       "last": "2026-12-10",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_9074018dab05": {
@@ -208,7 +208,7 @@
     },
     "e_4c89a58fbee4": {
       "last": "2026-12-10",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_0bdf23885756": {
@@ -223,7 +223,7 @@
     },
     "e_d729b7ceb57a": {
       "last": "2026-12-10",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_a685c70a5dda": {
@@ -253,12 +253,12 @@
     },
     "e_dc5115413432": {
       "last": "2026-12-10",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_beda645c3791": {
       "last": "2026-12-10",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_24a3ec8776e6": {
@@ -268,7 +268,7 @@
     },
     "e_7acff846ad59": {
       "last": "2026-12-10",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_fd76a6c50f6b": {
@@ -292,6 +292,11 @@
       "strikes": 0
     },
     "e_2ea4f32dd65e": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_7bb13a4308d0": {
       "last": "2026-12-10",
       "result": "ok",
       "strikes": 0
@@ -391,20 +396,10 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_707016114026": {
-      "last": "2026-12-10",
-      "result": "unconfirmed",
-      "strikes": 2
-    },
     "e_e8d1fd3e4618": {
       "last": "2026-12-10",
       "result": "ok",
       "strikes": 0
-    },
-    "e_74ba7fd2c73d": {
-      "last": "2026-12-10",
-      "result": "unconfirmed",
-      "strikes": 2
     },
     "e_ca390aeb61bd": {
       "last": "2026-12-10",
@@ -653,7 +648,7 @@
     },
     "e_df0e38b0262a": {
       "last": "2026-12-10",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_af4904051b4b": {
@@ -712,6 +707,11 @@
       "strikes": 0
     },
     "e_ad7d5ede9ba4": {
+      "last": "2026-12-10",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_9564e7810934": {
       "last": "2026-12-10",
       "result": "ok",
       "strikes": 0
@@ -826,11 +826,6 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_b9315067313a": {
-      "last": "2026-12-10",
-      "result": "ok",
-      "strikes": 0
-    },
     "e_ad7c8a00cd7a": {
       "last": "2026-12-10",
       "result": "ok",
@@ -868,7 +863,7 @@
     },
     "e_412b26546ed2": {
       "last": "2026-12-10",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_1779b0e3d667": {
@@ -926,30 +921,15 @@
       "result": "unreachable",
       "strikes": 0
     },
-    "e_21c285dad2bf": {
-      "last": "2026-12-10",
-      "result": "unconfirmed",
-      "strikes": 2
-    },
     "e_b04288423da8": {
-      "last": "2026-12-10",
-      "result": "unreachable",
-      "strikes": 0
-    },
-    "e_e61a6fb25781": {
       "last": "2026-12-10",
       "result": "ok",
       "strikes": 0
     },
-    "e_aadc27637e62": {
+    "e_e61a6fb25781": {
       "last": "2026-12-10",
-      "result": "unconfirmed",
-      "strikes": 2
-    },
-    "e_ac33a72a4c5d": {
-      "last": "2026-12-10",
-      "result": "unconfirmed",
-      "strikes": 2
+      "result": "unreachable",
+      "strikes": 0
     },
     "e_5418218b8b39": {
       "last": "2026-12-10",
@@ -963,8 +943,8 @@
     },
     "e_f84980ef49dc": {
       "last": "2026-12-10",
-      "result": "ok",
-      "strikes": 0
+      "result": "dead",
+      "strikes": 1
     },
     "e_8640e1ceba2c": {
       "last": "2026-12-10",
@@ -1123,8 +1103,8 @@
     },
     "e_328159ca1eb5": {
       "last": "2026-12-10",
-      "result": "unreachable",
-      "strikes": 1
+      "result": "ok",
+      "strikes": 0
     },
     "e_da74bf1aa366": {
       "last": "2026-12-10",
@@ -1153,18 +1133,13 @@
     },
     "e_a7c2bb5cb0c8": {
       "last": "2026-12-10",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_dce4ca2c0038": {
       "last": "2026-12-10",
       "result": "unreachable",
       "strikes": 0
-    },
-    "e_e7a6c23b178c": {
-      "last": "2026-12-10",
-      "result": "unconfirmed",
-      "strikes": 2
     },
     "e_5a879494fa5c": {
       "last": "2026-12-10",
@@ -1258,13 +1233,13 @@
     },
     "e_19a5b0eaece0": {
       "last": "2026-12-10",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_c052ac6667b7": {
       "last": "2026-12-10",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_6bb1b20c1701": {
       "last": "2026-12-10",
@@ -1343,7 +1318,7 @@
     },
     "e_bec21898fbfd": {
       "last": "2026-12-10",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_6821eac1f579": {
@@ -1481,6 +1456,11 @@
       "result": "ok",
       "strikes": 0
     },
+    "e_97b3a6279830": {
+      "last": "2026-12-10",
+      "result": "unconfirmed",
+      "strikes": 1
+    },
     "e_cc4c890644dd": {
       "last": "2026-12-10",
       "result": "ok",
@@ -1498,12 +1478,12 @@
     },
     "e_9320831992ca": {
       "last": "2026-12-10",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_51a678829d3e": {
       "last": "2026-12-10",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_765942b249cd": {
@@ -1523,27 +1503,27 @@
     },
     "e_259707b783a3": {
       "last": "2026-12-10",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_d032490be7bd": {
       "last": "2026-12-10",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_d6fc1bb5bd2f": {
       "last": "2026-12-10",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_caee5a7d86c4": {
       "last": "2026-12-10",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_33d4114e21d0": {
       "last": "2026-12-10",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_45287158d90c": {
@@ -1646,7 +1626,7 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_0b3188258487": {
+    "e_bbeb610a4c58": {
       "last": "2026-12-10",
       "result": "ok",
       "strikes": 0
@@ -1683,7 +1663,7 @@
     },
     "e_34a67e0b9ed1": {
       "last": "2026-12-10",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_1fce74239f6d": {
@@ -1693,18 +1673,18 @@
     },
     "e_67352eec1bf9": {
       "last": "2026-12-10",
-      "result": "unreachable",
-      "strikes": 1
+      "result": "unconfirmed",
+      "strikes": 2
     },
     "e_3ce33f10c6b2": {
       "last": "2026-12-10",
-      "result": "unreachable",
-      "strikes": 1
+      "result": "unconfirmed",
+      "strikes": 2
     },
     "e_29766817ff54": {
       "last": "2026-12-10",
-      "result": "unreachable",
-      "strikes": 1
+      "result": "unconfirmed",
+      "strikes": 2
     },
     "e_87c15ab708c9": {
       "last": "2026-12-10",
@@ -1731,11 +1711,6 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_1e39b1306f1d": {
-      "last": "2026-12-10",
-      "result": "ok",
-      "strikes": 0
-    },
     "e_163833b39a6a": {
       "last": "2026-12-10",
       "result": "ok",
@@ -1746,20 +1721,10 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_b0beaa13b0d2": {
-      "last": "2026-12-10",
-      "result": "ok",
-      "strikes": 0
-    },
     "e_0fe9c1ef3564": {
       "last": "2026-12-10",
       "result": "ok",
       "strikes": 0
-    },
-    "e_6c4d86ae5feb": {
-      "last": "2026-12-10",
-      "result": "unconfirmed",
-      "strikes": 2
     },
     "e_4571f5ec5734": {
       "last": "2026-12-10",
@@ -1786,11 +1751,6 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_317d76b8db6d": {
-      "last": "2026-12-10",
-      "result": "unconfirmed",
-      "strikes": 2
-    },
     "e_6f92e2558fd9": {
       "last": "2026-12-10",
       "result": "ok",
@@ -1804,56 +1764,46 @@
   },
   "remove": [
     {
-      "uid": "e_707016114026",
+      "uid": "e_c052ac6667b7",
       "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
     },
     {
-      "uid": "e_74ba7fd2c73d",
+      "uid": "e_67352eec1bf9",
       "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
     },
     {
-      "uid": "e_21c285dad2bf",
+      "uid": "e_3ce33f10c6b2",
       "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
     },
     {
-      "uid": "e_aadc27637e62",
-      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
-    },
-    {
-      "uid": "e_ac33a72a4c5d",
-      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
-    },
-    {
-      "uid": "e_e7a6c23b178c",
-      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
-    },
-    {
-      "uid": "e_6c4d86ae5feb",
-      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
-    },
-    {
-      "uid": "e_317d76b8db6d",
+      "uid": "e_29766817ff54",
       "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)"
     }
   ],
   "fill": [
     {
-      "uid": "e_e558b2709659",
-      "cost": "$70",
-      "quote": "$70.00",
-      "page": "https://www.alterworkstudios.com/purchase/gilding"
+      "uid": "e_d729b7ceb57a",
+      "cost": "$20",
+      "quote": "Thursday, Dec 10, 2026, 4:00PM Tickets $20",
+      "page": "https://www.juilliard.edu/event/187186/leontyne-price-master-class-series-master-class-lisette-oropesa"
     },
     {
-      "uid": "e_ad7d5ede9ba4",
+      "uid": "e_dc5115413432",
+      "cost": "$22.50–45",
+      "quote": "Thursday, Dec 10, 2026, 7:30PM Tickets $45 | Members $22.50",
+      "page": "https://www.juilliard.edu/event/185401/new-dances-edition-2026"
+    },
+    {
+      "uid": "e_beda645c3791",
       "cost": "FREE",
-      "quote": "admission tickets and may present their digital membership card for free entry!",
-      "page": "https://www.newmuseum.org/event/12-12-2026-2/"
+      "quote": "around the corner from Alice Tully Hall, from 6:15 to 7:15pm. The lecture is free and open to all ticket holders.",
+      "page": "https://www.juilliard.edu/event/185971/axiom"
     },
     {
-      "uid": "e_b963707fc7e1",
-      "cost": "$40",
-      "quote": "Round Robin Portrait Drawing $40.00",
-      "page": "https://www.alterworkstudios.com/purchase/portrait"
+      "uid": "e_b04288423da8",
+      "cost": "$22.50–45",
+      "quote": "Sunday, Dec 13, 2026, 3:00PM Tickets $45 | Members $22.50",
+      "page": "https://www.juilliard.edu/event/185421/new-dances-edition-2026"
     }
   ],
   "filled": [
@@ -2287,6 +2237,18 @@
     {
       "uid": "e_34a67e0b9ed1",
       "cost": "$15–19.95"
+    },
+    {
+      "uid": "e_e558b2709659",
+      "cost": "$70"
+    },
+    {
+      "uid": "e_ad7d5ede9ba4",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_b963707fc7e1",
+      "cost": "$40"
     }
   ],
   "declined": [],
