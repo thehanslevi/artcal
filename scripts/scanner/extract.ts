@@ -39,7 +39,7 @@ Rules:
 - Skip past events (before today's date).
 - Return at most 30 events, prioritizing the earliest upcoming dates.
 - Only public arts programming that this venue presents or hosts in New York City: performances, screenings, readings, exhibitions and openings, talks, and art or craft classes and workshops.
-- Skip everything else a page lists: room rentals, holds and private bookings; religious services, prayer and meditation groups; recovery and support groups; dating, singles, networking events and parties; yoga, breathwork, sound baths and fitness; member, staff or working-group meetings, open houses, orientations and admissions events; markets and fundraising drives; children's programs; and events in other cities (a booking platform's other organizers, "nearby" or "featured" events).
+- Skip everything else a page lists: room rentals, holds and private bookings; religious services, prayer and meditation groups; recovery and support groups; dating, singles, networking events and parties; yoga, breathwork, sound baths and fitness; member, staff or working-group meetings, open houses, orientations and admissions events; markets and fundraising drives; children's and family programs; pottery and ceramics classes; and events in other cities (a booking platform's other organizers, "nearby" or "featured" events).
 - The title is the event's name, never a date or weekday.
 
 Category (pick one, given the venue's usual focus):

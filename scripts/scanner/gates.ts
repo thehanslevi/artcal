@@ -11,14 +11,14 @@ import { regularScreening } from "./cinema.ts";
 // (story times, "Art for Tots", toddler classes) is a whole separate world and
 // was never the point, so it's rejected at the gate rather than scrubbed later.
 export const KIDS_RE =
-  /\b(kids?|tots?|toddlers?|babies|baby|preschool|pre-?k|nursery|children'?s?|story ?time|ages?:?\s*\d|for teens|little ones|munchkins?|socrateens|teens?|young people'?s?|youth)\b/i;
+  /\b(kids?|tots?|toddlers?|babies|baby|preschool|pre-?k|nursery|children'?s?|story ?time|ages?:?\s*\d|for teens|little ones|munchkins?|socrateens|teens?|young people'?s?|youth|(for|&|and) famil(y|ies)|family (day|days|show|program|programs|workshop|workshops|night|village|dance|art|festival|fun|concert|studio|sunday|saturday|matinee|series|tour)|en familia|for all ages|all[- ]ages (art|artmaking|art-making|family|workshop|class|brunch))\b/i;
 
 // Art Cal is about being in an NYC room. Anything you watch or attend from home
 // — a stream, a livestream, a webinar, a virtual class, a TV special — is gated.
 // A title marker ("… (livestream)", "(virtual)", "stand-up special") or an
 // online location both count. Kept off bare "broadcast"/"TV" so it doesn't
 // catch an in-person night like Wonderville's "FORT90 BROADCAST SYSTEM".
-const STREAMING_RE =
+export const STREAMING_RE =
   /\b(livestream(ed|ing)?|streaming|webinar)\b|\((?:virtual|online|recorded|streaming[^)]*)\)|\b(online|virtual)\s+(workshop|class|session|info session|event|talk|reading|course)s?\b|\bstand-?up special\b|watch party|bandcamp friday|\bon (netflix|hulu|hallmark|hbo|peacock|disney\+?)\b/i;
 
 // Things a venue lists that aren't art: the bar's karaoke and trivia, its
@@ -36,7 +36,7 @@ export const ELSEWHERE_RE =
 // pottery and ceramics, jewelry and metalsmithing, shoemaking. Only classes
 // (mode "make"): a ceramics exhibition or an artist's talk still passes.
 export const CRAFT_CLASS_RE =
-  /\b(pottery|potter'?s|ceramics?|clay|wheel[- ]?throw(n|ing)?|on the wheel|(intro(duction)? to|beginner|beginning|basic|open) (the )?wheel|wheel (class|course|basics|101|series|session|bootcamp|intensive|workshop)|hand[- ]?build(ing)?|handbuilt|make an? (\w+ )?(mug|bowl|plate|vase|planter)s?|glaz(e|es|ing)|raku|slip[- ]?cast(ing)?|pinch pots?|jewel(l)?ry|jeweler|metalsmith(ing)?|silversmith(ing)?|goldsmith|enamel(l)?ing|lost[- ]wax|ring[- ]making|stone setting|bezels?|earrings?|gem ?stones?|shoe ?making|shoemaker|sneakers?|cobbl(er|ing)|slippers?|boot[- ]making|mules?)\b/i;
+  /\b(pottery|potter'?s|ceramics?|ceramicists?|porcelain|stoneware|earthenware|clay|wheel|wheel[- ]?throw(n|ing)?|on the wheel|(intro(duction)? to|beginner|beginning|basic|open) (the )?wheel|wheel (class|course|basics|101|series|session|bootcamp|intensive|workshop)|hand[- ]?build(ing)?|handbuilt|make an? (\w+ )?(mug|bowl|plate|vase|planter)s?|glaz(e|es|ing)|raku|slip[- ]?cast(ing)?|pinch pots?|jewel(l)?ry|jeweler|metalsmith(ing)?|silversmith(ing)?|goldsmith|enamel(l)?ing|lost[- ]wax|ring[- ]making|stone setting|bezels?|earrings?|gem ?stones?|shoe ?making|shoemaker|sneakers?|cobbl(er|ing)|slippers?|boot[- ]making|mules?)\b/i;
 
 export function unwantedCraftClass(e: { event: string; mode: string }): boolean {
   return e.mode === "make" && CRAFT_CLASS_RE.test(e.event);
