@@ -21,7 +21,7 @@ import { canonicalVenueName, isScannedVenue, scannedVenueFor, scannedVenueNamed 
 import { VENUES } from "./scanner/venues.ts";
 import { placeOf } from "./scanner/merge.ts";
 import { stripVenuePrefix } from "../src/lib/venue.ts";
-import { DATE_TITLE_RE, ELSEWHERE_RE, NOT_ART_RE, unwantedCraftClass } from "./scanner/gates.ts";
+import { DATE_TITLE_RE, ELSEWHERE_RE, KIDS_RE, NOT_ART_RE, unwantedCraftClass } from "./scanner/gates.ts";
 import { offCalendar } from "./scanner/off-calendar.ts";
 import { regularScreening } from "./scanner/cinema.ts";
 
@@ -49,18 +49,8 @@ function whyRemove(e: CalEvent): string | null {
   if (NOT_ART_RE.test(e.event)) return "Not an art event (a venue's bar night, closure or pop-up)";
   if (ELSEWHERE_RE.test(e.event) || ELSEWHERE_RE.test(e.where)) return "Not in New York City";
   if (DATE_TITLE_RE.test(e.event)) return "Title is only a date: the listing's name wasn't read";
+  if (KIDS_RE.test(e.event)) return "Children's programming";
   return null;
-}
-
-// A past listing read as next year's ("Dec 9" read on Dec 10 became Dec 9
-// 2027). More than seven months out with no sign of that year on its link is
-// one of those; they come off without being recorded, so a real one returns.
-function misdated(e: CalEvent): boolean {
-  const d = parseEventDate(e.date);
-  if (!d) return false;
-  const horizon = new Date(today);
-  horizon.setMonth(horizon.getMonth() + 7);
-  return d > horizon && !(e.url ?? "").includes(String(d.getFullYear()));
 }
 
 // One name per venue on what's stored, too (see venue-identity.ts): an event
@@ -95,14 +85,6 @@ for (const e of data.weeks.flatMap((w) => w.events)) {
   console.log(`remove  ${e.date.padEnd(11)} ${e.event} · ${e.venue ?? e.where}\n        ${why}`);
 }
 
-let misread = 0;
-for (const e of data.weeks.flatMap((w) => w.events)) {
-  if (!upcoming(e) || gone.has(e) || !misdated(e)) continue;
-  gone.add(e);
-  misread += 1;
-  console.log(`drop    ${e.date.padEnd(11)} ${e.event} · ${e.venue ?? e.where} (a past listing read as next year)`);
-}
-
 // A cinema's ordinary showtimes come off without being recorded as removed:
 // the gate keeps them out, and a showtime that later gains a Q&A can return.
 let screenings = 0;
@@ -133,5 +115,5 @@ if (!dry && (gone.size || renamed)) {
 }
 console.log(
   `${dry ? "Would take" : "Took"} ${gone.size} upcoming events off: ` +
-    `${gone.size - dropped.length - screenings - misread} removed for good, ${dropped.length} over a venue's share, ${screenings} regular screenings, ${misread} misdated; ${renamed} venue names tidied.`,
+    `${gone.size - dropped.length - screenings} removed for good, ${dropped.length} over a venue's share, ${screenings} regular screenings; ${renamed} venue names tidied.`,
 );
