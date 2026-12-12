@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-12T05:35:34.683Z",
+  "ranAt": "2026-12-12T18:22:19.053Z",
   "rows": {
     "e_4347fc4e4a26": {
       "last": "2026-12-12",
@@ -179,7 +179,7 @@
     "e_4ace93126d85": {
       "last": "2026-12-12",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_55439e90bffd": {
       "last": "2026-12-12",
@@ -193,7 +193,7 @@
     },
     "e_df0e38b0262a": {
       "last": "2026-12-12",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_af4904051b4b": {
@@ -286,6 +286,86 @@
       "result": "unreachable",
       "strikes": 0
     },
+    "e_1a7f498f7d1b": {
+      "last": "2026-12-12",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_1d51e259f70f": {
+      "last": "2026-12-12",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_b3255a6f716e": {
+      "last": "2026-12-12",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_ec89a87548cc": {
+      "last": "2026-12-12",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_66044241221d": {
+      "last": "2026-12-12",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_1abcf6b03596": {
+      "last": "2026-12-12",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_941ac8061353": {
+      "last": "2026-12-12",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_f5893fae24d9": {
+      "last": "2026-12-12",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_4531ec6fe6d2": {
+      "last": "2026-12-12",
+      "result": "unconfirmed",
+      "strikes": 1
+    },
+    "e_0e29823b8ba8": {
+      "last": "2026-12-12",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_560e183e82e1": {
+      "last": "2026-12-12",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_88a9e2ee86a1": {
+      "last": "2026-12-12",
+      "result": "unconfirmed",
+      "strikes": 1
+    },
+    "e_db108ffa7537": {
+      "last": "2026-12-12",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_60b76c4f6585": {
+      "last": "2026-12-12",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_ddfb6e976849": {
+      "last": "2026-12-12",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_bf03a26765d6": {
+      "last": "2026-12-12",
+      "result": "ok",
+      "strikes": 0
+    },
     "e_dba865770b18": {
       "last": "2026-12-12",
       "result": "ok",
@@ -339,11 +419,6 @@
     "e_b70b9aec4a0e": {
       "last": "2026-12-12",
       "result": "ok",
-      "strikes": 0
-    },
-    "e_f544f6781499": {
-      "last": "2026-12-12",
-      "result": "unreachable",
       "strikes": 0
     },
     "e_e692f57e9562": {
@@ -406,14 +481,9 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_a06079855d2a": {
-      "last": "2026-12-12",
-      "result": "unreachable",
-      "strikes": 0
-    },
     "e_412b26546ed2": {
       "last": "2026-12-12",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_1779b0e3d667": {
@@ -424,11 +494,6 @@
     "e_047a2b738b70": {
       "last": "2026-12-12",
       "result": "unreachable",
-      "strikes": 0
-    },
-    "e_4d66c8943dce": {
-      "last": "2026-12-12",
-      "result": "ok",
       "strikes": 0
     },
     "e_464c77dc1834": {
@@ -476,27 +541,7 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_f84980ef49dc": {
-      "last": "2026-12-12",
-      "result": "dead",
-      "strikes": 2
-    },
     "e_8640e1ceba2c": {
-      "last": "2026-12-12",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_03e9d95ef814": {
-      "last": "2026-12-12",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_681869297df1": {
-      "last": "2026-12-12",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_cd8099751d71": {
       "last": "2026-12-12",
       "result": "ok",
       "strikes": 0
@@ -504,12 +549,27 @@
     "e_c70028ab616e": {
       "last": "2026-12-12",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_69772be4084b": {
       "last": "2026-12-12",
       "result": "ok",
       "strikes": 0
+    },
+    "e_bd22b655cb24": {
+      "last": "2026-12-12",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_97caa1d5bfc5": {
+      "last": "2026-12-12",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_59ea9a27a783": {
+      "last": "2026-12-12",
+      "result": "unconfirmed",
+      "strikes": 1
     },
     "e_33d23d5fa6f5": {
       "last": "2026-12-12",
@@ -544,7 +604,7 @@
     "e_f1ef9aed3fff": {
       "last": "2026-12-12",
       "result": "dead",
-      "strikes": 1
+      "strikes": 2
     },
     "e_e1bbb73088d2": {
       "last": "2026-12-12",
@@ -553,7 +613,7 @@
     },
     "e_bd76eb17cfa1": {
       "last": "2026-12-12",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_ab890f2ad1a0": {
@@ -587,6 +647,16 @@
       "strikes": 0
     },
     "e_7555b4495d89": {
+      "last": "2026-12-12",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_396c6a3bf866": {
+      "last": "2026-12-12",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_c47d84218b25": {
       "last": "2026-12-12",
       "result": "ok",
       "strikes": 0
@@ -716,6 +786,21 @@
       "result": "unreachable",
       "strikes": 0
     },
+    "e_2bebbad69aa0": {
+      "last": "2026-12-12",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_d3a5b8c4bfac": {
+      "last": "2026-12-12",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_a190289a23ed": {
+      "last": "2026-12-12",
+      "result": "unreachable",
+      "strikes": 0
+    },
     "e_3170449e35a6": {
       "last": "2026-12-12",
       "result": "ok",
@@ -783,12 +868,7 @@
     },
     "e_8b42a379bdc0": {
       "last": "2026-12-12",
-      "result": "ok",
-      "strikes": 0
-    },
-    "e_19a5b0eaece0": {
-      "last": "2026-12-12",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_6bb1b20c1701": {
@@ -802,6 +882,11 @@
       "strikes": 0
     },
     "e_86dba0cf0779": {
+      "last": "2026-12-12",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_4daf2cfd439d": {
       "last": "2026-12-12",
       "result": "ok",
       "strikes": 0
@@ -888,6 +973,16 @@
     },
     "e_7da4d6608763": {
       "last": "2026-12-12",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_6397d0afc8ed": {
+      "last": "2026-12-12",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_73fd064524c6": {
+      "last": "2026-12-12",
       "result": "ok",
       "strikes": 0
     },
@@ -898,7 +993,7 @@
     },
     "e_6d1d06c50acf": {
       "last": "2026-12-12",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_0bad4d393e55": {
@@ -1016,6 +1111,11 @@
       "result": "ok",
       "strikes": 0
     },
+    "e_cc7e60479ad5": {
+      "last": "2026-12-12",
+      "result": "ok",
+      "strikes": 0
+    },
     "e_cc4c890644dd": {
       "last": "2026-12-12",
       "result": "ok",
@@ -1028,12 +1128,12 @@
     },
     "e_9320831992ca": {
       "last": "2026-12-12",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_51a678829d3e": {
       "last": "2026-12-12",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_765942b249cd": {
@@ -1053,27 +1153,27 @@
     },
     "e_259707b783a3": {
       "last": "2026-12-12",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_d032490be7bd": {
       "last": "2026-12-12",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_d6fc1bb5bd2f": {
       "last": "2026-12-12",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_caee5a7d86c4": {
       "last": "2026-12-12",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_33d4114e21d0": {
       "last": "2026-12-12",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_45287158d90c": {
@@ -1134,6 +1234,11 @@
     "e_aaea4e563416": {
       "last": "2026-12-12",
       "result": "unreachable",
+      "strikes": 0
+    },
+    "e_8098cc27413d": {
+      "last": "2026-12-12",
+      "result": "ok",
       "strikes": 0
     },
     "e_056240e7ea36": {
@@ -1218,7 +1323,7 @@
     },
     "e_118eab2f19da": {
       "last": "2026-12-12",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_dd4100ec922c": {
@@ -1228,12 +1333,17 @@
     },
     "e_34a67e0b9ed1": {
       "last": "2026-12-12",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_1fce74239f6d": {
       "last": "2026-12-12",
       "result": "ok",
+      "strikes": 0
+    },
+    "e_95f31cebf84a": {
+      "last": "2026-12-12",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_87c15ab708c9": {
@@ -1261,11 +1371,6 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_50960d7f6409": {
-      "last": "2026-12-12",
-      "result": "unreachable",
-      "strikes": 0
-    },
     "e_4571f5ec5734": {
       "last": "2026-12-12",
       "result": "ok",
@@ -1289,96 +1394,77 @@
   },
   "remove": [
     {
-      "uid": "e_f84980ef49dc",
+      "uid": "e_4ace93126d85",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-12)"
+    },
+    {
+      "uid": "e_c70028ab616e",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-12)"
+    },
+    {
+      "uid": "e_f1ef9aed3fff",
       "why": "Its page was gone on 2 checks in a row (last 2026-12-12)"
     }
   ],
   "fill": [
     {
-      "uid": "e_9e90012a5c74",
-      "cost": "FREE",
-      "quote": "Become a member today! Join now to enjoy early access to exhibitions and events, unlimited free admission, guest privileges, and more.",
-      "page": "https://whitney.org/events/closer-look-fall2026"
+      "uid": "e_df0e38b0262a",
+      "cost": "$48–65",
+      "quote": "Pricing Early entry admission and Meet & Greet with Adam Gidwitz tickets are $65* General admission tickets are $48**",
+      "page": "https://publictheater.org/productions/season/2627/family-programming/grimm-grimmer-grimmest/"
     },
     {
-      "uid": "e_03e9d95ef814",
+      "uid": "e_1a7f498f7d1b",
       "cost": "FREE",
       "quote": "Become a member today! Join now to enjoy early access to exhibitions and events, unlimited free admission, guest privileges, and more.",
-      "page": "https://whitney.org/events/member-morning-lichtenstein"
+      "page": "https://whitney.org/events/exhibition-tour-lichtenstein"
     },
     {
-      "uid": "e_681869297df1",
+      "uid": "e_ec89a87548cc",
+      "cost": "$5",
+      "quote": "Open \"Chilluminati\" Session $5.00",
+      "page": "https://sutrapro.com/modega/checkout/6Mq42JNr27bpwpmObBXp"
+    },
+    {
+      "uid": "e_560e183e82e1",
+      "cost": "FREE",
+      "quote": "Check on the Orchestra level, House Left. Receivers are available free of charge, but guests will be asked to leave a form of ID",
+      "page": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker"
+    },
+    {
+      "uid": "e_bf03a26765d6",
+      "cost": "FREE",
+      "quote": "Get Tickets This event is free with museum admission. No RSVP required for ICP",
+      "page": "https://www.icp.org/events/educator-led-exhibition-tour-december-12"
+    },
+    {
+      "uid": "e_bd22b655cb24",
       "cost": "FREE",
       "quote": "is free to all visitors every second Sunday of the month. Though admission is free, tickets are required and capacity is extremely … Join now to enjoy early access to exhibitions and events, unlimited free admission, guest privileges, and m",
-      "page": "https://whitney.org/events/all-ages-artmaking-sky-remix-collage"
+      "page": "https://whitney.org/events/all-ages-printmaking-dec13"
     },
     {
-      "uid": "e_cd8099751d71",
+      "uid": "e_97caa1d5bfc5",
       "cost": "FREE",
-      "quote": "Become a member today! Join now to enjoy early access to exhibitions and events, unlimited free admission, guest privileges, and more.",
-      "page": "https://whitney.org/events/untitled-america-exb-tour-fss"
+      "quote": "Make a Reservation Free and open to all. Seating is first come first served, but proof of",
+      "page": "https://publictheater.org/productions/season/2627/misc/hope-light/"
     },
     {
-      "uid": "e_69772be4084b",
-      "cost": "FREE",
-      "quote": "is free to all visitors every second Sunday of the month. Though admission is free, tickets are required and capacity is extremely … Join now to enjoy early access to exhibitions and events, unlimited free admission, guest privileges, and m",
-      "page": "https://whitney.org/events/double-take-dec2026"
+      "uid": "e_d3a5b8c4bfac",
+      "cost": "$25",
+      "quote": "Ticket Price $25.00",
+      "page": "https://luma.com/c58pplov?lm_source=embed"
     },
     {
-      "uid": "e_ac38c0c3b664",
-      "url": "https://www.wonderville.nyc/events/the-fort90-film-club-12-14-26",
-      "replaces": "https://wonderville.nyc/events"
+      "uid": "e_73fd064524c6",
+      "cost": "$15",
+      "quote": "Tickets - $15",
+      "page": "https://us.list-manage.com/nzNZgz1WTjD?e=129b4752c2&c2id=3816fdfc8cdd853035f13602e5a82047"
     },
     {
-      "uid": "e_c3abb12bbd60",
-      "url": "https://www.theclementecenter.org/calendar/of-the-isthmus-del-istmo",
-      "replaces": "https://www.theclementecenter.org/"
-    },
-    {
-      "uid": "e_c87c334b0051",
-      "url": "https://www.wonderville.nyc/events/bloons-td-bash",
-      "replaces": "https://wonderville.nyc/events"
-    },
-    {
-      "uid": "e_8e580d3113a3",
-      "cost": "$8–16",
-      "quote": "Members: $8 General: $16",
-      "page": "https://www.dctvny.org/s/firehouse-film/from-dust-we-spin-MCSJ4QG2MKEZCURPTW3NKT276TOQ"
-    },
-    {
-      "uid": "e_d4812574c3e9",
-      "cost": "FREE",
-      "quote": "Admission is free.",
-      "page": "https://elconsuladonyc.org/news/co-lab-group-show-el-consulado-fat-cat-fab-lab/?utm_source=luma"
-    },
-    {
-      "uid": "e_d4fe07d5db60",
-      "url": "https://www.wonderville.nyc/events/spectrum-12-19-26",
-      "replaces": "https://wonderville.nyc/events"
-    },
-    {
-      "uid": "e_722085a598e9",
-      "url": "https://www.delightfactorynyc.com/events/df5-art-and-vinyl",
-      "replaces": "https://www.delightfactorynyc.com/events"
-    },
-    {
-      "uid": "e_8072c9147224",
-      "url": "https://www.delightfactorynyc.com/events/by-little-u",
-      "replaces": "https://www.delightfactorynyc.com/events"
-    },
-    {
-      "uid": "e_682dfe8faf27",
-      "cost": "$7–15",
-      "url": "https://www.maysles.org/calendar/sunday-with-genet-cinema-desire-and-revolt",
-      "replaces": "https://maysles.org/calendar",
-      "quote": "TICKETS ADMISSION $15 / REDUCED $7",
-      "page": "https://www.maysles.org/calendar/sunday-with-genet-cinema-desire-and-revolt"
-    },
-    {
-      "uid": "e_71e389bdb8dd",
-      "cost": "$500",
-      "quote": "The Secret World of Arias with a Twist VIP Experience — $500 Premium Ticket",
-      "page": "https://here.org/shows/arias-with-a-twist-2026/"
+      "uid": "e_8098cc27413d",
+      "url": "https://www.judson.org/calendar/peoples-voice-cafe-12-19-26",
+      "replaces": "https://www.judson.org/calendar"
     }
   ],
   "filled": [
@@ -1504,10 +1590,6 @@
     {
       "uid": "e_793613d36cc1",
       "cost": "$165"
-    },
-    {
-      "uid": "e_a06079855d2a",
-      "cost": "$24"
     },
     {
       "uid": "e_d6fc1bb5bd2f",
@@ -1654,6 +1736,56 @@
       "cost": "$22.50–45"
     }
   ],
-  "declined": [],
+  "declined": [
+    {
+      "uid": "e_9e90012a5c74",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_69772be4084b",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_ac38c0c3b664",
+      "url": "https://www.wonderville.nyc/events/the-fort90-film-club-12-14-26"
+    },
+    {
+      "uid": "e_c3abb12bbd60",
+      "url": "https://www.theclementecenter.org/calendar/of-the-isthmus-del-istmo"
+    },
+    {
+      "uid": "e_c87c334b0051",
+      "url": "https://www.wonderville.nyc/events/bloons-td-bash"
+    },
+    {
+      "uid": "e_8e580d3113a3",
+      "cost": "$8–16"
+    },
+    {
+      "uid": "e_d4812574c3e9",
+      "cost": "FREE"
+    },
+    {
+      "uid": "e_d4fe07d5db60",
+      "url": "https://www.wonderville.nyc/events/spectrum-12-19-26"
+    },
+    {
+      "uid": "e_722085a598e9",
+      "url": "https://www.delightfactorynyc.com/events/df5-art-and-vinyl"
+    },
+    {
+      "uid": "e_8072c9147224",
+      "url": "https://www.delightfactorynyc.com/events/by-little-u"
+    },
+    {
+      "uid": "e_682dfe8faf27",
+      "cost": "$7–15",
+      "url": "https://www.maysles.org/calendar/sunday-with-genet-cinema-desire-and-revolt"
+    },
+    {
+      "uid": "e_71e389bdb8dd",
+      "cost": "$500"
+    }
+  ],
   "verifiedOn": "2026-12-12"
 }
