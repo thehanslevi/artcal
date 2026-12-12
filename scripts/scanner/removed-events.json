@@ -6178,5 +6178,25 @@
     "uid": "e_444c4f913f37",
     "why": "Not an art event (a venue's bar night, closure or pop-up)",
     "removedOn": "2026-12-12"
+  },
+  {
+    "day": "Sun",
+    "date": "Dec 13",
+    "event": "Denim Repair & Embellishment",
+    "where": "AlterWork Studios, Long Island City",
+    "cost": "TBD",
+    "category": "making",
+    "flag": null,
+    "mode": "make",
+    "start": "14:00",
+    "end": null,
+    "note": null,
+    "url": "https://www.alterworkstudios.com/purchase/denim",
+    "venue": "AlterWork Studios",
+    "neighborhood": "Long Island City",
+    "address": "40-20 22nd St",
+    "uid": "e_f84980ef49dc",
+    "why": "Its page was gone on 2 checks in a row (last 2026-12-12)",
+    "removedOn": "2026-12-12"
   }
 ]
