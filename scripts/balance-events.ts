@@ -21,7 +21,7 @@ import { canonicalVenueName, isScannedVenue, scannedVenueFor, scannedVenueNamed 
 import { VENUES } from "./scanner/venues.ts";
 import { placeOf } from "./scanner/merge.ts";
 import { stripVenuePrefix } from "../src/lib/venue.ts";
-import { DATE_TITLE_RE, ELSEWHERE_RE, KIDS_RE, NOT_ART_RE, unwantedCraftClass } from "./scanner/gates.ts";
+import { DATE_TITLE_RE, ELSEWHERE_RE, KIDS_RE, NOT_ART_RE, STREAMING_RE, unwantedCraftClass } from "./scanner/gates.ts";
 import { offCalendar } from "./scanner/off-calendar.ts";
 import { regularScreening } from "./scanner/cinema.ts";
 
@@ -50,6 +50,7 @@ function whyRemove(e: CalEvent): string | null {
   if (ELSEWHERE_RE.test(e.event) || ELSEWHERE_RE.test(e.where)) return "Not in New York City";
   if (DATE_TITLE_RE.test(e.event)) return "Title is only a date: the listing's name wasn't read";
   if (KIDS_RE.test(e.event)) return "Children's programming";
+  if (STREAMING_RE.test(e.event)) return "Online, not in a room in New York";
   return null;
 }
 
