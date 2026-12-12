@@ -48,9 +48,14 @@ export function formatEventDate(y: number, monthIndex: number, day: number): str
 
 /**
  * A date read off a page without its year ("Jan 23") means its next
- * occurrence: this year's, unless that has passed, then next year's.
+ * occurrence: this year's, unless that passed long enough ago that the page
+ * must mean next year's. One that passed within the last four months is a
+ * past listing still on the page: "Dec 9" read on Dec 10 is yesterday, not
+ * next December (Dec 2026: a run of past shows landed in Dec 2027).
  * A date that already names its year is left alone.
  */
+const RECENT_PAST_DAYS = 120;
+
 export function resolveUpcomingDate(dateStr: string, from: Date): string | null {
   const parts = dateStr.trim().split(/\s+/);
   const m = MONTHS[parts[0] ?? ""];
@@ -63,7 +68,8 @@ export function resolveUpcomingDate(dateStr: string, from: Date): string | null 
   }
   let y = from.getFullYear();
   const startOfFrom = new Date(from.getFullYear(), from.getMonth(), from.getDate());
-  if (new Date(y, m, d) < startOfFrom) y += 1;
+  const graceStart = new Date(startOfFrom.getTime() - RECENT_PAST_DAYS * MS_PER_DAY);
+  if (new Date(y, m, d) < graceStart) y += 1;
   return formatEventDate(y, m, d);
 }
 

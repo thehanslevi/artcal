@@ -122,7 +122,7 @@ async function main(): Promise<void> {
         const gate = runGate(c);
         const tooMany = gate.pass ? admit(c.event) : null;
         if (gate.pass && !tooMany) {
-          accepted.push(c.event);
+          accepted.push({ ...c.event, sourceVenue: venue.name } as CalEvent);
           perVenue[venue.name].accepted += 1;
         } else {
           rejected.push({

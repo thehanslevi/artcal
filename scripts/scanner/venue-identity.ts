@@ -1,6 +1,7 @@
 import type { CalEvent } from "../../src/types.ts";
 import { hostOf } from "../../src/lib/host.ts";
-import { VENUES } from "./venues.ts";
+import { VENUES, type Venue } from "./venues.ts";
+import { PLATFORM_HOST_RE } from "./page-text.ts";
 
 /**
  * One venue, one name. The model writes `where` however the page does, so
@@ -17,7 +18,9 @@ const HOST_TO_VENUE: Map<string, string> = (() => {
   for (const v of VENUES) {
     for (const u of [v.url, ...(v.altSources ?? []).map((a) => a.url)]) {
       const h = hostOf(u);
-      if (!h) continue;
+      // A booking platform (luma.com, eventbrite.com) hosts everyone, even
+      // when only one scanned venue's page is on it.
+      if (!h || PLATFORM_HOST_RE.test(h)) continue;
       const names = seen.get(h) ?? new Set<string>();
       names.add(v.name);
       seen.set(h, names);
@@ -59,4 +62,63 @@ export function canonicalVenueName(venue: string, url: string | null | undefined
 /** Whose share of the calendar an event counts against. */
 export function balanceKey(e: CalEvent): string {
   return (scannedVenueFor(e.url) ?? squash(withoutAddress(e.venue || e.where.split(",")[0] || ""))).toLowerCase();
+}
+
+// Words too common to tell two venues apart ("Brooklyn", "Center", "Arts").
+const GENERIC_WORDS = new Set([
+  "the", "and", "for", "nyc", "new", "york", "brooklyn", "queens", "manhattan", "bronx", "harlem",
+  "art", "arts", "center", "centre", "church", "museum", "studio", "studios", "house", "foundation",
+  "gallery", "library", "space", "school", "theater", "theatre", "hall", "music", "film", "society",
+  "room", "presents", "project", "public", "community", "workshop", "lab", "laboratory", "street",
+  "park", "city", "square", "garden", "island", "lincoln", "jamaica", "performing", "bushwick",
+]);
+
+const wordsOf = (name: string): string[] =>
+  name.toLowerCase().replace(/\([^)]*\)/g, " ").replace(/['’]s\b/g, "").split(/[^a-z0-9]+/).filter((w) => w && !["the", "of", "nyc", "at"].includes(w));
+
+/** Every word of one name is in the other: "Caveat" / "Caveat NYC", "ErF" / "ERF Gallery". */
+function sameWords(a: string, b: string): boolean {
+  const wa = wordsOf(a), wb = new Set(wordsOf(b));
+  const wbArr = [...wb], waSet = new Set(wa);
+  return (wa.length > 0 && wa.every((w) => wb.has(w))) || (wbArr.length > 0 && wbArr.every((w) => waSet.has(w)));
+}
+
+function distinctiveWords(name: string): string[] {
+  return name
+    .toLowerCase()
+    .replace(/\([^)]*\)/g, " ")
+    .split(/[^a-z0-9]+/)
+    .filter((w) => w.length >= 4 && !GENERIC_WORDS.has(w));
+}
+
+/**
+ * Whether a page's own spelling of where an event is ("Judson Meeting Room",
+ * "Caveat NYC", "34 W 37th St") is the venue that was scanned. A street
+ * address, a variant of the name, or a room inside it is; a different named
+ * place ("Hex House" on Wavefield's page, for a field trip) isn't.
+ */
+export function isScannedVenue(extracted: string, scanned: string): boolean {
+  const e = withoutAddress(extracted.trim());
+  if (!e || /^\d/.test(e)) return true;
+  if (sameWords(e, scanned)) return true;
+  const words = new Set(wordsOf(e));
+  return distinctiveWords(scanned).some((w) => words.has(w));
+}
+
+/** The scanned venue an event belongs to, given the venue whose page it came from. */
+export function venueOfSource(extracted: string, source: string | null | undefined): Venue | null {
+  if (!source) return null;
+  const v = VENUES.find((x) => x.name === source);
+  return v && isScannedVenue(extracted, v.name) ? v : null;
+}
+
+/** For stored events: the one scanned venue this name is a spelling of, if exactly one. */
+export function scannedVenueNamed(name: string): Venue | null {
+  if (!name || /^\d/.test(name.trim())) return null;
+  const se = squash(withoutAddress(name));
+  const exact = VENUES.filter((v) => squash(v.name.replace(/\([^)]*\)/g, "")) === se);
+  if (exact.length === 1) return exact[0]!;
+  // No website to go on, so only the same words, not one shared word.
+  const hits = VENUES.filter((v) => sameWords(withoutAddress(name), v.name));
+  return hits.length === 1 ? hits[0]! : null;
 }

@@ -72,3 +72,10 @@ test("stripVenuePrefix leaves a connector-led remainder alone", () => {
     "Film Forum Presents White Nights",
   );
 });
+
+test("the venue signing off a title comes off", async () => {
+  const { stripVenuePrefix } = await import("./venue.ts");
+  assert.equal(stripVenuePrefix("Sunday Sounds — Judson", "Judson Memorial Church"), "Sunday Sounds");
+  assert.equal(stripVenuePrefix("Of the isthmus | Del istmo — #TheClemente | The Clemente", "Clemente Center"), "Of the isthmus | Del istmo");
+  assert.equal(stripVenuePrefix("Rush Hour Performance | Brahms and Dvořák", "The Juilliard School"), "Rush Hour Performance | Brahms and Dvořák");
+});
