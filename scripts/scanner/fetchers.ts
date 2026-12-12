@@ -1,4 +1,5 @@
 import type { Browser } from "playwright";
+import { pageText } from "./page-text.ts";
 
 export type FetchStrategy = "static" | "playwright";
 
@@ -69,6 +70,20 @@ export const BOOKING_FRAME_RE =
   /acuityscheduling|fareharbor|hisawyer|mindbodyonline|healcode|momence|luma\.com|lu\.ma|sutrapro|eventbrite|tockify|withfriends|dice\.fm|calendar\.google|google\.com\/calendar|bookeo|punchpass|arketa|vagaro|wellnessliving|marianatek|simplybook|setmore|squareup|square\.site|ticketleap|showclix|ovationtix|humanitix|pools\.events|meetup\.com/i;
 
 /**
+ * A booking widget's frame, judged by its own address (host and path), not
+ * its query: Stripe's payment frame on Sutra Pro carries
+ * "parentOrigin=https://sutrapro.com" and was read as the schedule.
+ */
+export function isBookingFrame(frameUrl: string): boolean {
+  try {
+    const u = new URL(frameUrl);
+    return BOOKING_FRAME_RE.test(u.hostname + u.pathname);
+  } catch {
+    return false;
+  }
+}
+
+/**
  * Render a page for reading rather than parsing: the standing-offerings pass
  * wants what a visitor sees (prices, schedules), which on Wix and Squarespace
  * exists only after hydration and never in structured markup.
@@ -100,7 +115,7 @@ export async function renderPage(url: string): Promise<RenderedPage> {
     }));
     let combined = text;
     for (const frame of page.frames()) {
-      if (frame === page.mainFrame() || !BOOKING_FRAME_RE.test(frame.url())) continue;
+      if (frame === page.mainFrame() || !isBookingFrame(frame.url())) continue;
       const inner = await frame
         .evaluate(() => document.body?.innerText ?? "")
         .catch(() => "");
@@ -144,10 +159,12 @@ async function fetchHtmlPlaywright(url: string): Promise<string | null> {
     await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight)).catch(() => {});
     await page.waitForTimeout(1500);
     // Booking apps (Sutra Pro for Mover's Bodega) paint the schedule a few
-    // seconds after load: on a near-empty page, wait up to 8s more for text.
+    // seconds after load: while the page reads as near-empty, wait up to 8s
+    // more. Counted as the scanner reads it (pageText), since the browser's
+    // own counts include script code and said the page was full.
     for (let i = 0; i < 8; i++) {
-      const len = await page.evaluate(() => document.body?.innerText.length ?? 0).catch(() => 0);
-      if (len > 500) break;
+      const len = pageText(await page.content().catch(() => ""), url).length;
+      if (len > 600) break;
       await page.waitForTimeout(1000);
     }
     // Studios' class calendars often live in a booking widget's iframe
@@ -155,9 +172,11 @@ async function fetchHtmlPlaywright(url: string): Promise<string | null> {
     // Append each one's markup so the extractors and the model can read it.
     let html = await page.content();
     for (const frame of page.frames()) {
-      if (frame === page.mainFrame() || !BOOKING_FRAME_RE.test(frame.url())) continue;
+      if (frame === page.mainFrame() || !isBookingFrame(frame.url())) continue;
       await frame.waitForLoadState("domcontentloaded", { timeout: 8000 }).catch(() => {});
-      const inner = await frame.content().catch(() => "");
+      // The frame's body only: a whole second document (<html><head>…)
+      // pasted into the page broke reading the page itself.
+      const inner = await frame.evaluate(() => document.body?.innerHTML ?? "").catch(() => "");
       if (inner) html += `\n<!-- frame: ${frame.url()} -->\n<section data-frame="${frame.url()}">${inner}</section>`;
     }
     return html;
