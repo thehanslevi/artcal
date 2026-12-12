@@ -133,7 +133,7 @@ export function parseVenue(raw: string): VenueParts {
  * the venue, so "Riso 101: Two-Colour Posters" keeps its colon.
  */
 export function stripVenuePrefix(title: string, venue: string): string {
-  const t = title.trim();
+  const t = stripVenueSuffix(title.trim(), venue);
   const v = venue.trim();
   if (!v) return t;
 
@@ -186,4 +186,21 @@ export function stripVenuePrefix(title: string, venue: string): string {
     }
   }
   return t;
+}
+
+/**
+ * The venue signing off the title: "Sunday Service — Judson", "Of the isthmus
+ * | Del istmo — #TheClemente | The Clemente". The venue is shown beside it.
+ */
+export function stripVenueSuffix(title: string, venue: string): string {
+  const sq = (x: string) => x.toLowerCase().replace(/[^a-z0-9]/g, "").replace(/^the/, "");
+  const v = sq(venue);
+  if (!v) return title;
+  let t = title.trim();
+  for (;;) {
+    const m = t.match(/^(.{3,}?)\s+[—–|-]\s+([^—–|]+)$/);
+    const tail = m ? sq(m[2]!) : "";
+    if (!m || tail.length < 4 || !v.includes(tail)) return t;
+    t = m[1]!.trim();
+  }
 }

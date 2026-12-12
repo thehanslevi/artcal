@@ -32,12 +32,15 @@ const SYSTEM_PROMPT = `You extract dated cultural events from a web page's text 
 
 Rules:
 - ONLY include events with a specific date in ${THIS_YEAR} or ${THIS_YEAR + 1} (year inferred from context).
-- Date format: three-letter month + day, e.g. "Jul 26", "Nov 4".
+- Date format: three-letter month + day + the year whenever the page states or clearly implies it, e.g. "Jul 26 2027", "Nov 4 2026". Leave the year off only when the page gives none. Never move a past date to next year.
 - Day format: three-letter weekday matching the date (Mon/Tue/Wed/Thu/Fri/Sat/Sun).
 - Times: 24-hour "HH:MM" strings, or null if not stated.
 - Skip any event whose title/date you had to infer or guess. If in doubt, omit.
 - Skip past events (before today's date).
 - Return at most 30 events, prioritizing the earliest upcoming dates.
+- Only public arts programming that this venue presents or hosts in New York City: performances, screenings, readings, exhibitions and openings, talks, and art or craft classes and workshops.
+- Skip everything else a page lists: room rentals, holds and private bookings; religious services, prayer and meditation groups; recovery and support groups; dating, singles, networking events and parties; yoga, breathwork, sound baths and fitness; member, staff or working-group meetings, open houses, orientations and admissions events; markets and fundraising drives; children's programs; and events in other cities (a booking platform's other organizers, "nearby" or "featured" events).
+- The title is the event's name, never a date or weekday.
 
 Category (pick one, given the venue's usual focus):
 - sound (concerts, experimental music, opera)

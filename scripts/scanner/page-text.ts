@@ -76,7 +76,7 @@ export function excerptForModel(text: string, max: number): string {
   return text.slice(start, start + max);
 }
 
-const PLATFORM_HOST_RE =
+export const PLATFORM_HOST_RE =
   /(^|\.)(luma\.com|lu\.ma|sutrapro\.com|hisawyer\.com|fareharbor\.com|acuityscheduling\.com|eventbrite\.com|withfriends\.events|pools\.events|tockify\.com|meetup\.com|dice\.fm|momence\.com|punchpass\.com)$/i;
 
 const LISTING_WORDS =
