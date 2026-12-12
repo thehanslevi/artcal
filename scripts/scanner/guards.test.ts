@@ -205,7 +205,9 @@ test("an event on a venue's own page is at that venue unless the page names anot
   for (const [e, v] of [["Hex House", "Wavefield"], ["Solar Myth", "The Arm"], ["Brooklyn Army Terminal", "The Arm"], ["Prospect Park", "Socrates Sculpture Park"]]) {
     assert.ok(!isScannedVenue(e!, v!), `${e} / ${v}`);
   }
-  assert.equal(scannedVenueNamed("Lincoln Center Presents"), null);
+  assert.equal(scannedVenueNamed("Lincoln Center Presents")?.name, "Lincoln Center");
+  // Its old location line is Lincoln Center's, never Film at Lincoln Center's.
+  assert.equal(scannedVenueNamed("Lincoln Center (Summer for the City)")?.name, "Lincoln Center");
   assert.equal(scannedVenueNamed("Starr Bar"), null);
 });
 
@@ -238,6 +240,9 @@ test("family programs and pottery classes by any name stay off (Dec 12)", async 
     "All Ages Artmaking: Sky Remix Collage",
     "En Familia | 49th Annual Three Kings Day Parade and Community Celebration",
     "Summer Family Night",
+    "Acting Ages: 12-15",
+    "All Ages Printmaking: Collagraphs with Blackburn Printshop",
+    "Pre-College String Orchestra Conducted by Nico Olarte-Hayes",
   ]) assert.ok(KIDS_RE.test(t), t);
   for (const t of ["The Family Dog", "Family Jewels LOL", "All-ages show: Shellac", "West Side Familia"]) assert.ok(!KIDS_RE.test(t), t);
   for (const t of [
@@ -246,4 +251,13 @@ test("family programs and pottery classes by any name stay off (Dec 12)", async 
     "Blue & White Porcelain Painting Workshop",
   ]) assert.ok(CRAFT_CLASS_RE.test(t), t);
   for (const t of ["Intro to Intaglio", "Bowl Turning for Beginners"]) assert.ok(!CRAFT_CLASS_RE.test(t), t);
+});
+
+test("a multi-site venue keeps the borough its listing names (Makerspace NYC, Staten Island)", async () => {
+  const { placeOf } = await import("./merge.ts");
+  const { VENUES } = await import("./venues.ts");
+  const mk = VENUES.find((v) => v.name === "Makerspace NYC")!;
+  const p = placeOf("Makerspace NYC, Staten Island", mk);
+  assert.equal(p.where, "Makerspace NYC, Staten Island");
+  assert.notEqual(p.address, "41-28 39th St");
 });
