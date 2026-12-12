@@ -1,16 +1,5287 @@
 [
   {
-    "venue": "Fire Ensemble",
-    "event": "NYC Sunday Brunch n Beats Day Party Hip hop RNB Soca Reggae sagittarius",
+    "venue": "Symphony Space",
+    "event": "Selected Shorts on Tour: Gardiner Theater, Trinity-Pawling School, Pawling, NY",
+    "date": "Dec 12",
+    "reason": "not in New York City",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Symphony Space",
+    "event": "Selected Shorts on Tour: Garner Performing Arts Center: Garner, NC",
+    "date": "Jan 23 2027",
+    "reason": "not in New York City",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Symphony Space",
+    "event": "Selected Shorts Pop-Up: The O. Henry Prize Stories 2026 with Tommy Orange",
+    "date": "Jan 27 2027",
+    "reason": "duplicate of existing \"Selected Shorts Pop-Up: The O. Henry Prize Stories 2026 with Tommy Orange\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Symphony Space",
+    "event": "Selected Shorts on Tour: Dartmouth College in Hanover, NH",
+    "date": "Jan 30 2027",
+    "reason": "not in New York City",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Symphony Space",
+    "event": "Uptown Showdown Pop-Up: Love Vs. Money at West Side Comedy Club",
+    "date": "Feb 4 2027",
+    "reason": "duplicate of existing \"Uptown Showdown Pop-Up: Love Vs. Money at West Side Comedy Club\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Symphony Space",
+    "event": "Selected Shorts on Tour: University of Wisconsin, Madison, WI",
+    "date": "Feb 21 2027",
+    "reason": "not in New York City",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Symphony Space",
+    "event": "Selected Shorts on Tour: Thalian Hall, Wilmington, NC",
+    "date": "Mar 13 2027",
+    "reason": "not in New York City",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Symphony Space",
+    "event": "Selected Shorts on Tour: Wondrous Women at the Lewis Family Playhouse, Rancho Cucamonga, CA",
+    "date": "Mar 21 2027",
+    "reason": "not in New York City",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Symphony Space",
+    "event": "Selected Shorts Pop-Up: A Spark of Magic with Eoin Colfer at the Irish Arts Center",
+    "date": "Mar 31 2027",
+    "reason": "duplicate of existing \"Selected Shorts Pop-Up: Irish Arts Center\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Symphony Space",
+    "event": "Uptown Showdown Pop-Up: Mind Reading vs. Time Traveling at West Side Comedy Club",
+    "date": "Apr 8 2027",
+    "reason": "duplicate of existing \"Uptown Showdown Pop-Up: Mind Reading vs. Time Traveling at West Side Comedy Club\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "DADA",
+    "event": "Gourmet Pastry Pop-Up with bakedbycaitlyn",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Gourmet Pastry Pop-Up with bakedbycaitlyn\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "DADA",
+    "event": "Poets Who Love Poets: a reading collaboratively curated by No, Dear's Issue 36 BRIDGE poets",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Poets Who Love Poets: a reading collaboratively curated by No, Dear's Issue 36 BRIDGE poets\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "DADA",
+    "event": "Music Explorers: Music Appreciation for All Ages! (2 Sets: 10:30am & 11:30am)",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Music Explorers: Music Appreciation for All Ages!\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "DADA",
+    "event": "(Indie) Genovieve, Hannah Stone, Surprise Baby Music",
+    "date": "Dec 13",
+    "reason": "children's programming",
+    "source": "json-ld"
+  },
+  {
+    "venue": "DADA",
+    "event": "Monthly Jazz Jam presented by Ridgewood Jazz",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Monthly Jazz Jam presented by Ridgewood Jazz\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "DADA",
+    "event": "INDIE/ALT/R&B - Andrea Chahayed, Annie Elise, Christa Guzmán",
+    "date": "Dec 15",
+    "reason": "duplicate of existing \"Indie/Alt/R&b\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "DADA",
+    "event": "The Sean Temme Group",
+    "date": "Dec 16",
+    "reason": "duplicate of existing \"The Sean Temme Group\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "DADA",
+    "event": "Environs XIX: Patrick Quinn, sadnoise, e-voque, paper gem (DJ)",
+    "date": "Dec 17",
+    "reason": "duplicate of existing \"Environs XIX: Patrick Quinn, sadnoise, e-voque, paper gem (DJ)\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "The Arts Center at Governors Island",
+    "event": "The Mushroom | Under The Radar",
+    "date": "Jan 14 2027",
+    "reason": "duplicate of existing \"The Mushroom | Under The Radar\"",
+    "source": "ics"
+  },
+  {
+    "venue": "Delight Factory",
+    "event": "Drone Lab + Open Projector",
+    "date": "Dec 18",
+    "reason": "duplicate of existing \"Drone Lab + Open Projector\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Delight Factory",
+    "event": "Ego Free Jam",
+    "date": "Jan 2 2027",
+    "reason": "duplicate of existing \"Ego Free Jam\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Greenwich House Pottery",
+    "event": "Made in Clay Holiday Sale",
+    "date": "Dec 12",
+    "reason": "not an art event",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Greenwich House Pottery",
+    "event": "New Work by Karina Yanes",
+    "date": "Jan 7 2027",
+    "reason": "duplicate of existing \"New Work by Karina Yanes\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Greenwich House Pottery",
+    "event": "Clay Break, Linda Lopez (curator)",
+    "date": "Mar 4 2027",
+    "reason": "duplicate of existing \"Clay Break, Linda Lopez (curator)\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Greenwich House Pottery",
+    "event": "The Male Glaze, Jasa McKenzie (curator)",
+    "date": "May 13 2027",
+    "reason": "duplicate of existing \"The Male Glaze, Jasa McKenzie (curator)\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Flux Factory",
+    "event": "Your Kunst Is Your Waffle",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Your Kunst Is Your Waffle\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Flux Factory",
+    "event": "How to Be a Hooker",
+    "date": "Dec 14",
+    "reason": "duplicate of existing \"How to Be a Hooker\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Flux Factory",
+    "event": "Analogue STAT (Sculpture/Text/Assemblage/Tactility)",
     "date": "Dec 20",
+    "reason": "duplicate of existing \"Analogue STAT (Sculpture/Text/Assemblage/Tactility)\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Flux Factory",
+    "event": "How to Be a Hooker",
+    "date": "Dec 21",
+    "reason": "duplicate of existing \"How to Be a Hooker\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Materials for the Arts",
+    "event": "Upcycled and Repaired Gift Night with Repair Café El Barrio",
+    "date": "Dec 17",
+    "reason": "duplicate of existing \"Upcycled and Repaired Gift Night with Repair Café El Barrio\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Mostly Good Studios",
+    "event": "Ceramic Slumber Party - RENT",
+    "date": "Jan 7 2027",
+    "reason": "pottery, jewelry or shoemaking class",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Mostly Good Studios",
+    "event": "MAKE A SOUP BOWL",
+    "date": "Jan 15 2027",
+    "reason": "duplicate of existing \"Make a Soup Bowl\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Mostly Good Studios",
+    "event": "Screen Printing",
+    "date": "Jan 17 2027",
+    "reason": "duplicate of existing \"Screen Printing\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Mostly Good Studios",
+    "event": "Ceramic Sampler at Heart of Gold",
+    "date": "Jan 19 2027",
+    "reason": "pottery, jewelry or shoemaking class",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Mostly Good Studios",
+    "event": "HAND BUILDING COURSE WINTER SESSION WEEK 1",
+    "date": "Jan 31 2027",
+    "reason": "duplicate of existing \"Hand Building Course\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Mostly Good Studios",
+    "event": "HAND BUILDING COURSE WINTER SESSION WEEK 3",
+    "date": "Feb 14 2027",
+    "reason": "same class at this venue within 28 days",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Mostly Good Studios",
+    "event": "HAND BUILDING COURSE WINTER SESSION WEEK 4",
+    "date": "Feb 21 2027",
+    "reason": "same class at this venue within 28 days",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Mostly Good Studios",
+    "event": "HAND BUILDING COURSE WINTER SESSION WEEK 5",
+    "date": "Feb 28 2027",
+    "reason": "duplicate of existing \"Hand Building Course\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Wonderville",
+    "event": "Monthly 2 Hr GameJam Club: Mario Builder",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Monthly 2 Hr GameJam Club: Mario Builder\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Wonderville",
+    "event": "Smash Bash Vol. 29",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Smash Bash Vol. 29\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Wonderville",
+    "event": "Moderate Rock / Fight Music / still.teddy / Monk Mode",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Moderate Rock / Fight Music / still.teddy / Monk Mode\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Wonderville",
+    "event": "Wonderville Karaoke",
+    "date": "Dec 13",
+    "reason": "not an art event",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Wonderville",
+    "event": "unknown sound collective show",
+    "date": "Dec 14",
+    "reason": "duplicate of existing \"unknown sound collective show\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Wonderville",
+    "event": "Wonderville's Last Tuesday of the month PLAYTEST",
+    "date": "Dec 15",
+    "reason": "duplicate of existing \"Last Tuesday of the month PLAYTEST\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Wonderville",
+    "event": "Killer Queen Open Hive Night",
+    "date": "Dec 16",
+    "reason": "not an art event",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Wonderville",
+    "event": "WordHack feat. Blake Andrews, Cecilia D'Anastasio and The Open Projector",
+    "date": "Dec 17",
+    "reason": "duplicate of existing \"WordHack\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "The Brick / Brick Aux",
+    "event": "Letters from Tyra",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Letters from Tyra\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "The Brick / Brick Aux",
+    "event": "The Exponential Festival: Partners",
+    "date": "Jan 5 2027",
+    "reason": "duplicate of existing \"The Exponential Festival: Partners\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "The Brick / Brick Aux",
+    "event": "The Exponential Festival: Even Cowboys Get the Blues",
+    "date": "Jan 7 2027",
+    "reason": "duplicate of existing \"The Exponential Festival: Even Cowboys Get the Blues\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "The Brick / Brick Aux",
+    "event": "The Exponential Festival: Tongues in the Garden​",
+    "date": "Jan 14 2027",
+    "reason": "duplicate of existing \"The Exponential Festival: Tongues in the Garden​\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "The Brick / Brick Aux",
+    "event": "The Exponential Festival: I Prefer To Die In This Moment",
+    "date": "Jan 14 2027",
+    "reason": "duplicate of existing \"The Exponential Festival: I Prefer To Die In This Moment\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "The Brick / Brick Aux",
+    "event": "The Exponential Festival: bit_girl",
+    "date": "Jan 27 2027",
+    "reason": "duplicate of existing \"The Exponential Festival: bit_girl\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "The Brick / Brick Aux",
+    "event": "The Exponential Festival: Target Practice",
+    "date": "Jan 28 2027",
+    "reason": "duplicate of existing \"The Exponential Festival: Target Practice\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Judson Memorial Church",
+    "event": "The Circle (Online Meditation & Prayer) — Judson",
+    "date": "Dec 12",
+    "reason": "not an art event",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Judson Memorial Church",
+    "event": "West Village Chorale: Holiday Concert — Judson",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"West Village Chorale: Holiday Concert\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Judson Memorial Church",
+    "event": "Peoples’ Voice Cafe — Judson",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Peoples’ Voice Cafe\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Judson Memorial Church",
+    "event": "Sunday Service: Advent III — Judson",
+    "date": "Dec 13",
+    "reason": "not an art event",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Judson Memorial Church",
+    "event": "Faith in Harm Reduction: Love Feast — Judson",
+    "date": "Dec 13",
+    "reason": "not an art event",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Judson Memorial Church",
+    "event": "Excess Anonymous — Judson",
+    "date": "Dec 14",
+    "reason": "not an art event",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Judson Memorial Church",
+    "event": "Bible Study Group — Judson",
+    "date": "Dec 15",
+    "reason": "not an art event",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Judson Memorial Church",
+    "event": "Notes Towards: I Dressed Like Him — Judson",
+    "date": "Dec 15",
+    "reason": "duplicate of existing \"Notes Towards: I Dressed Like Him\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Judson Memorial Church",
+    "event": "NYC Friends of Clearwater Monthly Gathering — Judson",
+    "date": "Dec 18",
+    "reason": "duplicate of existing \"NYC Friends of Clearwater Monthly Gathering\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Judson Memorial Church",
+    "event": "Fools Mass — Judson",
+    "date": "Dec 18",
+    "reason": "duplicate of existing \"Fools Mass\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Judson Memorial Church",
+    "event": "The Circle (Online Meditation & Prayer) — Judson",
+    "date": "Dec 19",
+    "reason": "not an art event",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Judson Memorial Church",
+    "event": "Theatre of the Elephant: Holiday Improv! — Judson",
+    "date": "Dec 19",
+    "reason": "duplicate of existing \"Theatre of the Elephant: Holiday Improv!\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Whitney Museum",
+    "event": "All Ages Printmaking: Collagraphs with Blackburn Printshop",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"All Ages Artmaking: Sky Remix Collage\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Whitney Museum",
+    "event": "Storytime",
+    "date": "Dec 13",
+    "reason": "children's programming",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Whitney Museum",
+    "event": "All Ages Artmaking: Sky Sketches",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"All Ages Artmaking: Sky Remix Collage\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "ERF Gallery",
+    "event": "Cherrybomb Market",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Cherrybomb Market\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "ERF Gallery",
+    "event": "DOCKS",
+    "date": "Dec 15",
+    "reason": "duplicate of existing \"DOCKS\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "ERF Gallery",
+    "event": "Longshot Cinema",
+    "date": "Dec 16",
+    "reason": "duplicate of existing \"Longshot Cinema\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "ERF Gallery",
+    "event": "SOLVENT",
+    "date": "Dec 17",
+    "reason": "duplicate of existing \"SOLVENT\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "ERF Gallery",
+    "event": "Una Fiesta De Navidad",
+    "date": "Dec 18",
+    "reason": "duplicate of existing \"Una Fiesta De Navidad\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "ERF Gallery",
+    "event": "Persephone Risis Presents",
+    "date": "Dec 19",
+    "reason": "duplicate of existing \"Persephone Risis Presents\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "ERF Gallery",
+    "event": "Brooklyn Bound Vintage",
+    "date": "Dec 20",
+    "reason": "duplicate of existing \"Brooklyn Bound Vintage\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "ERF Gallery",
+    "event": "SIRV",
+    "date": "Feb 13 2027",
+    "reason": "duplicate of existing \"SIRV\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "ERF Gallery",
+    "event": "Harajuku Market",
+    "date": "Apr 10 2027",
+    "reason": "duplicate of existing \"Harajuku Market\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Clemente Center",
+    "event": "Of the isthmus | Del istmo — #TheClemente | The Clemente",
+    "date": "Dec 15",
+    "reason": "duplicate of existing \"Of the isthmus | Del istmo\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Clemente Center",
+    "event": "Remesas y Sobremesa: Carry for HISTORIAS — #TheClemente | The Clemente",
+    "date": "Jan 30 2027",
+    "reason": "duplicate of existing \"Remesas y Sobremesa: Carry for HISTORIAS\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Maysles Documentary Center",
+    "event": "THE BENGALI",
+    "date": "Dec 15",
+    "reason": "duplicate of existing \"The Bengali\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Maysles Documentary Center",
+    "event": "A PEOPLE'S HOLIDAY: MILL-IN + I LOVE BOOSTERS",
+    "date": "Dec 18",
+    "reason": "duplicate of existing \"A People's Holiday\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "e-flux",
+    "event": "Invocation for the Undefended Heart",
+    "date": "Dec 15",
+    "reason": "duplicate of existing \"Invocation for the Undefended Heart\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "e-flux",
+    "event": "Fault Lines: Films from the 9th Edition of the Lubumbashi Biennale",
+    "date": "Dec 17",
+    "reason": "duplicate of existing \"Fault Lines: Films from the 9th Edition of the Lubumbashi Biennale\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "UnionDocs",
+    "event": "Re/enactment: Finding Possibility in Recollection",
+    "date": "Jan 22 2027",
+    "reason": "duplicate of existing \"Re/enactment: Finding Possibility in Recollection\"",
+    "source": "ics"
+  },
+  {
+    "venue": "Telepathy",
+    "event": "Solder Your Own Gear: The Glitchy Video Mixer",
+    "date": "Dec 15",
+    "reason": "duplicate of existing \"Solder Your Own Gear: The Glitchy Video Mixer\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Telepathy",
+    "event": "Light and Video Project Nite",
+    "date": "Dec 22",
+    "reason": "duplicate of existing \"Light and Video Project Nite\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Footlight Presents (Windjammer)",
+    "event": "One in a Million Media Presents FESTIVUS FEST",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Festivus Fest\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Footlight Presents (Windjammer)",
+    "event": "The Joy of Ranting: OPEN MIC hosted by Tim Shea",
+    "date": "Dec 14",
+    "reason": "duplicate of existing \"The Joy of Ranting: OPEN MIC hosted by Tim Shea\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Footlight Presents (Windjammer)",
+    "event": "Collage Party: Holiday Card Edition",
+    "date": "Dec 15",
+    "reason": "duplicate of existing \"Collage Party: Holiday Card Edition\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Footlight Presents (Windjammer)",
+    "event": "Wail'n Wednesdays",
+    "date": "Dec 16",
+    "reason": "duplicate of existing \"Wail'n Wednesdays\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Footlight Presents (Windjammer)",
+    "event": "XUR | ZAC-A-RAMA! | Spray Bottle Fever | Iquan",
+    "date": "Dec 17",
+    "reason": "duplicate of existing \"XUR | ZAC-A-RAMA! | Spray Bottle Fever | Iquan\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Footlight Presents (Windjammer)",
+    "event": "Secret | Dremel | Trash TV",
+    "date": "Dec 18",
+    "reason": "duplicate of existing \"Secret | Dremel | Trash TV\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Footlight Presents (Windjammer)",
+    "event": "Krampus Variety Show & Mini-Market",
+    "date": "Dec 19",
+    "reason": "duplicate of existing \"Krampus Variety Show & Mini-Market\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Footlight Presents (Windjammer)",
+    "event": "Annual Yuletide Holiday Market & Movie Nite",
+    "date": "Dec 20",
+    "reason": "not an art event",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Footlight Presents (Windjammer)",
+    "event": "The Joy of Ranting: OPEN MIC hosted by Tim Shea",
+    "date": "Dec 21",
+    "reason": "duplicate of existing \"The Joy of Ranting: OPEN MIC hosted by Tim Shea\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Footlight Presents (Windjammer)",
+    "event": "The Joy of Ranting: OPEN MIC hosted by Tim Shea",
+    "date": "Dec 21",
+    "reason": "duplicate of existing \"The Joy of Ranting: OPEN MIC hosted by Tim Shea\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "National Sawdust",
+    "event": "Caleb Wheeler Curtis & Jason Moran: \"Incantation\" Album Release Celebration",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Caleb Wheeler Curtis & Jason Moran: \"Incantation\" Album Release Celebration\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "National Sawdust",
+    "event": "Creatine Price Presents The Drag Messiah",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"The Drag Messiah\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "National Sawdust",
+    "event": "Creatine Price Presents The Drag Messiah",
+    "date": "Dec 14",
+    "reason": "duplicate of existing \"The Drag Messiah\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "National Sawdust",
+    "event": "National Sawdust Presents: Silkroad Up-Close",
+    "date": "Dec 16",
+    "reason": "duplicate of existing \"Silkroad Up-Close\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "National Sawdust",
+    "event": "Magos Herrera presents Antonio Carlos Jobim Tribute with special guest Monica Salmaso",
+    "date": "Jan 11 2027",
+    "reason": "duplicate of existing \"Antonio Carlos Jobim Tribute with special guest Monica Salmaso\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "National Sawdust",
+    "event": "Inside PROTOTYPE 2027—A Conversation with OperaWire",
+    "date": "Jan 12 2027",
+    "reason": "duplicate of existing \"Inside PROTOTYPE 2027—A Conversation with OperaWire\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "National Sawdust",
+    "event": "National Sawdust Presents: Silkroad Up-Close",
+    "date": "Jan 13 2027",
+    "reason": "duplicate of existing \"Silkroad Up-Close\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "National Sawdust",
+    "event": "Seen And Unseen",
+    "date": "Jan 21 2027",
+    "reason": "duplicate of existing \"Seen And Unseen\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "Jewelry Making: Intro to Wire-Wrapping",
+    "date": "Dec 12",
+    "reason": "pottery, jewelry or shoemaking class",
+    "source": "ics"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "Make Along: Make a Pinhole Polaroid Camera from a Beer or Soda Can!",
+    "date": "Dec 13",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-03)",
+    "source": "ics"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "Public Craft Night Mondays and Thursdays!",
+    "date": "Dec 17",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-04)",
+    "source": "ics"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "Pseudonymous Identities with Tails OS",
+    "date": "Dec 18",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)",
+    "source": "ics"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "HOLD: Pseudonymity with Tails",
+    "date": "Dec 18",
+    "reason": "not an art event",
+    "source": "ics"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "Soldering Workshop: Make an LED Tile",
+    "date": "Dec 19",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-03)",
+    "source": "ics"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "Learn to Use a Laser Cutter to Cut and Etch Your Own Designs",
+    "date": "Dec 20",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-03)",
+    "source": "ics"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "Public Craft Night Mondays and Thursdays!",
+    "date": "Dec 24",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)",
+    "source": "ics"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "Public Craft Night Mondays and Thursdays!",
+    "date": "Dec 28",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)",
+    "source": "ics"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "Hold: Lockpicking",
+    "date": "Dec 30",
+    "reason": "not an art event",
+    "source": "ics"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "Locksport Workshop",
+    "date": "Dec 30",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)",
+    "source": "ics"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "Soldering Workshop: Make an LED Tile",
+    "date": "Jan 3 2027",
+    "reason": "duplicate of existing \"Soldering Workshop: Make an LED Tile\"",
+    "source": "ics"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "Hold: Intro to TD",
+    "date": "Jan 8 2027",
+    "reason": "not an art event",
+    "source": "ics"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "HOLD: Intro to Pneumatics with Programmable Air",
+    "date": "Jan 9 2027",
+    "reason": "not an art event",
+    "source": "ics"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "Learn to Use a Laser Cutter to Cut and Etch Your Own Designs",
+    "date": "Jan 13 2027",
+    "reason": "duplicate of existing \"Learn to Use a Laser Cutter to Cut and Etch Your Own Designs\"",
+    "source": "ics"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "HOLD: Kari Class",
+    "date": "Jan 15 2027",
+    "reason": "not an art event",
+    "source": "ics"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "Open Mic",
+    "date": "Jan 16 2027",
+    "reason": "duplicate of existing \"Open Mic\"",
+    "source": "ics"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "School’s Inn Session: Revival",
+    "date": "Jan 16 2027",
+    "reason": "duplicate of existing \"School’s Inn Session: Revival\"",
+    "source": "ics"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "HOLD: Bad Bitches Building",
+    "date": "Jan 23 2027",
+    "reason": "not an art event",
+    "source": "ics"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "HOLD: TD ESp32 workshop",
+    "date": "Jan 24 2027",
+    "reason": "not an art event",
+    "source": "ics"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "HOLD: NYCResistor Ham Radio Club",
+    "date": "Jan 27 2027",
+    "reason": "not an art event",
+    "source": "ics"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "Hold: Screen printing",
+    "date": "Jan 29 2027",
+    "reason": "not an art event",
+    "source": "ics"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "HOLD: Mask Chain Workshop",
+    "date": "Jan 30 2027",
+    "reason": "not an art event",
+    "source": "ics"
+  },
+  {
+    "venue": "NYC Resistor",
+    "event": "Mask Chains 101 -",
+    "date": "Jan 30 2027",
+    "reason": "duplicate of existing \"Mask Chains 101\"",
+    "source": "ics"
+  },
+  {
+    "venue": "Word Up Community Bookshop",
+    "event": "Clothing Repair Circle",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Clothing Repair Circle\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Word Up Community Bookshop",
+    "event": "Meet-the-Author — King Takeshii in NYC",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Meet-the-Author — King Takeshii in NYC\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Word Up Community Bookshop",
+    "event": "Recirculation CLOSED",
+    "date": "Dec 13",
+    "reason": "not an art event",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Caveat NYC",
+    "event": "The Bisque: Comedy for Charity.",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"The Bisque: Comedy for Charity.\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Caveat NYC",
+    "event": "HAHApocalypse",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"HAHApocalypse\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Caveat NYC",
+    "event": "Isabella & Sydney's Christmas Spectacular",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Isabella & Sydney's Christmas Spectacular\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Caveat NYC",
+    "event": "Books & Burlesque",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Books & Burlesque\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Caveat NYC",
+    "event": "Hallmark Presents: Franz Kafka's The Metamorphosis",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Franz Kafka's The Metamorphosis\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Caveat NYC",
+    "event": "Person Place Thing",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Person Place Thing\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Caveat NYC",
+    "event": "Comedians Interview Experts: Talking with Dolphins with Brian Furey and Diana Reiss",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Comedians Interview Experts: Talking with Dolphins with Brian Furey and Diana Reiss\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Caveat NYC",
+    "event": "Jewish Dating Game",
+    "date": "Dec 15",
+    "reason": "not an art event",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Nitehawk Cinema",
+    "event": "101 DALMATIANS",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Nitehawk Cinema",
+    "event": "LOVE ACTUALLY",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Interference Archive",
+    "event": "Collections Work Party",
+    "date": "Dec 16 2026",
     "reason": "not an art event",
     "source": "llm"
   },
   {
-    "venue": "Fire Ensemble",
-    "event": "Rooftop New Year's Eve at Golden Child NYC",
-    "date": "Dec 31",
-    "reason": "duplicate of existing \"New Year’s Eve Sit\"",
+    "venue": "Summer for the City",
+    "event": "cOsmO",
+    "date": "Dec 12",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-03)",
     "source": "llm"
+  },
+  {
+    "venue": "Summer for the City",
+    "event": "Pre-College String Orchestra Conducted by Nico Olarte-Hayes",
+    "date": "Dec 12",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Summer for the City",
+    "event": "Donizetti's Maria Stuarda",
+    "date": "Dec 12",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Summer for the City",
+    "event": "Juilliard Drama Presents \"The Learned Ladies\"",
+    "date": "Dec 12",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Summer for the City",
+    "event": "Sounds of the Season",
+    "date": "Dec 12",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Summer for the City",
+    "event": "New Dances: Edition 2026",
+    "date": "Dec 12",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Summer for the City",
+    "event": "George Balanchine's The Nutcracker®",
+    "date": "Dec 12",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Summer for the City",
+    "event": "Once Upon a Time in Harlem",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Summer for the City",
+    "event": "Handel’s Messiah",
+    "date": "Dec 12",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Summer for the City",
+    "event": "Juilliard415 and Tenet Vocal Artists | Handel's \"Messiah\"",
+    "date": "Dec 12",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Summer for the City",
+    "event": "MAP Chorus: Home for the Holidays",
+    "date": "Dec 12",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Summer for the City",
+    "event": "Saint-Saëns’s Samson et Dalila",
+    "date": "Dec 12",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Summer for the City",
+    "event": "Ulysses Owens, Jr. Big Band",
+    "date": "Dec 12",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Summer for the City",
+    "event": "cOsmO",
+    "date": "Dec 13",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-03)",
+    "source": "llm"
+  },
+  {
+    "venue": "Summer for the City",
+    "event": "George Balanchine's The Nutcracker®",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"George Balanchine's The Nutcracker®\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Summer for the City",
+    "event": "Mozart's The Magic Flute—Holiday Presentation",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Mozart's The Magic Flute—Holiday Presentation\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Summer for the City",
+    "event": "Handel’s Messiah",
+    "date": "Dec 13",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)",
+    "source": "llm"
+  },
+  {
+    "venue": "The Tank",
+    "event": "Stuck",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Stuck\"",
+    "source": "llm"
+  },
+  {
+    "venue": "The Tank",
+    "event": "XANAX PARTY GOONSLOP",
+    "date": "Jan 19 2027",
+    "reason": "duplicate of existing \"Xanax Party Goonslop\"",
+    "source": "llm"
+  },
+  {
+    "venue": "The Tank",
+    "event": "what if everyone lives",
+    "date": "Jan 21 2027",
+    "reason": "duplicate of existing \"what if everyone lives\"",
+    "source": "llm"
+  },
+  {
+    "venue": "The Tank",
+    "event": "A Cat in A Box",
+    "date": "Jan 22 2027",
+    "reason": "duplicate of existing \"A Cat in A Box\"",
+    "source": "llm"
+  },
+  {
+    "venue": "The Tank",
+    "event": "Pilau",
+    "date": "Jan 22 2027",
+    "reason": "duplicate of existing \"Pilau\"",
+    "source": "llm"
+  },
+  {
+    "venue": "The Tank",
+    "event": "Lest Ye Be A Worm",
+    "date": "Jan 24 2027",
+    "reason": "duplicate of existing \"Lest Ye Be A Worm\"",
+    "source": "llm"
+  },
+  {
+    "venue": "The Tank",
+    "event": "This Show Is Definitely A Musical",
+    "date": "Jan 24 2027",
+    "reason": "duplicate of existing \"This Show Is Definitely A Musical\"",
+    "source": "llm"
+  },
+  {
+    "venue": "The Tank",
+    "event": "Play",
+    "date": "Jan 26 2027",
+    "reason": "duplicate of existing \"Play\"",
+    "source": "llm"
+  },
+  {
+    "venue": "The Tank",
+    "event": "Quand tu sors du feu",
+    "date": "Feb 4 2027",
+    "reason": "duplicate of existing \"Quand tu sors du feu\"",
+    "source": "llm"
+  },
+  {
+    "venue": "The Tank",
+    "event": "Magical Girl Play",
+    "date": "Feb 22 2027",
+    "reason": "duplicate of existing \"Magical Girl Play\"",
+    "source": "llm"
+  },
+  {
+    "venue": "The Tank",
+    "event": "Angel World",
+    "date": "Feb 24 2027",
+    "reason": "duplicate of existing \"Angel World\"",
+    "source": "llm"
+  },
+  {
+    "venue": "The Tank",
+    "event": "N*GGA B*TCH",
+    "date": "Mar 4 2027",
+    "reason": "duplicate of existing \"N*gga B*tch\"",
+    "source": "llm"
+  },
+  {
+    "venue": "The Tank",
+    "event": "YUTE",
+    "date": "Mar 9 2027",
+    "reason": "duplicate of existing \"YUTE\"",
+    "source": "llm"
+  },
+  {
+    "venue": "The Tank",
+    "event": "PRICK",
+    "date": "Apr 8 2027",
+    "reason": "duplicate of existing \"PRICK\"",
+    "source": "llm"
+  },
+  {
+    "venue": "The Tank",
+    "event": "Family Jewels LOL",
+    "date": "May 20 2027",
+    "reason": "duplicate of existing \"Family Jewels LOL\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Art Haus",
+    "event": "Obscenity Oración",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Obscenity Oración\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Art Haus",
+    "event": "Therap-AI",
+    "date": "Dec 15",
+    "reason": "duplicate of existing \"Therap-AI\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Art Haus",
+    "event": "Cirkus Moxie Lab",
+    "date": "Dec 16",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Art Haus",
+    "event": "Share Like Remix Our Neighbors: Live Experience",
+    "date": "Dec 18",
+    "reason": "duplicate of existing \"Share Like Remix Our Neighbors: Live Experience\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Art Haus",
+    "event": "Loops & Light",
+    "date": "Dec 19",
+    "reason": "duplicate of existing \"Loops & Light\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Art Haus",
+    "event": "Cirkus Moxie Lab",
+    "date": "Dec 20",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-03)",
+    "source": "llm"
+  },
+  {
+    "venue": "New York Live Arts",
+    "event": "HERE",
+    "date": "Jan 12 2027",
+    "reason": "duplicate of existing \"HERE\"",
+    "source": "llm"
+  },
+  {
+    "venue": "New York Live Arts",
+    "event": "Work Over Time",
+    "date": "Jan 13 2027",
+    "reason": "duplicate of existing \"Work Over Time\"",
+    "source": "llm"
+  },
+  {
+    "venue": "New York Live Arts",
+    "event": "Dance Practice",
+    "date": "Jan 14 2027",
+    "reason": "duplicate of existing \"Dance Practice\"",
+    "source": "llm"
+  },
+  {
+    "venue": "New York Live Arts",
+    "event": "Allegra (excerpts)",
+    "date": "Jan 15 2027",
+    "reason": "duplicate of existing \"Allegra (excerpts)\"",
+    "source": "llm"
+  },
+  {
+    "venue": "New York Live Arts",
+    "event": "Showings",
+    "date": "Jan 16 2027",
+    "reason": "duplicate of existing \"Showings | January 16,\"",
+    "source": "llm"
+  },
+  {
+    "venue": "New York Live Arts",
+    "event": "this is the beginning, this is the end",
+    "date": "Jan 17 2027",
+    "reason": "duplicate of existing \"this is the beginning, this is the end\"",
+    "source": "llm"
+  },
+  {
+    "venue": "New York Live Arts",
+    "event": "FAGGOTICA",
+    "date": "Jan 17 2027",
+    "reason": "duplicate of existing \"FAGGOTICA\"",
+    "source": "llm"
+  },
+  {
+    "venue": "New York Live Arts",
+    "event": "Showings",
+    "date": "Jan 17 2027",
+    "reason": "duplicate of existing \"Showings | January 17,\"",
+    "source": "llm"
+  },
+  {
+    "venue": "New York Live Arts",
+    "event": "Dance Club",
+    "date": "Jan 23 2027",
+    "reason": "duplicate of existing \"Dance Club\"",
+    "source": "llm"
+  },
+  {
+    "venue": "New York Live Arts",
+    "event": "New Works",
+    "date": "Apr 2 2027",
+    "reason": "duplicate of existing \"New Works\"",
+    "source": "llm"
+  },
+  {
+    "venue": "New York Live Arts",
+    "event": "In/Between 2027 Opening Reception",
+    "date": "Apr 6 2027",
+    "reason": "duplicate of existing \"In/Between 2027 Opening Reception\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Abrons Arts Center",
+    "event": "Bodymorphosis",
+    "date": "Dec 15",
+    "reason": "duplicate of existing \"Bodymorphosis\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Abrons Arts Center",
+    "event": "Symara Sarai: Angelic Architectures",
+    "date": "Jan 13 2027",
+    "reason": "duplicate of existing \"Symara Sarai: Angelic Architectures\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Abrons Arts Center",
+    "event": "From Chinatown, with Love Exhibition: Resilient Roots",
+    "date": "Jan 16 2027",
+    "reason": "duplicate of existing \"From Chinatown, with Love Exhibition: Resilient Roots\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Abrons Arts Center",
+    "event": "District 1 Arts Festival 2027",
+    "date": "Mar 12 2027",
+    "reason": "duplicate of existing \"District 1 Arts Festival\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Abrons Arts Center",
+    "event": "shamar wayne watt HUG ME CLOSE BUSH",
+    "date": "Mar 18 2027",
+    "reason": "duplicate of existing \"shamar wayne watt HUG ME CLOSE BUSH\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Abrons Arts Center",
+    "event": "Emily Johnson and Kai Recollet Kinstillatory Mappings in Light and Dark Matter",
+    "date": "Apr 1 2027",
+    "reason": "duplicate of existing \"Emily Johnson and Kai Recollet Kinstillatory Mappings in Light and Dark Matter\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Abrons Arts Center",
+    "event": "Open Studios: Erica Enriquez and ms. z tye",
+    "date": "Apr 24 2027",
+    "reason": "duplicate of existing \"Open Studios: Erica Enriquez and ms. z tye\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Film Forum",
+    "event": "The Young Film Forum (YFF) Archive Dive: TONI ERDMANN",
+    "date": "Dec 15 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Mono No Aware",
+    "event": "Mono Community Screening",
+    "date": "Dec 8",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Mono No Aware",
+    "event": "Forward, Processions (Opening)",
+    "date": "Dec 9",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "ISSUE Project Room",
+    "event": "Joel Watson",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Joel Watson\"",
+    "source": "llm"
+  },
+  {
+    "venue": "ISSUE Project Room",
+    "event": "Leila Bordreuil: Numinosum",
+    "date": "Dec 19",
+    "reason": "duplicate of existing \"Leila Bordreuil: Numinosum\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Roulette",
+    "event": "Bill Frisell Solo: A Concert to Benefit Roulette",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Bill Frisell Solo: A Concert to Benefit Roulette\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Roulette",
+    "event": "Ka Baird & Chris Ryan Williams “Enthalpy” Record Release // Leila Bordreuil & Luke Stewart",
+    "date": "Dec 17",
+    "reason": "duplicate of existing \"Ka Baird & Chris Ryan Williams “Enthalpy” Record Release // Leila Bordreuil & Luke Stewart\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Roulette",
+    "event": "AACM NYC: Celebrating 61 Years of Creative Music with Thurman Barker, The Rhythm Method, Noah Barker, and David Virelles",
+    "date": "Dec 18",
+    "reason": "duplicate of existing \"AACM NYC: Celebrating 61 Years of Creative Music with Thurman Barker, The Rhythm Method, Noah Barker, and David Virelles\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Roulette",
+    "event": "Phill Niblock Winter Solstice 2026: 6 Hours of Music and Film",
+    "date": "Dec 21",
+    "reason": "duplicate of existing \"Phill Niblock Winter Solstice 2026: 6 Hours of Music and Film\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Roulette",
+    "event": "Collective Radiance: Damon Locks Black Monument Ensemble / Jimetta Rose presents METTASUN / Victor Campbell / aja monet (Winter Jazzfest)",
+    "date": "Jan 12 2027",
+    "reason": "duplicate of existing \"Collective Radiance\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Roulette",
+    "event": "William Parker’s 75th Birthday Celebration: William Parker, Hamid Drake, SHABAKA / Wadada Leo Smith & Sylvie Courvoisier / Black Cherry & Shamanic Principle (Winter Jazzfest)",
+    "date": "Jan 13 2027",
+    "reason": "duplicate of existing \"William Parker’s 75th Birthday Celebration\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Roulette",
+    "event": "Mary Prescott: Ancestral Table (Night 1)",
+    "date": "Jan 15 2027",
+    "reason": "duplicate of existing \"Mary Prescott: Ancestral Table (Night 1)\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Roulette",
+    "event": "Mary Prescott: Ancestral Table (Night 2)",
+    "date": "Jan 16 2027",
+    "reason": "duplicate of existing \"Mary Prescott: Ancestral Table (Night 2)\"",
+    "source": "llm"
+  },
+  {
+    "venue": "New York Theatre Workshop",
+    "event": "Wild Rose",
+    "date": "Nov 24",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "New York Theatre Workshop",
+    "event": "The Grief Eater Near North Bender",
+    "date": "Jan 21 2027",
+    "reason": "duplicate of existing \"The Grief Eater Near North Bender\"",
+    "source": "llm"
+  },
+  {
+    "venue": "New York Theatre Workshop",
+    "event": "Blood Be Sweet",
+    "date": "Apr 21 2027",
+    "reason": "duplicate of existing \"Blood Be Sweet\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Wavefield",
+    "event": "Video Art Portraiture Nite",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Video Art Portraiture Nite\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Wavefield",
+    "event": "Tierra en vibración (Ground in Resonance) with Amanda Gutierrez, Elena Pardo, Azucena Losana & Rocío Sánchez",
+    "date": "Dec 15",
+    "reason": "duplicate of existing \"Tierra en vibración (Ground in Resonance)\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Wavefield",
+    "event": "Oscillographic Synthesis: Synesthetic Forms with Mike Cassidy",
+    "date": "Dec 18",
+    "reason": "duplicate of existing \"Oscillographic Synthesis: Synesthetic Forms with Mike Cassidy\"",
+    "source": "llm"
+  },
+  {
+    "venue": "SUPR OMEN",
+    "event": "DRIFT presents 502 Bad Gateway",
+    "date": "Dec 16",
+    "reason": "duplicate of existing \"502 Bad Gateway\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Performance Space New York",
+    "event": "The Living Ancestors",
+    "date": "Jan 14 2027",
+    "reason": "duplicate of existing \"The Living Ancestors\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Performance Space New York",
+    "event": "Chain Reaction",
+    "date": "Jan 25 2027",
+    "reason": "duplicate of existing \"Chain Reaction\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Performance Space New York",
+    "event": "Icons",
+    "date": "Feb 1 2027",
+    "reason": "duplicate of existing \"Icons\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Performance Space New York",
+    "event": "PERFORMANCE GIRL NEW YORK",
+    "date": "Feb 26 2027",
+    "reason": "duplicate of existing \"Performance Girl New York\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Performance Space New York",
+    "event": "Mythic",
+    "date": "Mar 1 2027",
+    "reason": "duplicate of existing \"Mythic\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Performance Space New York",
+    "event": "Montaña de Raiz",
+    "date": "Mar 10 2027",
+    "reason": "duplicate of existing \"Montaña de Raiz\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Performance Space New York",
+    "event": "House Favorites",
+    "date": "Apr 5 2027",
+    "reason": "duplicate of existing \"House Favorites\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Performance Space New York",
+    "event": "Dark Fringe",
+    "date": "Apr 29 2027",
+    "reason": "duplicate of existing \"Dark Fringe\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Performance Space New York",
+    "event": "Great Minds Do Not Think Alike",
+    "date": "May 3 2027",
+    "reason": "duplicate of existing \"Great Minds Do Not Think Alike\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Performance Space New York",
+    "event": "Witchy : Season Finale",
+    "date": "Jun 7 2027",
+    "reason": "duplicate of existing \"Witchy : Season Finale\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Chez Bushwick",
+    "event": "Sarah Rose Dance",
+    "date": "Aug 7",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Recess",
+    "event": "S.E. Rogie Listening Session: Palm Wine Music",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"S.E. Rogie Listening Session: Palm Wine Music\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Recess",
+    "event": "Black Wander: A Reading with Camille T. Dungy, Marilyn Nelson, & Patricia Spears Jones",
+    "date": "Dec 18",
+    "reason": "duplicate of existing \"Black Wander: A Reading with Camille T. Dungy & Patricia Spears Jones\"",
+    "source": "llm"
+  },
+  {
+    "venue": "FourOneOne",
+    "event": "Fay Victor: Black Poems",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Fay Victor: Black Poems\"",
+    "source": "llm"
+  },
+  {
+    "venue": "FourOneOne",
+    "event": "FourOneOne Celebrates",
+    "date": "Dec 16",
+    "reason": "duplicate of existing \"FourOneOne Celebrates\"",
+    "source": "llm"
+  },
+  {
+    "venue": "FourOneOne",
+    "event": "Fay Victor's New Alliances: Whisper the Alarm",
+    "date": "Jan 9 2027",
+    "reason": "duplicate of existing \"Fay Victor's New Alliances: Whisper the Alarm\"",
+    "source": "llm"
+  },
+  {
+    "venue": "La MaMa",
+    "event": "Experiments Reading: Elephant Memory",
+    "date": "Dec 14",
+    "reason": "duplicate of existing \"Experiments Reading: Elephant Memory\"",
+    "source": "llm"
+  },
+  {
+    "venue": "La MaMa",
+    "event": "Allegra & the Cello, In Movements, a New Opera",
+    "date": "Dec 17",
+    "reason": "duplicate of existing \"Allegra & the Cello, In Movements, a New Opera\"",
+    "source": "llm"
+  },
+  {
+    "venue": "La MaMa",
+    "event": "Christmas in Nickyland 2026",
+    "date": "Dec 21",
+    "reason": "duplicate of existing \"Christmas in Nickyland\"",
+    "source": "llm"
+  },
+  {
+    "venue": "La MaMa",
+    "event": "Christmas in Nickyland 2026",
+    "date": "Dec 22",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Joe's Pub",
+    "event": "Kat Edmonson: Have Your Merry Christmas With Me",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Kat Edmonson: Have Your Merry Christmas With Me\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Joe's Pub",
+    "event": "Kat Edmonson: Have Your Merry Christmas With Me",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Kat Edmonson: Have Your Merry Christmas With Me\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Joe's Pub",
+    "event": "Dez Duron",
+    "date": "Dec 14",
+    "reason": "duplicate of existing \"Dez Duron\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Joe's Pub",
+    "event": "Dez Duron",
+    "date": "Dec 14",
+    "reason": "duplicate of existing \"Dez Duron\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Joe's Pub",
+    "event": "Murray Hill: A Murray Little Christmas",
+    "date": "Dec 15",
+    "reason": "duplicate of existing \"Murray Hill: A Murray Little Christmas\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Metrograph",
+    "event": "Jurassic Park",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Metrograph",
+    "event": "The Power of Kangwon Province",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Metrograph",
+    "event": "Rex: A Dinosaur's Story",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Metrograph",
+    "event": "Chronicle of Anna Magdalena Bach",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Metrograph",
+    "event": "The Stranger",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Metrograph",
+    "event": "Jollof Films presents The Price of Forgiveness",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Metrograph",
+    "event": "Panelstory, or How a Housing Development Is Born",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Metrograph",
+    "event": "Andrew Norman Wilson: Sound Works",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Metrograph",
+    "event": "Suspiria [4K DCP]",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Metrograph",
+    "event": "Wolf's Hole",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Metrograph",
+    "event": "The Matrix Revolutions",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Metrograph",
+    "event": "Salò, or the 120 Days of Sodom",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Metrograph",
+    "event": "Rex: A Dinosaur's Story [Easy Reader Version]",
+    "date": "Dec 13 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Metrograph",
+    "event": "7 Women",
+    "date": "Dec 13 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Metrograph",
+    "event": "Unstoppable + The Lonedale Operator",
+    "date": "Dec 13 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Metrograph",
+    "event": "Afternoons of Solitude",
+    "date": "Dec 13 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Metrograph",
+    "event": "ASC presents: Death to Smoochy",
+    "date": "Dec 13 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Metrograph",
+    "event": "Tainted Horseplay",
+    "date": "Dec 13 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Metrograph",
+    "event": "Scarface [35mm]",
+    "date": "Dec 13 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Metrograph",
+    "event": "The Empty Man",
+    "date": "Dec 13 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "La Gradiva",
+    "date": "Dec 18 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "Goodbye South, Goodbye",
+    "date": "Jan 1 2027",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "One + One: Double Bills by Luca Guadagnino",
+    "date": "Jan 8 2027",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "Finding Clarissa : Arie & Chuko Esiri Selects",
+    "date": "Jan 15 2027",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "Clarissa",
+    "date": "Jan 22 2027",
+    "reason": "duplicate of existing \"Clarissa\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Golem",
+    "date": "Jan 25 2027",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "Shōhei Imamura: The Entomologist",
+    "date": "Jan 29 2027",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "Everytime",
+    "date": "Feb 12 2027",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "Dao",
+    "date": "Feb 19 2027",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Congress",
+    "date": "Feb 22 2027",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "Sound + Vision",
+    "date": "Feb 26 2027",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "Rendez-Vous with French Cinema 2027",
+    "date": "Mar 4 2027",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Meltdown",
+    "date": "Mar 12 2027",
+    "reason": "duplicate of existing \"The Meltdown\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "Valeska Grisebach Selects",
+    "date": "Mar 15 2027",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Dreamed Adventure",
+    "date": "Mar 19 2027",
+    "reason": "duplicate of existing \"The Dreamed Adventure\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "The Unknown",
+    "date": "Mar 26 2027",
+    "reason": "duplicate of existing \"The Unknown\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "New Directors/New Films 2027",
+    "date": "Apr 7 2027",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "New York African Film Festival 2027",
+    "date": "May 5 2027",
+    "reason": "duplicate of existing \"New York African Film Festival\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Film at Lincoln Center",
+    "event": "Open Roads: New Italian Cinema 2027",
+    "date": "May 27 2027",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Nuyorican Poets Cafe",
+    "event": "2026 Grand Slam",
+    "date": "Dec 18",
+    "reason": "duplicate of existing \"Grand Slam\"",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The 41st Annual Tribute to Dr. Martin Luther King, Jr.",
+    "date": "Jan 18 2027",
+    "reason": "duplicate of existing \"The 41st Annual Tribute to Dr. Martin Luther King, Jr.\"",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "The BAM Ball",
+    "date": "Mar 4 2027",
+    "reason": "duplicate of existing \"The BAM Ball\"",
+    "source": "llm"
+  },
+  {
+    "venue": "BAM",
+    "event": "DanceAfrica 50",
+    "date": "May 28 2027",
+    "reason": "duplicate of existing \"DanceAfrica 50\"",
+    "source": "llm"
+  },
+  {
+    "venue": "The Bushwick Starr",
+    "event": "Make Believers",
+    "date": "Dec 1",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "The Bushwick Starr",
+    "event": "Jackie/Jacquie",
+    "date": "Dec 2",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "The Bushwick Starr",
+    "event": "The Fifth Plague",
+    "date": "Dec 7",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "The Bushwick Starr",
+    "event": "The Haunting of ecila: A Clown Show",
+    "date": "Dec 8",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "The Bushwick Starr",
+    "event": "I’m a Really Good Swimmer",
+    "date": "Dec 9",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Soho Playhouse",
+    "event": "New Tricks Stories",
+    "date": "Dec 20",
+    "reason": "duplicate of existing \"New Tricks Stories\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Soho Playhouse",
+    "event": "how to live a jellicle life: life lessons from the 2019 hit movie musical 'cats'",
+    "date": "Dec 23",
+    "reason": "duplicate of existing \"how to live a jellicle life: life lessons from the 2019 hit movie musical 'cats'\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Atlantic Theater Company",
+    "event": "Too Bad For Her",
+    "date": "Jan 9 2027",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Bedlam",
+    "event": "Are the Bennet Girls OK?",
+    "date": "Jan 26 2027",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Bedlam",
+    "event": "Othello",
+    "date": "Mar 4 2027",
+    "reason": "duplicate of existing \"Othello\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Textile Arts Center",
+    "event": "4 Week Natural Dyeing 101",
+    "date": "Jan 4 2027",
+    "reason": "duplicate of existing \"4 Week Natural Dyeing 101\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Textile Arts Center",
+    "event": "4 Week Weaving 101",
+    "date": "Jan 4 2027",
+    "reason": "duplicate of existing \"4 Week Sewing 101\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Textile Arts Center",
+    "event": "4 Week Weaving 101",
+    "date": "Jan 5 2027",
+    "reason": "duplicate of existing \"4 Week Weaving 101\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Textile Arts Center",
+    "event": "4 Week Machine Knitting 101",
+    "date": "Jan 5 2027",
+    "reason": "duplicate of existing \"4 Week Machine Knitting 101\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Textile Arts Center",
+    "event": "4 Week Basket Weaving 101",
+    "date": "Jan 5 2027",
+    "reason": "duplicate of existing \"4 Week Weaving 101\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Textile Arts Center",
+    "event": "4 Week Screen Printing 101",
+    "date": "Jan 6 2027",
+    "reason": "duplicate of existing \"4 Week Screen Printing 101\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Textile Arts Center",
+    "event": "5 Week Weaving 102: Projects",
+    "date": "Jan 6 2027",
+    "reason": "duplicate of existing \"5 Week Weaving 102: Projects\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Textile Arts Center",
+    "event": "4 Week Machine Knitting 101",
+    "date": "Jan 7 2027",
+    "reason": "same class at this venue within 28 days",
+    "source": "llm"
+  },
+  {
+    "venue": "Textile Arts Center",
+    "event": "4 Week Sewing 102: Closures + Details",
+    "date": "Jan 7 2027",
+    "reason": "duplicate of existing \"4 Week Sewing 102: Closures + Details\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Textile Arts Center",
+    "event": "4 Week Quilting 101",
+    "date": "Jan 7 2027",
+    "reason": "duplicate of existing \"4 Week Quilting 101\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Textile Arts Center",
+    "event": "Weekend Intensive Machine Knitting 101",
+    "date": "Jan 9 2027",
+    "reason": "duplicate of existing \"Weekend Intensive Machine Knitting 101\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Textile Arts Center",
+    "event": "4 Week Sewing 101",
+    "date": "Jan 9 2027",
+    "reason": "same class at this venue within 28 days",
+    "source": "llm"
+  },
+  {
+    "venue": "Textile Arts Center",
+    "event": "4 Week Bobbin Lace 101",
+    "date": "Jan 9 2027",
+    "reason": "duplicate of existing \"4 Week Bobbin Lace 101\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Center for Book Arts",
+    "event": "Expand your creativity and skills with Papercutting",
+    "date": "Feb 13 2027",
+    "reason": "duplicate of existing \"Expand your creativity and skills with Papercutting\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Center for Book Arts",
+    "event": "Hands-On Introduction to Bookbinding",
+    "date": "Feb 16 2027",
+    "reason": "duplicate of existing \"Hands-On Introduction to Bookbinding\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Center for Book Arts",
+    "event": "The Traveling Zhen Xian Bao",
+    "date": "Feb 17 2027",
+    "reason": "duplicate of existing \"The Traveling Zhen Xian Bao\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Center for Book Arts",
+    "event": "Make the Thing: A small press publishing bootcamp",
+    "date": "Feb 18 2027",
+    "reason": "duplicate of existing \"Make the Thing: A small press publishing bootcamp\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Center for Book Arts",
+    "event": "Introduction to Hot Stamping",
+    "date": "Feb 20 2027",
+    "reason": "duplicate of existing \"Introduction to Hot Stamping\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Center for Book Arts",
+    "event": "Intro to Long Stitch",
+    "date": "Feb 23 2027",
+    "reason": "duplicate of existing \"Intro to Long Stitch\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Center for Book Arts",
+    "event": "Zines, Zines, Zines!",
+    "date": "Feb 24 2027",
+    "reason": "duplicate of existing \"Zines, Zines, Zines!\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Center for Book Arts",
+    "event": "Clamshell Boxes",
+    "date": "Feb 26 2027",
+    "reason": "duplicate of existing \"Clamshell Boxes\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Center for Book Arts",
+    "event": "Drum Leaf Binding and Its Precedents",
+    "date": "Mar 1 2027",
+    "reason": "duplicate of existing \"Drum Leaf Binding and Its Precedents\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Center for Book Arts",
+    "event": "Intro to Stab-binding",
+    "date": "Mar 2 2027",
+    "reason": "duplicate of existing \"Intro to Stab-binding\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Center for Book Arts",
+    "event": "Slipcases",
+    "date": "Mar 6 2027",
+    "reason": "duplicate of existing \"Slipcases\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Center for Book Arts",
+    "event": "Relief-printed accordion books for kids & caregivers",
+    "date": "Mar 7 2027",
+    "reason": "children's programming",
+    "source": "llm"
+  },
+  {
+    "venue": "Center for Book Arts",
+    "event": "Paper Case Binding",
+    "date": "Mar 7 2027",
+    "reason": "duplicate of existing \"Paper Case Binding\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Center for Book Arts",
+    "event": "The Illegible Book",
+    "date": "Mar 10 2027",
+    "reason": "duplicate of existing \"The Illegible Book\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Center for Book Arts",
+    "event": "The Flag Book: A Travel Quest",
+    "date": "Mar 11 2027",
+    "reason": "duplicate of existing \"The Flag Book: A Travel Quest\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Center for Book Arts",
+    "event": "Suminagashi Marbling",
+    "date": "Mar 17 2027",
+    "reason": "duplicate of existing \"Suminagashi Marbling\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Center for Book Arts",
+    "event": "Gel Plate Printing",
+    "date": "Mar 20 2027",
+    "reason": "duplicate of existing \"Gel Plate Printing\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Center for Book Arts",
+    "event": "Analog Counterculture: Hectograph and Spirit Duplication",
+    "date": "Mar 22 2027",
+    "reason": "duplicate of existing \"Analog Counterculture: Hectograph and Spirit Duplication\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Center for Book Arts",
+    "event": "Analog Counterculture: Mimeograph and Stencil Printing",
+    "date": "Mar 23 2027",
+    "reason": "duplicate of existing \"Analog Counterculture: Mimeograph and Stencil Printing\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Center for Book Arts",
+    "event": "Hello Hanji: A Brief Introduction to Korean Paper",
+    "date": "Mar 27 2027",
+    "reason": "duplicate of existing \"Hello Hanji: A Brief Introduction to Korean Paper\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Penumbra Foundation",
+    "event": "Lumen Printing with Rachelle Bussières",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Lumen Printing with Rachelle Bussières\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Penumbra Foundation",
+    "event": "Mini Series: Cyanotype with Jarrett Esaw",
+    "date": "Jan 13 2027",
+    "reason": "duplicate of existing \"Mini Series: Cyanotype with Jarrett Esaw\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Penumbra Foundation",
+    "event": "Albumen with Jarrett Esaw",
+    "date": "Jan 16 2027",
+    "reason": "duplicate of existing \"Albumen with Jarrett Esaw\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Penumbra Foundation",
+    "event": "Lighting for Film with Andreas Laszlo Konrath",
+    "date": "Jan 16 2027",
+    "reason": "duplicate of existing \"Lighting for Film with Andreas Laszlo Konrath\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Penumbra Foundation",
+    "event": "Mini Series: Kallitype with Jarrett Esaw",
+    "date": "Jan 20 2027",
+    "reason": "duplicate of existing \"Mini Series: Kallitype with Jarrett Esaw\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Penumbra Foundation",
+    "event": "Tri-Color Gum Bichromate with Tony Gonzalez",
+    "date": "Jan 23 2027",
+    "reason": "duplicate of existing \"Tri-Color Gum Bichromate with Tony Gonzalez\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Penumbra Foundation",
+    "event": "Intro to Alt Process: Salt and Silver with Morgan Post",
+    "date": "Jan 26 2027",
+    "reason": "duplicate of existing \"Intro to Alt Process: Salt and Silver with Morgan Post\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Penumbra Foundation",
+    "event": "Mini Series: Platinum Palladium with Jarrett Esaw",
+    "date": "Jan 27 2027",
+    "reason": "duplicate of existing \"Mini Series: Platinum Palladium with Jarrett Esaw\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Penumbra Foundation",
+    "event": "The Book: As an Object & As an Idea with Victor Sira",
+    "date": "Jan 28 2027",
+    "reason": "duplicate of existing \"The Book: As an Object & As an Idea with Victor Sira\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Penumbra Foundation",
+    "event": "Intro to Wet Plate with Sam Dole",
+    "date": "Jan 30 2027",
+    "reason": "duplicate of existing \"Intro to Wet Plate with Sam Dole\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Penumbra Foundation",
+    "event": "Wet Plate Practice Day",
+    "date": "Feb 1 2027",
+    "reason": "duplicate of existing \"Wet Plate Practice Day\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Penumbra Foundation",
+    "event": "Experiments in Being: Blurring Photographic Boundaries with Naima Green",
+    "date": "Feb 2 2027",
+    "reason": "duplicate of existing \"Experiments in Being: Blurring Photographic Boundaries\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Penumbra Foundation",
+    "event": "Cliché Verre With Daniel Hojnacki",
+    "date": "Feb 6 2027",
+    "reason": "duplicate of existing \"Cliché Verre With Daniel Hojnacki\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Penumbra Foundation",
+    "event": "Intro to Platinum Palladium with Tricia Rosenkilde",
+    "date": "Feb 6 2027",
+    "reason": "duplicate of existing \"Intro to Platinum Palladium with Tricia Rosenkilde\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Penumbra Foundation",
+    "event": "Chemical Painting with Rose Frisenda",
+    "date": "Feb 13 2027",
+    "reason": "duplicate of existing \"Chemical Painting with Rose Frisenda\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Penumbra Foundation",
+    "event": "Making Photographs on Glass & Metal with Morgan Post",
+    "date": "Feb 20 2027",
+    "reason": "duplicate of existing \"Making Photographs on Glass & Metal with Morgan Post\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Penumbra Foundation",
+    "event": "Zine Crash Course with Andreas Laszlo Konrath",
+    "date": "Feb 20 2027",
+    "reason": "duplicate of existing \"Zine Crash Course with Andreas Laszlo Konrath\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Penumbra Foundation",
+    "event": "Portraiture: History & Practice with Ian Lewandowski",
+    "date": "Feb 24 2027",
+    "reason": "duplicate of existing \"Portraiture: History & Practice\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Penumbra Foundation",
+    "event": "Developing 35mm Film with Sophie Schwartz",
+    "date": "Feb 27 2027",
+    "reason": "duplicate of existing \"Developing 35mm Film with Sophie Schwartz\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Penumbra Foundation",
+    "event": "Intro to Silver Gelatin Printing with Sophie Schwartz",
+    "date": "Feb 28 2027",
+    "reason": "duplicate of existing \"Intro to Silver Gelatin Printing with Sophie Schwartz\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Penumbra Foundation",
+    "event": "Intro to Alt Process: Siderotypes with Morgan Post",
+    "date": "Mar 2 2027",
+    "reason": "duplicate of existing \"Intro to Alt Process: Siderotypes\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Penumbra Foundation",
+    "event": "Building a Body of Work with Patricia Voulgaris",
+    "date": "Mar 11 2027",
+    "reason": "duplicate of existing \"Building a Body of Work\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Workshop: Colorful Paperweights + Tumblers",
+    "date": "Dec 12",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Workshop: Drinking Tumblers",
+    "date": "Dec 12",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Workshop: Colorful Bowls",
+    "date": "Dec 12",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Workshop: Stemless Wine Glasses",
+    "date": "Dec 12",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Workshop: Holiday Ornaments",
+    "date": "Dec 12",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Neon Workshop",
+    "date": "Dec 12",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Flameworking Workshop",
+    "date": "Dec 12",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Workshop: Glass Beads",
+    "date": "Dec 12",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Workshop: Glass Rings",
+    "date": "Dec 12",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "Weekend Course: Imagining Botanical Forms",
+    "date": "Dec 12",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "Small Flames, Big Personalities: Glass Animals",
+    "date": "Dec 12",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Workshop: Colorful Paperweights + Tumblers",
+    "date": "Dec 13",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Workshop: Drinking Tumblers",
+    "date": "Dec 13",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Workshop: Colorful Bowls",
+    "date": "Dec 13",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Workshop: Stemless Wine Glasses",
+    "date": "Dec 13",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Workshop: Holiday Ornaments",
+    "date": "Dec 13",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Neon Workshop",
+    "date": "Dec 13",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Workshop: Glass Beads",
+    "date": "Dec 13",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Workshop: Glass Rings",
+    "date": "Dec 13",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "Weekend Course: Imagining Botanical Forms",
+    "date": "Dec 13",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "Small Flames, Big Personalities: Glass Animals",
+    "date": "Dec 13",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Workshop: Colorful Paperweights + Tumblers",
+    "date": "Dec 19",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Workshop: Drinking Tumblers",
+    "date": "Dec 19",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Workshop: Colorful Bowls",
+    "date": "Dec 19",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Workshop: Stemless Wine Glasses",
+    "date": "Dec 19",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Workshop: Holiday Ornaments",
+    "date": "Dec 19",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Neon Workshop",
+    "date": "Dec 19",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Flameworking Workshop",
+    "date": "Dec 19",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Workshop: Glass Beads",
+    "date": "Dec 19",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Glass",
+    "event": "One Day Workshop: Glass Rings",
+    "date": "Dec 19",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Craft Company",
+    "event": "Create & Celebrate: A Craft Party for DIY Gift Making! (Full Party Pass)",
+    "date": "Dec 19",
+    "reason": "duplicate of existing \"Create & Celebrate: A Craft Party for DIY Gift Making!\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Craft Company",
+    "event": "CREATE & CELEBRATE: Embossed Tin Ornaments",
+    "date": "Dec 19",
+    "reason": "duplicate of existing \"CREATE & CELEBRATE: Embossed Tin Ornaments\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Craft Company",
+    "event": "CREATE & CELEBRATE: Retro Baubles",
+    "date": "Dec 19",
+    "reason": "duplicate of existing \"CREATE & CELEBRATE: Retro Baubles\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Craft Company",
+    "event": "CREATE & CELEBRATE: Beaded Snowflake Ornaments",
+    "date": "Dec 19",
+    "reason": "duplicate of existing \"CREATE & CELEBRATE: Beaded Snowflake Ornmanents\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Craft Company",
+    "event": "CREATE & CELEBRATE: Mini Pressed Flower Frames",
+    "date": "Dec 19",
+    "reason": "duplicate of existing \"CREATE & CELEBRATE: Mini Pressed Flower Frames\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Craft Company",
+    "event": "CREATE & CELEBRATE: Embroidered Beanies",
+    "date": "Dec 19",
+    "reason": "duplicate of existing \"CREATE & CELEBRATE: Embroidered Beanies\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Craft Company",
+    "event": "CREATE & CELEBRATE: Snow Globes",
+    "date": "Dec 19",
+    "reason": "duplicate of existing \"CREATE & CELEBRATE: Snow Globes\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makerspace NYC",
+    "event": "Intro to MIG Welding - half-day",
+    "date": "Jan 9 2027",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Makerspace NYC",
+    "event": "Intro to MIG Welding - half-day",
+    "date": "Jan 10 2027",
+    "reason": "duplicate of existing \"Intro to MIG Welding - half-day\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makerspace NYC",
+    "event": "Hammered Copper Spoon",
+    "date": "Jan 13 2027",
+    "reason": "duplicate of existing \"Hammered Copper Spoon\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makerspace NYC",
+    "event": "Intermediate MIG Welding - half-day",
+    "date": "Jan 16 2027",
+    "reason": "duplicate of existing \"Intermediate MIG Welding - half-day\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makerspace NYC",
+    "event": "Build-A-Belt",
+    "date": "Jan 23 2027",
+    "reason": "duplicate of existing \"Build-A-Belt\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makerspace NYC",
+    "event": "Sewing Upcycling: 6-hr intensive",
+    "date": "Jan 24 2027",
+    "reason": "duplicate of existing \"Sewing Upcycling: 6-hr intensive\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makerspace NYC",
+    "event": "TIG Welding: 2-session course",
+    "date": "Jan 30 2027",
+    "reason": "duplicate of existing \"TIG Welding: 2-session course\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makerspace NYC",
+    "event": "Build a Bughouse Workshop",
+    "date": "Jun 13 2027",
+    "reason": "duplicate of existing \"Build a Bughouse Workshop\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Poets",
+    "event": "Welcome Meeting",
+    "date": "Jan 11 2027",
+    "reason": "duplicate of existing \"Welcome Meeting\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Poets",
+    "event": "Core Craft Lab with Vanessa Jimenez Gabb",
+    "date": "Jan 17 2027",
+    "reason": "duplicate of existing \"Core Craft Lab with Vanessa Jimenez Gabb\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Poets",
+    "event": "Core Workshop #1: Thinking in Form",
+    "date": "Jan 25 2027",
+    "reason": "duplicate of existing \"Core Workshop #1: Thinking in Form with Vanessa Jimenez Gabb\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Poets",
+    "event": "Craft Lab #2",
+    "date": "Mar 14 2027",
+    "reason": "duplicate of existing \"Craft Lab #2\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Poets",
+    "event": "Craft Lab #3",
+    "date": "May 2 2027",
+    "reason": "duplicate of existing \"Craft Lab #3\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Poets",
+    "event": "Mid-Year Showcase",
+    "date": "Jun 9 2027",
+    "reason": "duplicate of existing \"Mid-Year Showcase\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Lower East Side Printshop",
+    "event": "Advanced Screenprinting with Teke Cocina",
+    "date": "Jan 16 2027",
+    "reason": "duplicate of existing \"Advanced Screenprinting with Teke Cocina\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Lower East Side Printshop",
+    "event": "Valentine’s Day Zine Workshop with Jeremy Ruiz and Carly Moreno",
+    "date": "Feb 7 2027",
+    "reason": "duplicate of existing \"Valentine’s Day Zine Workshop with Jeremy Ruiz and Carly Moreno\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Lower East Side Printshop",
+    "event": "Mokuhanga (Japanese Woodblock Printing) with Takuji Hamanaka",
+    "date": "Feb 17 2027",
+    "reason": "duplicate of existing \"Mokuhanga (Japanese Woodblock Printing) with Takuji Hamanaka\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Lower East Side Printshop",
+    "event": "Intro to Printmaking I with Julia Elsas",
+    "date": "Feb 23 2027",
+    "reason": "duplicate of existing \"Intro to Printmaking I with Julia Elsas\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Lower East Side Printshop",
+    "event": "The Poetics of Printmaking with Mila Jao Barry",
+    "date": "Feb 27 2027",
+    "reason": "duplicate of existing \"The Poetics of Printmaking with Mila Jao Barry (a linocut x huiwen poetry workshop)\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Lower East Side Printshop",
+    "event": "Intaglio with Ian Ruppenthal",
+    "date": "Mar 4 2027",
+    "reason": "duplicate of existing \"Intaglio with Ian Ruppenthal\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Lower East Side Printshop",
+    "event": "Intro to Woodcut Printing with Anat Keinan",
+    "date": "Mar 14 2027",
+    "reason": "duplicate of existing \"Intro to Woodcut Printing with Anat Keinan\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Lower East Side Printshop",
+    "event": "Sculptural Print and Alternative Techniques with Priyanka Kumar",
+    "date": "Apr 5 2027",
+    "reason": "duplicate of existing \"Sculptural Print and Alternative Techniques with Priyanka Kumar\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Robert Blackburn Printmaking Workshop",
+    "event": "RISO // JANUARY",
+    "date": "Jan 9 2027",
+    "reason": "duplicate of existing \"Riso // January\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Robert Blackburn Printmaking Workshop",
+    "event": "INTRO TO SCREENPRINT // JANUARY",
+    "date": "Jan 16 2027",
+    "reason": "duplicate of existing \"Intro to Screenprint // January\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Robert Blackburn Printmaking Workshop",
+    "event": "DISCOVER YOUR COLLAGRAPH // JANUARY",
+    "date": "Jan 30 2027",
+    "reason": "duplicate of existing \"Discover Your Collagraph // January\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Robert Blackburn Printmaking Workshop",
+    "event": "INTRO TO LINOCUT // FEBRUARY",
+    "date": "Feb 2 2027",
+    "reason": "duplicate of existing \"Intro to Linocut // February\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Robert Blackburn Printmaking Workshop",
+    "event": "ETCHING I (EVENINGS) // FEBRUARY",
+    "date": "Feb 4 2027",
+    "reason": "duplicate of existing \"Etching I (Evenings) // February\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Robert Blackburn Printmaking Workshop",
+    "event": "RISO // FEBRUARY",
+    "date": "Feb 6 2027",
+    "reason": "duplicate of existing \"Riso // February\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Robert Blackburn Printmaking Workshop",
+    "event": "MEZZOTINT // FEBRUARY",
+    "date": "Feb 13 2027",
+    "reason": "duplicate of existing \"Mezzotint // February\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Robert Blackburn Printmaking Workshop",
+    "event": "INTRO TO SCREENPRINT // FEBRUARY",
+    "date": "Feb 27 2027",
+    "reason": "duplicate of existing \"Intro to Screenprint // February\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Robert Blackburn Printmaking Workshop",
+    "event": "RISO // MARCH",
+    "date": "Mar 6 2027",
+    "reason": "duplicate of existing \"Riso // March\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Robert Blackburn Printmaking Workshop",
+    "event": "ETCHING I (MORNINGS) // MARCH",
+    "date": "Mar 12 2027",
+    "reason": "duplicate of existing \"Etching I (Mornings) // March\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Robert Blackburn Printmaking Workshop",
+    "event": "STONE LITHOGRAPHY // MARCH",
+    "date": "Mar 13 2027",
+    "reason": "duplicate of existing \"Stone Lithography // March\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Robert Blackburn Printmaking Workshop",
+    "event": "CMYK SCREENPRINTING // MARCH",
+    "date": "Mar 20 2027",
+    "reason": "duplicate of existing \"Cmyk Screenprinting // March\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Robert Blackburn Printmaking Workshop",
+    "event": "ADVANCED COLOR LITHOGRAPHY // APRIL",
+    "date": "Apr 3 2027",
+    "reason": "duplicate of existing \"Advanced Color Lithography // April\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Robert Blackburn Printmaking Workshop",
+    "event": "RISO // APRIL",
+    "date": "Apr 3 2027",
+    "reason": "duplicate of existing \"Riso // April\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Robert Blackburn Printmaking Workshop",
+    "event": "INTRO TO LINOCUT // APRIL",
+    "date": "Apr 6 2027",
+    "reason": "duplicate of existing \"Intro to Linocut // April\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Robert Blackburn Printmaking Workshop",
+    "event": "INTRO TO SCREENPRINT // APRIL",
+    "date": "Apr 17 2027",
+    "reason": "duplicate of existing \"Intro to Screenprint // April\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Robert Blackburn Printmaking Workshop",
+    "event": "ETCHING II // APRIL & MAY",
+    "date": "Apr 22 2027",
+    "reason": "duplicate of existing \"Etching II // April & May\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Robert Blackburn Printmaking Workshop",
+    "event": "PHOTOLITHO: HAND-DRAWN // APRIL",
+    "date": "Apr 23 2027",
+    "reason": "duplicate of existing \"Photolitho: Hand-Drawn // April\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Robert Blackburn Printmaking Workshop",
+    "event": "ALUMINUM PLATE LITHOGRAPHY // APRIL & MAY",
+    "date": "Apr 24 2027",
+    "reason": "duplicate of existing \"Aluminum Plate Lithography // April & May\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Robert Blackburn Printmaking Workshop",
+    "event": "RISO // MAY",
+    "date": "May 1 2027",
+    "reason": "duplicate of existing \"Riso // May\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Robert Blackburn Printmaking Workshop",
+    "event": "TEXTILE SCREENPRINTING // MAY",
+    "date": "May 8 2027",
+    "reason": "duplicate of existing \"Textile Screenprinting // May\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Robert Blackburn Printmaking Workshop",
+    "event": "INTRO TO SCREENPRINT // MAY",
+    "date": "May 15 2027",
+    "reason": "duplicate of existing \"Intro to Screenprint // May\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "Between Proof and Pulp: Finding Inspiration through Collaboration with Andrew Betancourt",
+    "date": "Dec 17",
+    "reason": "duplicate of existing \"Between Proof and Pulp: Finding Inspiration through Collaboration with Andrew Betancourt\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Dieu Donné",
+    "event": "First Fridays at Dieu Donné - January 2027",
+    "date": "Jan 8 2027",
+    "reason": "duplicate of existing \"First Fridays at Dieu Donné\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Powerhouse Arts",
+    "event": "Monoprinting, Stencil, and Slip Transfer on Clay with Andrew Cornell Robinson",
+    "date": "Feb 7 2027",
+    "reason": "pottery, jewelry or shoemaking class",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Holiday Woodturning Studio with Alan Dorsey",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Holiday Woodturning Studio with Alan Dorsey\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Wood Shop Basics: Chopping Block - DEC",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Wood Shop Basics: Chopping Block\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Furniture Making: Table - DEC",
+    "date": "Dec 14",
+    "reason": "duplicate of existing \"Furniture Making: Table\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Intro to Hand Tools: Mallet - DEC",
+    "date": "Dec 14",
+    "reason": "duplicate of existing \"Intro to Hand Tools: Mallet\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Wood Shop Basics - Coat Hangers - DEC",
+    "date": "Dec 20",
+    "reason": "duplicate of existing \"Wood Shop Basics - Coat Hangers\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Tiny Box in Two Days - DEC",
+    "date": "Dec 21",
+    "reason": "duplicate of existing \"Tiny Box in Two Days\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Carve Your Ornaments - Kids + You",
+    "date": "Dec 23 2026",
+    "reason": "children's programming",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Routers 101: Deep Dive! - JAN",
+    "date": "Jan 4 2027",
+    "reason": "duplicate of existing \"Routers 101: Deep Dive!\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Women+ Furniture Making: Table - JAN",
+    "date": "Jan 5 2027",
+    "reason": "duplicate of existing \"Women+ Furniture Making: Table\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Carving for Beginners - JAN",
+    "date": "Jan 6 2027",
+    "reason": "duplicate of existing \"Carving for Beginners\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Start Woodworking! - JAN",
+    "date": "Jan 8 2027",
+    "reason": "duplicate of existing \"Start Woodworking!\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Intro to Woodworking - Step Stool - JAN",
+    "date": "Jan 9 2027",
+    "reason": "duplicate of existing \"Intro to Woodworking - Step Stool\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Decorative Boxes: Intermediate - JAN",
+    "date": "Jan 9 2027",
+    "reason": "duplicate of existing \"Decorative Boxes: Intermediate\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Plant Stand Workshop - JAN",
+    "date": "Jan 10 2027",
+    "reason": "duplicate of existing \"Plant Stand Workshop\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Bowl Turning for Beginners - JAN",
+    "date": "Jan 11 2027",
+    "reason": "duplicate of existing \"Bowl Turning for Beginners\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Lathe 101: Learn to Turn! - JAN",
+    "date": "Jan 12 2027",
+    "reason": "duplicate of existing \"Lathe 101: Learn to Turn!\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Wood Shop Basics: Chopping Block - JAN",
+    "date": "Jan 13 2027",
+    "reason": "duplicate of existing \"Wood Shop Basics: Chopping Block\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Bowl Level II - JAN",
+    "date": "Jan 13 2027",
+    "reason": "duplicate of existing \"Bowl Level II\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Intro to Hand Tools : Mallet - JAN",
+    "date": "Jan 18 2027",
+    "reason": "duplicate of existing \"Intro to Hand Tools : Mallet\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Simple Plywood Storage - JAN",
+    "date": "Jan 18 2027",
+    "reason": "duplicate of existing \"Simple Plywood Storage\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Makeville Studio",
+    "event": "Wood Shop Basics: Utensils - JAN",
+    "date": "Jan 31 2027",
+    "reason": "duplicate of existing \"Wood Shop Basics: Utensils\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Color Printing Group Workshop",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Color Printing Group Workshop\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "B&W Printing Group Workshop",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"B&W Printing Group Workshop 12/13/26, 10AM-1PM\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Film Camera and Film Processing Group Workshop",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"B&W Printing Group Workshop 12/13/26, 10AM-1PM\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Color Printing Group Workshop",
+    "date": "Dec 19",
+    "reason": "duplicate of existing \"Color Printing Group Workshop 12/19/26, 10AM - 1PM\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "B&W Printing Group Workshop",
+    "date": "Dec 20",
+    "reason": "duplicate of existing \"B&W Printing Group Workshop 12/20/26, 10AM-1PM\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Color Printing Group Workshop",
+    "date": "Jan 9 2027",
+    "reason": "duplicate of existing \"Color Printing Group Workshop\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "B&W Printing Group Workshop",
+    "date": "Jan 10 2027",
+    "reason": "duplicate of existing \"B&W Printing Group Workshop\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "B&W Printing Group Workshop",
+    "date": "Jan 30 2027",
+    "reason": "duplicate of existing \"B&W Printing Group Workshop 1/30/27, 10AM - 1PM\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Gowanus Darkroom",
+    "event": "Color Printing Group Workshop",
+    "date": "Jan 31 2027",
+    "reason": "duplicate of existing \"Color Printing Group Workshop 1/31/27, 10AM-1PM\"",
+    "source": "llm"
+  },
+  {
+    "venue": "International Center of Photography",
+    "event": "Film Screening—Gulabi Gang",
+    "date": "Dec 14",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "International Center of Photography",
+    "event": "Book Event—Edmund Clark & Crofton Black: “Cosmopolemos”",
+    "date": "Dec 17",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "International Center of Photography",
+    "event": "ICP x ROAR: A Master Class in Learning About the Photography Market and the Art of Collecting",
+    "date": "Feb 2 2027",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Conservatory of Music",
+    "event": "Next-Gen Jazz Presents John Petrucelli: An Interactive Album Release",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"John Petrucelli: An Interactive Album Release\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Conservatory of Music",
+    "event": "Holiday Fest 2026",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Holiday Fest\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Conservatory of Music",
+    "event": "Twelfth Night: A Holiday Live Reading with Smith Street Stage",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Twelfth Night: A Holiday Live Reading with Smith Street Stage\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Conservatory of Music",
+    "event": "Youth Bluegrass Jam (Ages 11-18)",
+    "date": "Jan 10 2027",
+    "reason": "children's programming",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Conservatory of Music",
+    "event": "BCCO Winter Concert: Vaughan Williams’ Symphony no. 5",
+    "date": "Jan 16 2027",
+    "reason": "duplicate of existing \"BCCO Winter Concert: Vaughan Williams’ Symphony no. 5\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Conservatory of Music",
+    "event": "The Brooklyn Conservatory Chorale Presents: Mozart and Stravinsky For the Masses!",
+    "date": "Jan 30 2027",
+    "reason": "duplicate of existing \"Mozart and Stravinsky For the Masses!\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Ailey Extension",
+    "event": "Ailey Classics Workshop with Sarita Allen",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Ailey Classics Workshop with Sarita Allen\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Ailey Extension",
+    "event": "Zumba® Holiday Dance Party",
+    "date": "Dec 18 2026",
+    "reason": "not an art event",
+    "source": "llm"
+  },
+  {
+    "venue": "Ailey Extension",
+    "event": "Intro to Heels Workshop with Aaron Thomas",
+    "date": "Dec 18",
+    "reason": "duplicate of existing \"Intro to Heels Workshop with Aaron Thomas\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Ailey Extension",
+    "event": "Celebrating Alvin Ailey Workshop with Renee Robinson",
+    "date": "Jan 9 2027",
+    "reason": "duplicate of existing \"Celebrating Alvin Ailey Workshop with Renee Robinson\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Ailey Extension",
+    "event": "New Year’s Wellness Workshop",
+    "date": "Jan 10 2027",
+    "reason": "duplicate of existing \"New Year’s Wellness Workshop\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Ailey Extension",
+    "event": "African Dance and Drum Festival: Day 1",
+    "date": "Jan 22 2027",
+    "reason": "duplicate of existing \"African Dance and Drum Festival\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Ailey Extension",
+    "event": "African Dance and Drum Festival: Day 2",
+    "date": "Jan 23 2027",
+    "reason": "duplicate of existing \"African Dance and Drum Festival\"",
+    "source": "llm"
+  },
+  {
+    "venue": "NYC Sacred Harp",
+    "event": "The Joe Beasley Singing",
+    "date": "Dec 13",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklynite Choir",
+    "event": "Brooklynite Choir Rehearsal",
+    "date": "Dec 16",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklynite Choir",
+    "event": "Brooklynite Choir Rehearsal",
+    "date": "Jan 6 2027",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklynite Choir",
+    "event": "Brooklynite Choir Rehearsal",
+    "date": "Jan 13 2027",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklynite Choir",
+    "event": "Brooklynite Choir Rehearsal",
+    "date": "Jan 20 2027",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklynite Choir",
+    "event": "Brooklynite Choir Rehearsal",
+    "date": "Jan 27 2027",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklynite Choir",
+    "event": "Brooklynite Choir Rehearsal",
+    "date": "Feb 3 2027",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklynite Choir",
+    "event": "Brooklynite Choir Rehearsal",
+    "date": "Feb 10 2027",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklynite Choir",
+    "event": "Brooklynite Choir Final Performance",
+    "date": "Feb 12 2027",
+    "reason": "duplicate of existing \"Brooklynite Choir Final Performance\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Dance Practice NYC",
+    "event": "contact improv jam XL edition",
+    "date": "Dec 12",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Dance Practice NYC",
+    "event": "TOGETHER NOW! club dancing class",
+    "date": "Dec 18",
+    "reason": "date not literally in source HTML",
+    "source": "llm"
+  },
+  {
+    "venue": "Dance Practice NYC",
+    "event": "contact improv: beginners class",
+    "date": "Apr 19 2027",
+    "reason": "duplicate of existing \"contact improv: beginners class\"",
+    "source": "llm"
+  },
+  {
+    "venue": "IFC Center",
+    "event": "La Gradiva",
+    "date": "Dec 16",
+    "reason": "duplicate of existing \"La Gradiva\"",
+    "source": "llm"
+  },
+  {
+    "venue": "IFC Center",
+    "event": "Coward",
+    "date": "Dec 17",
+    "reason": "duplicate of existing \"Coward\"",
+    "source": "llm"
+  },
+  {
+    "venue": "IFC Center",
+    "event": "La Gradiva",
+    "date": "Dec 18",
+    "reason": "duplicate of existing \"La Gradiva\"",
+    "source": "llm"
+  },
+  {
+    "venue": "IFC Center",
+    "event": "La Gradiva",
+    "date": "Dec 19",
+    "reason": "duplicate of existing \"La Gradiva\"",
+    "source": "llm"
+  },
+  {
+    "venue": "IFC Center",
+    "event": "Gremlins",
+    "date": "Dec 21",
+    "reason": "duplicate of existing \"Gremlins\"",
+    "source": "llm"
+  },
+  {
+    "venue": "DCTV",
+    "event": "Digital Cinematography: Camera",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Digital Cinematography: Camera\"",
+    "source": "llm"
+  },
+  {
+    "venue": "School for Poetic Computation",
+    "event": "Indigenous Cartography and GIS: Mapping What Was Meant to Disappear",
+    "date": "Jan 20 2027",
+    "reason": "duplicate of existing \"Indigenous Cartography and GIS: Mapping What Was Meant to Disappear\"",
+    "source": "llm"
+  },
+  {
+    "venue": "School for Poetic Computation",
+    "event": "Singing to Ourselves: Animating 3D Characters",
+    "date": "Jan 21 2027",
+    "reason": "duplicate of existing \"Singing to Ourselves: Animating 3D Characters\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Harvestworks",
+    "event": "Harvestworks Sustaining Circle Winter 2026",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Sustaining Circle Winter\"",
+    "source": "llm"
+  },
+  {
+    "venue": "343 Labs",
+    "event": "Logic Beginner [NYC]",
+    "date": "Jan 4 2027",
+    "reason": "duplicate of existing \"Logic Beginner [NYC]\"",
+    "source": "llm"
+  },
+  {
+    "venue": "343 Labs",
+    "event": "Ableton Intermediate [NYC]",
+    "date": "Jan 4 2027",
+    "reason": "duplicate of existing \"Ableton Intermediate [NYC]\"",
+    "source": "llm"
+  },
+  {
+    "venue": "343 Labs",
+    "event": "Ableton Beginner [NYC]",
+    "date": "Jan 4 2027",
+    "reason": "duplicate of existing (0.50 similarity to \"Logic Beginner [NYC]\")",
+    "source": "llm"
+  },
+  {
+    "venue": "Gotham Writers Workshop",
+    "event": "Fiction Writing I",
+    "date": "Dec 15 2026",
+    "reason": "streaming / not in person",
+    "source": "llm"
+  },
+  {
+    "venue": "Gotham Writers Workshop",
+    "event": "Memoir Writing II",
+    "date": "Jan 4 2027",
+    "reason": "streaming / not in person",
+    "source": "llm"
+  },
+  {
+    "venue": "Gotham Writers Workshop",
+    "event": "Creative Writing 101",
+    "date": "Jan 4 2027",
+    "reason": "streaming / not in person",
+    "source": "llm"
+  },
+  {
+    "venue": "Gotham Writers Workshop",
+    "event": "Creative Writing 101",
+    "date": "Jan 4 2027",
+    "reason": "duplicate of existing \"Creative Writing 101\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Gotham Writers Workshop",
+    "event": "Fiction Writing I",
+    "date": "Jan 4 2027",
+    "reason": "duplicate of existing \"Fiction Writing I\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Gotham Writers Workshop",
+    "event": "Fiction Writing I",
+    "date": "Jan 4 2027",
+    "reason": "streaming / not in person",
+    "source": "llm"
+  },
+  {
+    "venue": "Gotham Writers Workshop",
+    "event": "Memoir Writing I",
+    "date": "Jan 4 2027",
+    "reason": "streaming / not in person",
+    "source": "llm"
+  },
+  {
+    "venue": "Gotham Writers Workshop",
+    "event": "Memoir Writing II",
+    "date": "Jan 4 2027",
+    "reason": "duplicate of existing \"Memoir Writing II\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Gotham Writers Workshop",
+    "event": "Novel II First Draft—Part 1",
+    "date": "Jan 4 2027",
+    "reason": "streaming / not in person",
+    "source": "llm"
+  },
+  {
+    "venue": "Gotham Writers Workshop",
+    "event": "Playwriting I",
+    "date": "Jan 4 2027",
+    "reason": "duplicate of existing \"Playwriting I\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Gotham Writers Workshop",
+    "event": "Poetry Writing II",
+    "date": "Jan 4 2027",
+    "reason": "streaming / not in person",
+    "source": "llm"
+  },
+  {
+    "venue": "Gotham Writers Workshop",
+    "event": "Screenwriting II",
+    "date": "Jan 4 2027",
+    "reason": "streaming / not in person",
+    "source": "llm"
+  },
+  {
+    "venue": "Gotham Writers Workshop",
+    "event": "Short Fiction Writing II",
+    "date": "Jan 4 2027",
+    "reason": "streaming / not in person",
+    "source": "llm"
+  },
+  {
+    "venue": "Gotham Writers Workshop",
+    "event": "Character 1: Creation",
+    "date": "Jan 5 2027",
+    "reason": "streaming / not in person",
+    "source": "llm"
+  },
+  {
+    "venue": "Gotham Writers Workshop",
+    "event": "Character 2: Action",
+    "date": "Jan 5 2027",
+    "reason": "streaming / not in person",
+    "source": "llm"
+  },
+  {
+    "venue": "Jamaica Center for Arts and Learning",
+    "event": "Open House",
+    "date": "Feb 6 2027",
+    "reason": "not an art event",
+    "source": "llm"
+  },
+  {
+    "venue": "Jamaica Center for Arts and Learning",
+    "event": "Drawing & Painting Ages: 6-8",
+    "date": "Feb 20 2027",
+    "reason": "duplicate of existing \"Drawing & Painting\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Jamaica Center for Arts and Learning",
+    "event": "Drawing & Painting Ages: 9-11",
+    "date": "Feb 20 2027",
+    "reason": "duplicate of existing \"Drawing & Painting\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Jamaica Center for Arts and Learning",
+    "event": "Drawing & Painting Ages: 12-15",
+    "date": "Feb 20 2027",
+    "reason": "duplicate of existing \"Drawing & Painting\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Jamaica Center for Arts and Learning",
+    "event": "Cartooning Ages: 6-8",
+    "date": "Feb 20 2027",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Jamaica Center for Arts and Learning",
+    "event": "Cartooning Ages: 9-11",
+    "date": "Feb 20 2027",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Jamaica Center for Arts and Learning",
+    "event": "Cartooning Ages: 12-15",
+    "date": "Feb 20 2027",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Jamaica Center for Arts and Learning",
+    "event": "Piano Ages: 6-8",
+    "date": "Feb 20 2027",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Jamaica Center for Arts and Learning",
+    "event": "Piano Ages: 9-11",
+    "date": "Feb 20 2027",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Jamaica Center for Arts and Learning",
+    "event": "Piano Ages: 12-15",
+    "date": "Feb 20 2027",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Jamaica Center for Arts and Learning",
+    "event": "Acting Ages: 9-11",
+    "date": "Feb 20 2027",
+    "reason": "duplicate of existing (1.00 similarity to \"Acting Ages: 6-8\")",
+    "source": "llm"
+  },
+  {
+    "venue": "Jamaica Center for Arts and Learning",
+    "event": "Acting Ages: 12-15",
+    "date": "Feb 20 2027",
+    "reason": "duplicate of existing (1.00 similarity to \"Acting Ages: 6-8\")",
+    "source": "llm"
+  },
+  {
+    "venue": "Jamaica Center for Arts and Learning",
+    "event": "Intro to Arts",
+    "date": "Feb 20 2027",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "Pioneer Works",
+    "event": "[Cancelled] Press Play 2026",
+    "date": "Dec 12",
+    "reason": "duplicate of existing (0.50 similarity to \"Press Play\")",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Pioneer Works",
+    "event": "[Cancelled] Press Play 2026",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Press Play\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Pioneer Works",
+    "event": "[Cancelled] Supper Club with Chama Mama",
+    "date": "Dec 16",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Pioneer Works",
+    "event": "[Cancelled] Supper Club with Chama Mama",
+    "date": "Dec 16",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Pioneer Works",
+    "event": "[Cancelled] Son Lux with Samora Pinderhughes, Holland Andrews, mmeadows, Vines",
+    "date": "Dec 18",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Pioneer Works",
+    "event": "[Cancelled] Son Lux with Samora Pinderhughes, Holland Andrews, mmeadows, Vines",
+    "date": "Dec 18",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Pioneer Works",
+    "event": "3ETV",
+    "date": "Dec 18",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Pioneer Works",
+    "event": "3ETV",
+    "date": "Dec 18",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Pioneer Works",
+    "event": "[Cancelled] Prayer Circle",
+    "date": "Dec 20",
+    "reason": "not an art event",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Pioneer Works",
+    "event": "[Cancelled] Prayer Circle",
+    "date": "Dec 20",
+    "reason": "not an art event",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Pioneer Works",
+    "event": "[Cancelled] Tara Clerkin Trio",
+    "date": "Feb 6 2027",
+    "reason": "duplicate of existing \"Tara Clerkin Trio\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Pioneer Works",
+    "event": "[Cancelled] Tara Clerkin Trio",
+    "date": "Feb 6 2027",
+    "reason": "duplicate of existing \"Tara Clerkin Trio\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Pioneer Works",
+    "event": "LIVE! ON STAGE: JONATHAN RICHMAN featuring TOMMY LARKINS on the drums!",
+    "date": "Mar 10 2027",
+    "reason": "duplicate of existing \"LIVE! ON STAGE: JONATHAN RICHMAN featuring TOMMY LARKINS on the drums!\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Pioneer Works",
+    "event": "LIVE! ON STAGE: JONATHAN RICHMAN featuring TOMMY LARKINS on the drums!",
+    "date": "Mar 10 2027",
+    "reason": "duplicate of existing \"LIVE! ON STAGE: JONATHAN RICHMAN featuring TOMMY LARKINS on the drums!\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Pioneer Works",
+    "event": "[Cancelled] Yasuaki Shimizu",
+    "date": "Mar 24 2027",
+    "reason": "duplicate of existing \"Yasuaki Shimizu\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Pioneer Works",
+    "event": "[Cancelled] Yasuaki Shimizu",
+    "date": "Mar 24 2027",
+    "reason": "duplicate of existing \"Yasuaki Shimizu\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Pioneer Works",
+    "event": "Leenalchi, Femcel",
+    "date": "Apr 13 2027",
+    "reason": "duplicate of existing \"Leenalchi, Femcel\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Pioneer Works",
+    "event": "Leenalchi, Femcel",
+    "date": "Apr 13 2027",
+    "reason": "duplicate of existing \"Leenalchi, Femcel\"",
+    "source": "json-ld"
+  },
+  {
+    "venue": "Manny Cantor Center",
+    "event": "Pottery: Wheelthrowing",
+    "date": "Jan 4 2027",
+    "reason": "pottery, jewelry or shoemaking class",
+    "source": "llm"
+  },
+  {
+    "venue": "Manny Cantor Center",
+    "event": "Pottery: Handbuilding",
+    "date": "Jan 5 2027",
+    "reason": "pottery, jewelry or shoemaking class",
+    "source": "llm"
+  },
+  {
+    "venue": "Manny Cantor Center",
+    "event": "Pottery: Handbuilding",
+    "date": "Jan 6 2027",
+    "reason": "pottery, jewelry or shoemaking class",
+    "source": "llm"
+  },
+  {
+    "venue": "Manny Cantor Center",
+    "event": "Pottery: Handbuilding",
+    "date": "Jan 7 2027",
+    "reason": "pottery, jewelry or shoemaking class",
+    "source": "llm"
+  },
+  {
+    "venue": "Manny Cantor Center",
+    "event": "Pottery: Handbuilding",
+    "date": "Jan 8 2027",
+    "reason": "pottery, jewelry or shoemaking class",
+    "source": "llm"
+  },
+  {
+    "venue": "Manny Cantor Center",
+    "event": "Pottery: Handbuilding",
+    "date": "Jan 9 2027",
+    "reason": "pottery, jewelry or shoemaking class",
+    "source": "llm"
+  },
+  {
+    "venue": "Manny Cantor Center",
+    "event": "Pottery: Handbuilding",
+    "date": "Jan 10 2027",
+    "reason": "pottery, jewelry or shoemaking class",
+    "source": "llm"
+  },
+  {
+    "venue": "Manny Cantor Center",
+    "event": "Pottery: Handbuilding",
+    "date": "Feb 22 2027",
+    "reason": "pottery, jewelry or shoemaking class",
+    "source": "llm"
+  },
+  {
+    "venue": "AlterWork Studios",
+    "event": "Raised Gilding on Paper - Illumination Painting",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Raised Gilding on Paper - Illumination Painting\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Bronx River Art Center",
+    "event": "Fall 2026 BRAC Participant Exhibition",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Fall 2026 BRAC Participant Exhibition\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Bronx River Art Center",
+    "event": "Building and Digitizing a Photography Portfolio",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Building and Digitizing a Photography Portfolio\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Hack Manhattan",
+    "event": "Open Source System Administration",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Open Source System Administration\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Hack Manhattan",
+    "event": "Lockpicking",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Lockpicking\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Hack Manhattan",
+    "event": "Fixing Session with the Fixers’ Collective",
+    "date": "Dec 16",
+    "reason": "duplicate of existing \"Fixing Session with the Fixers’ Collective\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Hack Manhattan",
+    "event": "Open Source System Administration",
+    "date": "Dec 20",
+    "reason": "same class at this venue within 28 days",
+    "source": "llm"
+  },
+  {
+    "venue": "Hack Manhattan",
+    "event": "Open Source System Administration",
+    "date": "Dec 27",
+    "reason": "same class at this venue within 28 days",
+    "source": "llm"
+  },
+  {
+    "venue": "Hack Manhattan",
+    "event": "Lockpicking",
+    "date": "Dec 27",
+    "reason": "same class at this venue within 28 days",
+    "source": "llm"
+  },
+  {
+    "venue": "Studio Museum in Harlem",
+    "event": "Studio Sunday",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Studio Sunday\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Studio Museum in Harlem",
+    "event": "Artistic Noise: Art & Care",
+    "date": "Dec 16",
+    "reason": "duplicate of existing \"Artistic Noise: Art & Care\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Studio Museum in Harlem",
+    "event": "Studio Sunday",
+    "date": "Dec 20",
+    "reason": "same class at this venue within 28 days",
+    "source": "llm"
+  },
+  {
+    "venue": "Studio Museum in Harlem",
+    "event": "Studio Sunday",
+    "date": "Dec 27",
+    "reason": "same class at this venue within 28 days",
+    "source": "llm"
+  },
+  {
+    "venue": "Studio Museum in Harlem",
+    "event": "Artistic Noise: Art & Care",
+    "date": "Jan 6 2027",
+    "reason": "same class at this venue within 28 days",
+    "source": "llm"
+  },
+  {
+    "venue": "Studio Museum in Harlem",
+    "event": "Artistic Noise: Art & Care",
+    "date": "Jan 20 2027",
+    "reason": "same class at this venue within 28 days",
+    "source": "llm"
+  },
+  {
+    "venue": "Creative Music Studio",
+    "event": "CMS Soirée at Handbell Studio",
+    "date": "Dec 20",
+    "reason": "removed by a person: Its page was gone on 2 checks in a row (last 2026-12-10)",
+    "source": "llm"
+  },
+  {
+    "venue": "BRIC",
+    "event": "DSLR Filmmaking",
+    "date": "Dec 12",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "BRIC",
+    "event": "Intro to Sound Design",
+    "date": "Dec 15",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "BRIC",
+    "event": "Mini Studio Production",
+    "date": "Dec 15",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "BRIC",
+    "event": "Mobile Phone Photography",
+    "date": "Dec 17",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "BRIC",
+    "event": "Fundamentals of Screenwriting",
+    "date": "Dec 17",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "BRIC",
+    "event": "Studio Podcasting",
+    "date": "Dec 18",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "BRIC",
+    "event": "Field Audio Equipment Certification",
+    "date": "Dec 18",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "BRIC",
+    "event": "Intro to Digital Photography",
+    "date": "Dec 19 2026",
+    "reason": "streaming / not in person",
+    "source": "llm"
+  },
+  {
+    "venue": "BRIC",
+    "event": "Make a Digital Story",
+    "date": "Dec 21 2026",
+    "reason": "streaming / not in person",
+    "source": "llm"
+  },
+  {
+    "venue": "BRIC",
+    "event": "Marketing Your Podcast",
+    "date": "Dec 21 2026",
+    "reason": "streaming / not in person",
+    "source": "llm"
+  },
+  {
+    "venue": "BRIC",
+    "event": "Street Photography",
+    "date": "Dec 21",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "BRIC",
+    "event": "Make a Movie On Your Phone",
+    "date": "Dec 21 2026",
+    "reason": "streaming / not in person",
+    "source": "llm"
+  },
+  {
+    "venue": "BRIC",
+    "event": "Instagram for Small Business",
+    "date": "Dec 22 2026",
+    "reason": "streaming / not in person",
+    "source": "llm"
+  },
+  {
+    "venue": "BRIC",
+    "event": "The Art of Video Editing",
+    "date": "Dec 22 2026",
+    "reason": "streaming / not in person",
+    "source": "llm"
+  },
+  {
+    "venue": "BRIC",
+    "event": "Pre-Production Essentials",
+    "date": "Dec 22 2026",
+    "reason": "streaming / not in person",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "It’s a Wonderful Life 80th Anniversary + Book Event",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"It’s a Wonderful Life 80th Anniversary + Book Event\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "Pictures of Ghosts",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "The Clock",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "Home from the Hill",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "Fear and Desire + Kubrick Shorts",
+    "date": "Dec 13 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "Killer’s Kiss",
+    "date": "Dec 13 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "Digger",
+    "date": "Dec 13 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "The Christmas Carols (Ta Kalanta Ton Christougennon)",
+    "date": "Dec 13 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "Eyes Wide Shut",
+    "date": "Dec 18 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "Meet Me in St. Louis",
+    "date": "Dec 19 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "The Nightmare Before Christmas 3D",
+    "date": "Dec 19 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "The Muppet Christmas Carol: The Uncut Version",
+    "date": "Dec 20 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "The Muppet Christmas Carol: The Uncut Version",
+    "date": "Dec 26 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "Return to Oz",
+    "date": "Dec 26 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "The Muppet Christmas Carol: The Uncut Version",
+    "date": "Dec 27 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "The Great Muppet Caper",
+    "date": "Dec 29 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "Clue: the Movie",
+    "date": "Dec 29 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "Ferris Bueller’s Day Off",
+    "date": "Dec 29 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "The Red Shoes",
+    "date": "Jan 2 2027",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "The Apartment",
+    "date": "Jan 2 2027",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "The Red Shoes",
+    "date": "Jan 3 2027",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "Pakeezah",
+    "date": "Jan 23 2027",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "Manthan",
+    "date": "Feb 21 2027",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Museum of the Moving Image",
+    "event": "Dilwale Dulhania Le Jayenge",
+    "date": "Mar 21 2027",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "JACK",
+    "event": "An Exercise In Vulnerability",
+    "date": "Dec 10",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "JACK",
+    "event": "HOLIDAY ON ICE",
+    "date": "Dec 14",
+    "reason": "duplicate of existing \"Holiday on Ice\"",
+    "source": "llm"
+  },
+  {
+    "venue": "JACK",
+    "event": "The Right Thing To Be Doing",
+    "date": "Jan 14 2027",
+    "reason": "duplicate of existing \"The Right Thing To Be Doing\"",
+    "source": "llm"
+  },
+  {
+    "venue": "JACK",
+    "event": "¡Cucaracha!",
+    "date": "Jan 22 2027",
+    "reason": "duplicate of existing \"¡Cucaracha!\"",
+    "source": "llm"
+  },
+  {
+    "venue": "JACK",
+    "event": "But I'm Carrie Bradshaw",
+    "date": "Jan 26 2027",
+    "reason": "duplicate of existing \"But I'm Carrie Bradshaw\"",
+    "source": "llm"
+  },
+  {
+    "venue": "HERE Arts Center",
+    "event": "Scaryotypical: A Staged Reading",
+    "date": "Dec 16",
+    "reason": "duplicate of existing \"Scaryotypical: A Staged Reading\"",
+    "source": "llm"
+  },
+  {
+    "venue": "HERE Arts Center",
+    "event": "Looking At You",
+    "date": "Jan 15 2027",
+    "reason": "duplicate of existing \"Looking At You\"",
+    "source": "llm"
+  },
+  {
+    "venue": "HERE Arts Center",
+    "event": "Technologies of Imagination",
+    "date": "Jan 20 2027",
+    "reason": "duplicate of existing \"Technologies of Imagination\"",
+    "source": "llm"
+  },
+  {
+    "venue": "HERE Arts Center",
+    "event": "The Harmnf",
+    "date": "Jan 21 2027",
+    "reason": "duplicate of existing \"The Harmnf\"",
+    "source": "llm"
+  },
+  {
+    "venue": "HERE Arts Center",
+    "event": "The Black Monk",
+    "date": "Jan 28 2027",
+    "reason": "duplicate of existing \"The Black Monk\"",
+    "source": "llm"
+  },
+  {
+    "venue": "HERE Arts Center",
+    "event": "Puppet Parlor 2027!",
+    "date": "Feb 14 2027",
+    "reason": "duplicate of existing \"Puppet Parlor 2027!\"",
+    "source": "llm"
+  },
+  {
+    "venue": "HERE Arts Center",
+    "event": "Skin to Skin: Triptych of an American Epidemic",
+    "date": "Mar 11 2027",
+    "reason": "duplicate of existing \"Skin to Skin: Triptych of an American Epidemic\"",
+    "source": "llm"
+  },
+  {
+    "venue": "HERE Arts Center",
+    "event": "PUPPETOPIA 2027!",
+    "date": "Apr 7 2027",
+    "reason": "duplicate of existing \"PUPPETOPIA 2027!\"",
+    "source": "llm"
+  },
+  {
+    "venue": "HERE Arts Center",
+    "event": "Stone Belly",
+    "date": "May 20 2027",
+    "reason": "duplicate of existing \"Stone Belly\"",
+    "source": "llm"
+  },
+  {
+    "venue": "HERE Arts Center",
+    "event": "“No Room for Exceptions,” the 7th Biennial Singapore Literature Festival",
+    "date": "May 21 2027",
+    "reason": "duplicate of existing \"“No Room for Exceptions,” the 7th Biennial Singapore Literature Festival\"",
+    "source": "llm"
+  },
+  {
+    "venue": "The Kitchen",
+    "event": "Steffani Jemison: Cant",
+    "date": "Jan 21 2027",
+    "reason": "duplicate of existing \"Steffani Jemison: Cant\"",
+    "source": "llm"
+  },
+  {
+    "venue": "The Kitchen",
+    "event": "Steffani Jemison: Cant",
+    "date": "Jan 28 2027",
+    "reason": "title and date aren't together on the page",
+    "source": "llm"
+  },
+  {
+    "venue": "The Kitchen",
+    "event": "Steffani Jemison: Cant",
+    "date": "Feb 4 2027",
+    "reason": "duplicate of existing \"Steffani Jemison: Cant\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Chocolate Factory Theater",
+    "event": "boiling rain",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"boiling rain\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Chocolate Factory Theater",
+    "event": "Lecture on the History of Skywriting",
+    "date": "Jan 10 2027",
+    "reason": "duplicate of existing \"Paul Lazar: Lecture on the History of Skywriting\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Chocolate Factory Theater",
+    "event": "Nature Is My Co-Curator",
+    "date": "Mar 7 2027",
+    "reason": "duplicate of existing \"Nature Is My Co-Curator\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Chocolate Factory Theater",
+    "event": "Saturday Salons",
+    "date": "Apr 10 2027",
+    "reason": "duplicate of existing \"Saturday Salons\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Dixon Place",
+    "event": "Opening Reception – NYC Drawing the Dance Art Show",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Opening Reception – NYC Drawing the Dance Art Show\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Dixon Place",
+    "event": "30-30-30",
+    "date": "Dec 30",
+    "reason": "duplicate of existing \"30-30-30\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Danspace Project",
+    "event": "Bria Bacon + Annie MingHao Wang",
+    "date": "Dec 11",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Danspace Project",
+    "event": "Juliette Mapp + Vicky Shick",
+    "date": "Dec 18",
+    "reason": "duplicate of existing \"Juliette Mapp + Vicky Shick\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Danspace Project",
+    "event": "Juliette Mapp + Vicky Shick",
+    "date": "Dec 19",
+    "reason": "duplicate of existing \"Juliette Mapp + Vicky Shick\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Danspace Project",
+    "event": "DraftWork: Iliana Penichet-Ramírez + Joel Watson",
+    "date": "Dec 19",
+    "reason": "duplicate of existing \"DraftWork\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Danspace Project",
+    "event": "Off-Season Rental: Out-FRONT! Festival 2027",
+    "date": "Jan 8 2027",
+    "reason": "duplicate of existing \"Off-Season Rental: Out-FRONT! Festival\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Danspace Project",
+    "event": "Off-Season Rental: Out-FRONT! Festival 2027",
+    "date": "Jan 9 2027",
+    "reason": "duplicate of existing \"Off-Season Rental: Out-FRONT! Festival\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Danspace Project",
+    "event": "Malcolm-x Betts: fly baby fly",
+    "date": "Jan 14 2027",
+    "reason": "children's programming",
+    "source": "llm"
+  },
+  {
+    "venue": "Danspace Project",
+    "event": "Malcolm-x Betts: fly baby fly",
+    "date": "Jan 15 2027",
+    "reason": "children's programming",
+    "source": "llm"
+  },
+  {
+    "venue": "Danspace Project",
+    "event": "Malcolm-x Betts: fly baby fly",
+    "date": "Jan 16 2027",
+    "reason": "children's programming",
+    "source": "llm"
+  },
+  {
+    "venue": "Danspace Project",
+    "event": "Malcolm-x Betts: fly baby fly",
+    "date": "Jan 17 2027",
+    "reason": "children's programming",
+    "source": "llm"
+  },
+  {
+    "venue": "Danspace Project",
+    "event": "Malcolm-x Betts: fly baby fly",
+    "date": "Jan 20 2027",
+    "reason": "children's programming",
+    "source": "llm"
+  },
+  {
+    "venue": "Danspace Project",
+    "event": "Malcolm-x Betts: fly baby fly",
+    "date": "Jan 22 2027",
+    "reason": "children's programming",
+    "source": "llm"
+  },
+  {
+    "venue": "Danspace Project",
+    "event": "Malcolm-x Betts: fly baby fly",
+    "date": "Jan 23 2027",
+    "reason": "children's programming",
+    "source": "llm"
+  },
+  {
+    "venue": "NYU Skirball",
+    "event": "Minor Theater: Pity Whore",
+    "date": "Jan 13 2027",
+    "reason": "duplicate of existing \"Minor Theater: Pity Whore\"",
+    "source": "llm"
+  },
+  {
+    "venue": "NYU Skirball",
+    "event": "National Theatre Live Screening: Hay Fever",
+    "date": "Jan 24 2027",
+    "reason": "duplicate of existing \"National Theatre Live Screening: Hay Fever\"",
+    "source": "llm"
+  },
+  {
+    "venue": "NYU Skirball",
+    "event": "Cullberg / Faye Driscoll: flesh chariot, chariot of flesh",
+    "date": "Feb 4 2027",
+    "reason": "duplicate of existing \"Cullberg / Faye Driscoll: flesh chariot, chariot of flesh\"",
+    "source": "llm"
+  },
+  {
+    "venue": "NYU Skirball",
+    "event": "Milo Rau: Medea’s Children",
+    "date": "Feb 11 2027",
+    "reason": "children's programming",
+    "source": "llm"
+  },
+  {
+    "venue": "NYU Skirball",
+    "event": "Nature Theater of Oklahoma: Pizza or A Door In The Dark Does Not Dance or The Meaning of Life",
+    "date": "Feb 18 2027",
+    "reason": "duplicate of existing \"Nature Theater of Oklahoma: Pizza or A Door In The Dark Does Not Dance or The Meaning of Life\"",
+    "source": "llm"
+  },
+  {
+    "venue": "NYU Skirball",
+    "event": "Angélica Liddell: Seppuku",
+    "date": "Mar 18 2027",
+    "reason": "duplicate of existing \"Angélica Liddell: Seppuku\"",
+    "source": "llm"
+  },
+  {
+    "venue": "NYU Skirball",
+    "event": "Romeo Castellucci: Bros",
+    "date": "Mar 31 2027",
+    "reason": "duplicate of existing \"Romeo Castellucci: Bros\"",
+    "source": "llm"
+  },
+  {
+    "venue": "NYU Skirball",
+    "event": "What Belongs to You",
+    "date": "Apr 15 2027",
+    "reason": "duplicate of existing \"What Belongs to You\"",
+    "source": "llm"
+  },
+  {
+    "venue": "NYU Skirball",
+    "event": "Anne Teresa De Keersmaeker & Radouan Mriziga: Il Cimento dell’Armonia e dell’Inventione",
+    "date": "Apr 22 2027",
+    "reason": "duplicate of existing \"Anne Teresa De Keersmaeker & Radouan Mriziga: Il Cimento dell’Armonia e dell’Inventione\"",
+    "source": "llm"
+  },
+  {
+    "venue": "The Wild Project",
+    "event": "Steven Hammel",
+    "date": "Dec 4",
+    "reason": "date is in the past",
+    "source": "llm"
+  },
+  {
+    "venue": "Clubbed Thumb",
+    "event": "THE FAMILY DOG",
+    "date": "Feb 9 2027",
+    "reason": "duplicate of existing \"The Family Dog\"",
+    "source": "llm"
+  },
+  {
+    "venue": "The Poetry Project",
+    "event": "The 53rd Annual New Year's Day Marathon",
+    "date": "Jan 1 2027",
+    "reason": "duplicate of existing \"Reading The 53rd Annual New Year's Day Marathon\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Spectacle Theater",
+    "event": "SHUTKA BOOK OF RECORDS",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Spectacle Theater",
+    "event": "HOWLING FOR GOD (LES AMOUREUX DE DIEU)",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Spectacle Theater",
+    "event": "MEAT MACHINE",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Spectacle Theater",
+    "event": "FANTASTIC GAMES",
+    "date": "Dec 13 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Spectacle Theater",
+    "event": "ISTVÁN SZŐTS PROGRAM 2: VILLAGE LIFE, VILLAGE DEATH",
+    "date": "Dec 13 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Spectacle Theater",
+    "event": "AVEC L'AMOUR",
+    "date": "Dec 14 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Spectacle Theater",
+    "event": "MARJOE",
+    "date": "Dec 15 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Spectacle Theater",
+    "event": "ISTVÁN SZŐTS PROGRAM 1: MAN OF THE MOUNTAINS",
+    "date": "Dec 17 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Spectacle Theater",
+    "event": "DIGGING (Q and A Friday 12/4)",
+    "date": "Dec 18",
+    "reason": "duplicate of existing \"DIGGING (Q and A Friday 12/4)\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Spectacle Theater",
+    "event": "HENRIETTA AND HER DISMAL DISPLAY OF AFFECTION",
+    "date": "Dec 18 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Zen Center",
+    "event": "Loving Feedback: Practicing More Liberated Relationships",
+    "date": "Jan 9 2027",
+    "reason": "duplicate of existing \"Loving Feedback: Practicing More Liberated Relationships\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Anthology Film Archives",
+    "event": "THE SOCIAL LIFE OF SMALL URBAN SPACES",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Anthology Film Archives",
+    "event": "THE SWORD IN THE STONE",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Anthology Film Archives",
+    "event": "WHAT IS THE CITY BUT THE PEOPLE?",
+    "date": "Dec 12 2026",
+    "reason": "a cinema's regular screening (special screenings only)",
+    "source": "llm"
+  },
+  {
+    "venue": "Movement Research",
+    "event": "GPS Chats: Reports from the Field - Disability Arts Across Borders",
+    "date": "Dec 15",
+    "reason": "duplicate of existing \"GPS Chats: Reports from the Field - Disability Arts Across Borders\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Movement Research",
+    "event": "Bates Dance Festival: Train & Create/NYC",
+    "date": "Jan 8 2027",
+    "reason": "duplicate of existing \"Bates Dance Festival: Train & Create/NYC\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Vineyard Theatre",
+    "event": "Kander’s 100th!",
+    "date": "Mar 22 2027",
+    "reason": "duplicate of existing \"Kander’s 100th!\"",
+    "source": "llm"
+  },
+  {
+    "venue": "New Museum",
+    "event": "No Free Lunch: Towards an Electronic Commons",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"No Free Lunch: Towards an Electronic Commons\"",
+    "source": "llm"
+  },
+  {
+    "venue": "New Museum",
+    "event": "Sky Studio: Large Array",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Workshop Sky Studio: Large Array\"",
+    "source": "llm"
+  },
+  {
+    "venue": "New Museum",
+    "event": "Special Screening: Downtown 81",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Special Screening: Downtown 81\"",
+    "source": "llm"
+  },
+  {
+    "venue": "New Museum",
+    "event": "Madness and Mentorship: Topical Cream and the New Museum on Education",
+    "date": "Dec 17",
+    "reason": "duplicate of existing \"Madness and Mentorship: Topical Cream and the New Museum on Education\"",
+    "source": "llm"
+  },
+  {
+    "venue": "New Museum",
+    "event": "Sara Driver and Lee Quiñones on the Bowery",
+    "date": "Jan 7 2027",
+    "reason": "duplicate of existing \"Sara Driver and Lee Quiñones on the Bowery\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Peace Center",
+    "event": "Fifth Annual Jazz Night",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Fifth Annual Jazz Night\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Peace Center",
+    "event": "Sunday Sounds",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Sunday Sounds\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Peace Center",
+    "event": "Alcove Cinema",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Alcove Cinema\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Peace Center",
+    "event": "STOMA Art Class",
+    "date": "Dec 14",
+    "reason": "duplicate of existing \"STOMA Art Class\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Peace Center",
+    "event": "Sunday Sounds",
+    "date": "Dec 20",
+    "reason": "duplicate of existing \"Sunday Sounds\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Peace Center",
+    "event": "Creative Writing Workshop",
+    "date": "Dec 20",
+    "reason": "duplicate of existing \"[Ishaan] Creative Writing Workshop\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Peace Center",
+    "event": "STOMA Art Class",
+    "date": "Dec 21",
+    "reason": "same class at this venue within 28 days",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Peace Center",
+    "event": "Sunday Sounds",
+    "date": "Dec 27",
+    "reason": "duplicate of existing \"Sunday Sounds\"",
+    "source": "llm"
+  },
+  {
+    "venue": "Brooklyn Peace Center",
+    "event": "STOMA Art Class",
+    "date": "Dec 28",
+    "reason": "same class at this venue within 28 days",
+    "source": "llm"
+  },
+  {
+    "venue": "events@brooklynmeeting.org, info@interferencearchive.org, events@mailer.e-flux.com",
+    "event": "The Good Market",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"The Good Market\"",
+    "source": "email"
+  },
+  {
+    "venue": "events@brooklynmeeting.org, info@interferencearchive.org, events@mailer.e-flux.com",
+    "event": "Fiber Friends of Falastin",
+    "date": "Dec 14",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-02)",
+    "source": "email"
+  },
+  {
+    "venue": "events@brooklynmeeting.org, info@interferencearchive.org, events@mailer.e-flux.com",
+    "event": "Collections Work Party",
+    "date": "Dec 16 2026",
+    "reason": "not an art event",
+    "source": "email"
+  },
+  {
+    "venue": "lucia@bushwickcommunitydarkroom.com, info@efanyc.org, permacomputing-nyc@framagroupes.org",
+    "event": "Scanner Orientation",
+    "date": "Dec 5",
+    "reason": "date is in the past",
+    "source": "email"
+  },
+  {
+    "venue": "lucia@bushwickcommunitydarkroom.com, info@efanyc.org, permacomputing-nyc@framagroupes.org",
+    "event": "Slow Circuits: Library of Refurbished Tech",
+    "date": "Dec 8",
+    "reason": "date is in the past",
+    "source": "email"
+  },
+  {
+    "venue": "jon@sit-heads.com, bkp@brooklynpoets.org, bkp@brooklynpoets.org",
+    "event": "Meditation and Tacos!",
+    "date": "Dec 17 2026",
+    "reason": "not an art event",
+    "source": "email"
+  },
+  {
+    "venue": "jon@sit-heads.com, bkp@brooklynpoets.org, bkp@brooklynpoets.org",
+    "event": "Yawp with Kayla Schwab",
+    "date": "Dec 11",
+    "reason": "date is in the past",
+    "source": "email"
+  },
+  {
+    "venue": "jon@sit-heads.com, bkp@brooklynpoets.org, bkp@brooklynpoets.org",
+    "event": "Fall Workshop Showcase (In Person)",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Fall Workshop Showcase (In Person)\"",
+    "source": "email"
+  },
+  {
+    "venue": "jon@sit-heads.com, bkp@brooklynpoets.org, bkp@brooklynpoets.org",
+    "event": "Mentorship Program: Class of 2026 Graduation",
+    "date": "Dec 13 2026",
+    "reason": "streaming / not in person",
+    "source": "email"
+  },
+  {
+    "venue": "jon@sit-heads.com, bkp@brooklynpoets.org, bkp@brooklynpoets.org",
+    "event": "Fall Workshop Showcase (Virtual)",
+    "date": "Dec 14 2026",
+    "reason": "streaming / not in person",
+    "source": "email"
+  },
+  {
+    "venue": "elmuseodelbarrio@elmuseo.ccsend.com, wavefield@wavefield.media, info@noguchi.org",
+    "event": "Navidad",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Navidad, Calpulli Mexican Dance Company All-Ages Family Show\"",
+    "source": "email"
+  },
+  {
+    "venue": "elmuseodelbarrio@elmuseo.ccsend.com, wavefield@wavefield.media, info@noguchi.org",
+    "event": "Noches de Cine | TheyDream",
+    "date": "Dec 17",
+    "reason": "duplicate of existing \"Noches de Cine | TheyDream\"",
+    "source": "email"
+  },
+  {
+    "venue": "elmuseodelbarrio@elmuseo.ccsend.com, wavefield@wavefield.media, info@noguchi.org",
+    "event": "Parade Puppet Making with Boxcutter Collective",
+    "date": "Dec 18",
+    "reason": "duplicate of existing \"Parade Puppet Making with Boxcutter Collective\"",
+    "source": "email"
+  },
+  {
+    "venue": "elmuseodelbarrio@elmuseo.ccsend.com, wavefield@wavefield.media, info@noguchi.org",
+    "event": "Parade Puppet Making with Boxcutter Collective",
+    "date": "Dec 20",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-03)",
+    "source": "email"
+  },
+  {
+    "venue": "elmuseodelbarrio@elmuseo.ccsend.com, wavefield@wavefield.media, info@noguchi.org",
+    "event": "49th Annual Three Kings Day Parade and Community Celebration",
+    "date": "Jan 6 2027",
+    "reason": "duplicate of existing \"En Familia | 49th Annual Three Kings Day Parade and Community Celebration\"",
+    "source": "email"
+  },
+  {
+    "venue": "elmuseodelbarrio@elmuseo.ccsend.com, wavefield@wavefield.media, info@noguchi.org",
+    "event": "Video Art Portraiture Nite",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Video Art Portraiture Nite\"",
+    "source": "email"
+  },
+  {
+    "venue": "elmuseodelbarrio@elmuseo.ccsend.com, wavefield@wavefield.media, info@noguchi.org",
+    "event": "Tierra en vibraci3n (Ground in Resonance)",
+    "date": "Dec 15",
+    "reason": "duplicate of existing \"Tierra en vibración (Ground in Resonance)\"",
+    "source": "email"
+  },
+  {
+    "venue": "elmuseodelbarrio@elmuseo.ccsend.com, wavefield@wavefield.media, info@noguchi.org",
+    "event": "Wavefield Open Studios/Office Hours",
+    "date": "Dec 16",
+    "reason": "duplicate of existing \"Open Studios/Office Hours\"",
+    "source": "email"
+  },
+  {
+    "venue": "elmuseodelbarrio@elmuseo.ccsend.com, wavefield@wavefield.media, info@noguchi.org",
+    "event": "Oscillographic Synthesis: Synesthetic Forms",
+    "date": "Dec 18",
+    "reason": "duplicate of existing \"Oscillographic Synthesis: Synesthetic Forms with Mike Cassidy\"",
+    "source": "email"
+  },
+  {
+    "venue": "elmuseodelbarrio@elmuseo.ccsend.com, wavefield@wavefield.media, info@noguchi.org",
+    "event": "Wavefield Field Trip: Hex House + Jamland",
+    "date": "Dec 19",
+    "reason": "duplicate of existing \"Wavefield Field Trip\"",
+    "source": "email"
+  },
+  {
+    "venue": "elmuseodelbarrio@elmuseo.ccsend.com, wavefield@wavefield.media, info@noguchi.org",
+    "event": "Hands-On History of Video Art",
+    "date": "Dec 23",
+    "reason": "duplicate of existing \"Hands on History of Video Art\"",
+    "source": "email"
+  },
+  {
+    "venue": "elmuseodelbarrio@elmuseo.ccsend.com, wavefield@wavefield.media, info@noguchi.org",
+    "event": "Art for Families: Relationships",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Art for Families: Relationships\"",
+    "source": "email"
+  },
+  {
+    "venue": "elmuseodelbarrio@elmuseo.ccsend.com, wavefield@wavefield.media, info@noguchi.org",
+    "event": "Drawing from a Distance",
+    "date": "Dec 21",
+    "reason": "duplicate of existing \"Drawing from a Distance\"",
+    "source": "email"
+  },
+  {
+    "venue": "noreply@bandcamp.com, info@seadogtheater.org, myka@wendyssubway.com",
+    "event": "The Christmas Salon",
+    "date": "Dec 12",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-04)",
+    "source": "email"
+  },
+  {
+    "venue": "Email@email.bricartsmedia.org, brian@chocolatefactorytheater.org, media@studiomuseum.org",
+    "event": "BRIC x Seed&Spark: 6 Tips to Build Your Own Distribution Playbook",
+    "date": "Dec 17",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-04)",
+    "source": "email"
+  },
+  {
+    "venue": "Email@email.bricartsmedia.org, brian@chocolatefactorytheater.org, media@studiomuseum.org",
+    "event": "Intro to Digital Photography",
+    "date": "Dec 19",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-04)",
+    "source": "email"
+  },
+  {
+    "venue": "Email@email.bricartsmedia.org, brian@chocolatefactorytheater.org, media@studiomuseum.org",
+    "event": "Brooklyn Poetry Slam",
+    "date": "Feb 9 2027",
+    "reason": "duplicate of existing \"Brooklyn Poetry Slam\"",
+    "source": "email"
+  },
+  {
+    "venue": "info@lmcc.net, blgallanter@gmail.com, downtownmusicgalleryofficial@gmail.com",
+    "event": "Toad Mountain",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Toad Mountain\"",
+    "source": "email"
+  },
+  {
+    "venue": "info@lmcc.net, blgallanter@gmail.com, downtownmusicgalleryofficial@gmail.com",
+    "event": "DMG 35th Anniversary In-Store Concert Series: s0nic 0penings & Independent Flotation",
+    "date": "Dec 22",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)",
+    "source": "email"
+  },
+  {
+    "venue": "lucia@bushwickcommunitydarkroom.com, no-reply@m.bookclubs.com, bkp@brooklynpoets.org",
+    "event": "Brooklyn Poets Fall Workshop Showcase",
+    "date": "Dec 12",
+    "reason": "duplicate of existing (0.50 similarity to \"Fall Workshop Showcase (In Person)\")",
+    "source": "email"
+  },
+  {
+    "venue": "lucia@bushwickcommunitydarkroom.com, no-reply@m.bookclubs.com, bkp@brooklynpoets.org",
+    "event": "Mentorship Program Class of 2026 Graduation",
+    "date": "Dec 13 2026",
+    "reason": "streaming / not in person",
+    "source": "email"
+  },
+  {
+    "venue": "permacomputing-nyc@framagroupes.org, admin@m.bookclubs.com, permacomputing-nyc@framagroupes.org",
+    "event": "L5 Contributors Conference",
+    "date": "Dec 13",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)",
+    "source": "email"
+  },
+  {
+    "venue": "events@brooklynmeeting.org, noreply@dancepractice.nyc, toddwords@8097649.mailchimpapp.com",
+    "event": "Ambient/Abstract DJing Techniques",
+    "date": "Dec 9",
+    "reason": "date is in the past",
+    "source": "email"
+  },
+  {
+    "venue": "events@brooklynmeeting.org, noreply@dancepractice.nyc, toddwords@8097649.mailchimpapp.com",
+    "event": "Together Now: Dance Class w/ Colored Craig",
+    "date": "Dec 9",
+    "reason": "date is in the past",
+    "source": "email"
+  },
+  {
+    "venue": "events@brooklynmeeting.org, noreply@dancepractice.nyc, toddwords@8097649.mailchimpapp.com",
+    "event": "Austin Wulliman: Album Release Show",
+    "date": "Dec 10",
+    "reason": "date is in the past",
+    "source": "email"
+  },
+  {
+    "venue": "events@brooklynmeeting.org, noreply@dancepractice.nyc, toddwords@8097649.mailchimpapp.com",
+    "event": "Contact Improv Jam XL Anniversary Edition!",
+    "date": "Dec 13",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)",
+    "source": "email"
+  },
+  {
+    "venue": "events@brooklynmeeting.org, noreply@dancepractice.nyc, toddwords@8097649.mailchimpapp.com",
+    "event": "WordHack",
+    "date": "Dec 17",
+    "reason": "duplicate of existing \"WordHack\"",
+    "source": "email"
+  },
+  {
+    "venue": "info@film-makerscoop.com, hello@reforesters.io, info@artshackbrooklyn.org",
+    "event": "Argo (Pablo González), Jake Otto, Caín Lima, Ultrapop Session I: Downtempo",
+    "date": "Dec 10",
+    "reason": "date is in the past",
+    "source": "email"
+  },
+  {
+    "venue": "info@film-makerscoop.com, hello@reforesters.io, info@artshackbrooklyn.org",
+    "event": "Vortex Collective presents; Seelie and Noid, guest DJ Cow Tools Realm of Sound",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"Realm of Sound\"",
+    "source": "email"
+  },
+  {
+    "venue": "info@film-makerscoop.com, hello@reforesters.io, info@artshackbrooklyn.org",
+    "event": "Mina Bahadori + Tara Rook / Just Milk afterglow: breathwork + original electronic music",
+    "date": "Dec 13 2026",
+    "reason": "not an art event",
+    "source": "email"
+  },
+  {
+    "venue": "info@film-makerscoop.com, hello@reforesters.io, info@artshackbrooklyn.org",
+    "event": "David Rothenberg + Charlie Rauh Amizdel and the Ice",
+    "date": "Dec 13",
+    "reason": "duplicate of existing \"Amizdel and the Ice\"",
+    "source": "email"
+  },
+  {
+    "venue": "brian@chocolatefactorytheater.org, gumbonycgames@201964450.mailchimpapp.com, info@bkmetalworks.com",
+    "event": "boiling rain",
+    "date": "Dec 11",
+    "reason": "date is in the past",
+    "source": "email"
+  },
+  {
+    "venue": "brian@chocolatefactorytheater.org, gumbonycgames@201964450.mailchimpapp.com, info@bkmetalworks.com",
+    "event": "boiling rain",
+    "date": "Dec 12",
+    "reason": "duplicate of existing \"boiling rain\"",
+    "source": "email"
+  },
+  {
+    "venue": "brian@chocolatefactorytheater.org, gumbonycgames@201964450.mailchimpapp.com, info@bkmetalworks.com",
+    "event": "Enamel Pendants Tasting Course",
+    "date": "Dec 12 2026",
+    "reason": "venue is off the calendar",
+    "source": "email"
+  },
+  {
+    "venue": "brian@chocolatefactorytheater.org, gumbonycgames@201964450.mailchimpapp.com, info@bkmetalworks.com",
+    "event": "Silver Stacking Rings Tasting Course",
+    "date": "Dec 13 2026",
+    "reason": "venue is off the calendar",
+    "source": "email"
+  },
+  {
+    "venue": "brian@chocolatefactorytheater.org, gumbonycgames@201964450.mailchimpapp.com, info@bkmetalworks.com",
+    "event": "Hoop Earrings Tasting Course",
+    "date": "Dec 13 2026",
+    "reason": "venue is off the calendar",
+    "source": "email"
+  },
+  {
+    "venue": "brian@chocolatefactorytheater.org, gumbonycgames@201964450.mailchimpapp.com, info@bkmetalworks.com",
+    "event": "Silver Stacking Rings Tasting Course",
+    "date": "Dec 18 2026",
+    "reason": "venue is off the calendar",
+    "source": "email"
+  },
+  {
+    "venue": "brian@chocolatefactorytheater.org, gumbonycgames@201964450.mailchimpapp.com, info@bkmetalworks.com",
+    "event": "Enamel Pendants Tasting Course",
+    "date": "Dec 19 2026",
+    "reason": "venue is off the calendar",
+    "source": "email"
+  },
+  {
+    "venue": "brian@chocolatefactorytheater.org, gumbonycgames@201964450.mailchimpapp.com, info@bkmetalworks.com",
+    "event": "Lecture on the History of Skywriting",
+    "date": "Jan 10 2027",
+    "reason": "duplicate of existing \"Paul Lazar: Lecture on the History of Skywriting\"",
+    "source": "email"
+  },
+  {
+    "venue": "brian@chocolatefactorytheater.org, gumbonycgames@201964450.mailchimpapp.com, info@bkmetalworks.com",
+    "event": "Stenciling Techniques for Enamel",
+    "date": "Feb 06 2027",
+    "reason": "venue is off the calendar",
+    "source": "email"
+  },
+  {
+    "venue": "brian@chocolatefactorytheater.org, gumbonycgames@201964450.mailchimpapp.com, info@bkmetalworks.com",
+    "event": "Limitless Possibility of the Bead",
+    "date": "Mar 13 2027",
+    "reason": "venue is off the calendar",
+    "source": "email"
+  },
+  {
+    "venue": "downtownmusicgalleryofficial@gmail.com, hush+brokenboxmime@neonemails.com, genspace@ghost.io",
+    "event": "Relative Pitch Style Format: Elliott Sharp, Sandy Ewen, James Paul Nadien",
+    "date": "Dec 15",
+    "reason": "duplicate of existing \"Relative Pitch Style Format\"",
+    "source": "email"
+  },
+  {
+    "venue": "downtownmusicgalleryofficial@gmail.com, hush+brokenboxmime@neonemails.com, genspace@ghost.io",
+    "event": "s0nic 0penings & Independent Flotation",
+    "date": "Dec 22",
+    "reason": "removed by a person: Its page didn't list it on that date on 2 checks in a row (last 2026-12-10)",
+    "source": "email"
+  },
+  {
+    "venue": "lucia@bushwickcommunitydarkroom.com, jstark@nonsensenyc.com, coordinatoraocc@movementresearch.org",
+    "event": "Collective Scream presents: A Pop Punk Holiday Benefit",
+    "date": "Dec 11",
+    "reason": "date is in the past",
+    "source": "email"
+  },
+  {
+    "venue": "lucia@bushwickcommunitydarkroom.com, jstark@nonsensenyc.com, coordinatoraocc@movementresearch.org",
+    "event": "Floorwork Art Collective: Private Nature",
+    "date": "Dec 11",
+    "reason": "date is in the past",
+    "source": "email"
+  },
+  {
+    "venue": "lucia@bushwickcommunitydarkroom.com, jstark@nonsensenyc.com, coordinatoraocc@movementresearch.org",
+    "event": "Inscape Streetwear Fashion Show and Live Performance",
+    "date": "Dec 11",
+    "reason": "date is in the past",
+    "source": "email"
+  },
+  {
+    "venue": "lucia@bushwickcommunitydarkroom.com, jstark@nonsensenyc.com, coordinatoraocc@movementresearch.org",
+    "event": "The Shape of Film to Come",
+    "date": "Dec 11",
+    "reason": "date is in the past",
+    "source": "email"
+  },
+  {
+    "venue": "lucia@bushwickcommunitydarkroom.com, jstark@nonsensenyc.com, coordinatoraocc@movementresearch.org",
+    "event": "The Satanic Temple of NYC presents: Stampede",
+    "date": "Dec 11",
+    "reason": "date is in the past",
+    "source": "email"
+  },
+  {
+    "venue": "lucia@bushwickcommunitydarkroom.com, jstark@nonsensenyc.com, coordinatoraocc@movementresearch.org",
+    "event": "EdgeCut Arts presents: Double Bill: LBFG and Luisa Muhr and Carole Kim",
+    "date": "Dec 11",
+    "reason": "date is in the past",
+    "source": "email"
+  },
+  {
+    "venue": "lucia@bushwickcommunitydarkroom.com, jstark@nonsensenyc.com, coordinatoraocc@movementresearch.org",
+    "event": "Slayantiplayslay",
+    "date": "Dec 11",
+    "reason": "date is in the past",
+    "source": "email"
+  },
+  {
+    "venue": "lucia@bushwickcommunitydarkroom.com, jstark@nonsensenyc.com, coordinatoraocc@movementresearch.org",
+    "event": "One Up! Cut-Throat Storytelling",
+    "date": "Dec 11",
+    "reason": "date is in the past",
+    "source": "email"
   }
 ]
