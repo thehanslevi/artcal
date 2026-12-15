@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-15T14:20:20.184Z",
+  "ranAt": "2026-12-15T18:03:09.300Z",
   "rows": {
     "e_72207f368a79": {
       "last": "2026-12-15",
@@ -68,7 +68,7 @@
     },
     "e_328159ca1eb5": {
       "last": "2026-12-15",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_da74bf1aa366": {
@@ -103,7 +103,7 @@
     },
     "e_5a879494fa5c": {
       "last": "2026-12-15",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_406761d60f93": {
@@ -118,7 +118,7 @@
     },
     "e_b12594828763": {
       "last": "2026-12-15",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_d3a5b8c4bfac": {
@@ -134,11 +134,6 @@
     "e_b2d60950dc0c": {
       "last": "2026-12-15",
       "result": "unreachable",
-      "strikes": 0
-    },
-    "e_c2f36b7d10de": {
-      "last": "2026-12-15",
-      "result": "ok",
       "strikes": 0
     },
     "e_258a556fade7": {
@@ -167,6 +162,41 @@
       "strikes": 0
     },
     "e_e84a3fd94e53": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_1fdafdfb974e": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_eca0edfee452": {
+      "last": "2026-12-15",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_2959a38450cb": {
+      "last": "2026-12-15",
+      "result": "unreachable",
+      "strikes": 0
+    },
+    "e_c38860586b20": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_5f2a8977d899": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_7eaef4e2d55b": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_bc5427e8a268": {
       "last": "2026-12-15",
       "result": "ok",
       "strikes": 0
@@ -238,7 +268,7 @@
     },
     "e_8b42a379bdc0": {
       "last": "2026-12-15",
-      "result": "unreachable",
+      "result": "ok",
       "strikes": 0
     },
     "e_6bb1b20c1701": {
@@ -289,22 +319,37 @@
     "e_a41234ff803f": {
       "last": "2026-12-15",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_212c437f64b8": {
       "last": "2026-12-15",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_191d96d99544": {
       "last": "2026-12-15",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
     },
     "e_5107666df04e": {
       "last": "2026-12-15",
       "result": "unconfirmed",
-      "strikes": 1
+      "strikes": 2
+    },
+    "e_183770aacc5a": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_ffd7de07cce3": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_bf3626c09a17": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
     },
     "e_1eb9f0ef78f2": {
       "last": "2026-12-15",
@@ -348,7 +393,7 @@
     },
     "e_afdc94ac5faf": {
       "last": "2026-12-15",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_952caf4174c8": {
@@ -401,14 +446,39 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_fadf0860401d": {
-      "last": "2026-12-15",
-      "result": "unconfirmed",
-      "strikes": 2
-    },
     "e_abe3a574ca39": {
       "last": "2026-12-15",
       "result": "unreachable",
+      "strikes": 0
+    },
+    "e_ec6257c04eff": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_cdf0bbb1f346": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_f5d149af2dce": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_1b3bf74ccbd0": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_2d2c3ac1e3d0": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_5a6add435feb": {
+      "last": "2026-12-15",
+      "result": "ok",
       "strikes": 0
     },
     "e_ce743c9f3b5b": {
@@ -561,6 +631,36 @@
       "result": "ok",
       "strikes": 0
     },
+    "e_9b8d6dcf2dba": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_516289ad2352": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_8f173c91ff0a": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_2813dffd5334": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_f6019fb309f2": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_d42cf7fca092": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
     "e_cc4c890644dd": {
       "last": "2026-12-15",
       "result": "ok",
@@ -618,7 +718,7 @@
     },
     "e_33d4114e21d0": {
       "last": "2026-12-15",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_45287158d90c": {
@@ -651,11 +751,6 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_500a726197d5": {
-      "last": "2026-12-15",
-      "result": "ok",
-      "strikes": 0
-    },
     "e_b963707fc7e1": {
       "last": "2026-12-15",
       "result": "ok",
@@ -663,7 +758,7 @@
     },
     "e_594ba08fbb7a": {
       "last": "2026-12-15",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_d4fe07d5db60": {
@@ -736,9 +831,34 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_056240e7ea36": {
+    "e_d094887807a8": {
+      "last": "2026-12-15",
+      "result": "unconfirmed",
+      "strikes": 1
+    },
+    "e_fd0719b2b7a1": {
       "last": "2026-12-15",
       "result": "ok",
+      "strikes": 0
+    },
+    "e_694597bb12b6": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_7882ceaacc54": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_47e0696d60a3": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_056240e7ea36": {
+      "last": "2026-12-15",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_c44b38f1fd93": {
@@ -753,12 +873,12 @@
     },
     "e_0efa5f1241eb": {
       "last": "2026-12-15",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_ba06ee6d29d9": {
       "last": "2026-12-15",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_1b9fcae68e45": {
@@ -793,7 +913,7 @@
     },
     "e_71e389bdb8dd": {
       "last": "2026-12-15",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_03924c2cabcc": {
@@ -831,9 +951,24 @@
       "result": "ok",
       "strikes": 0
     },
-    "e_ffa0f4a1665a": {
+    "e_a9e5a573d1f9": {
       "last": "2026-12-15",
       "result": "ok",
+      "strikes": 0
+    },
+    "e_a5f6d48c5ff9": {
+      "last": "2026-12-15",
+      "result": "unconfirmed",
+      "strikes": 1
+    },
+    "e_e44250331ef6": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_ffa0f4a1665a": {
+      "last": "2026-12-15",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_420bf5a9c350": {
@@ -853,7 +988,7 @@
     },
     "e_118eab2f19da": {
       "last": "2026-12-15",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_dd4100ec922c": {
@@ -863,7 +998,7 @@
     },
     "e_34a67e0b9ed1": {
       "last": "2026-12-15",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_f3e8569a8c62": {
@@ -887,6 +1022,26 @@
       "strikes": 0
     },
     "e_fc4116dc9b1c": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_3df999ca370b": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_a156d3bef64a": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_31799870538b": {
+      "last": "2026-12-15",
+      "result": "ok",
+      "strikes": 0
+    },
+    "e_6a2f6bf6be99": {
       "last": "2026-12-15",
       "result": "ok",
       "strikes": 0
@@ -933,7 +1088,7 @@
     },
     "e_d74d8dcd7985": {
       "last": "2026-12-15",
-      "result": "ok",
+      "result": "unreachable",
       "strikes": 0
     },
     "e_0fe9c1ef3564": {
@@ -965,29 +1120,161 @@
       "last": "2026-12-15",
       "result": "ok",
       "strikes": 0
-    },
-    "e_0ffea2f3c94d": {
-      "last": "2026-12-15",
-      "result": "ok",
-      "strikes": 0
     }
   },
   "remove": [
     {
-      "uid": "e_fadf0860401d",
+      "uid": "e_a41234ff803f",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-15)"
+    },
+    {
+      "uid": "e_212c437f64b8",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-15)"
+    },
+    {
+      "uid": "e_191d96d99544",
+      "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-15)"
+    },
+    {
+      "uid": "e_5107666df04e",
       "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-15)"
     }
   ],
   "fill": [
     {
-      "uid": "e_fc4116dc9b1c",
-      "url": "https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-12-21-26",
-      "replaces": "https://wonderville.nyc/events"
+      "uid": "e_1fdafdfb974e",
+      "cost": "$50",
+      "quote": "Ticket Price $50.00",
+      "page": "https://luma.com/1iilh8aw?lm_source=embed"
     },
     {
-      "uid": "e_ba389e5f49d6",
-      "url": "https://www.judson.org/calendar/ecstatic-dance-12-22-26",
-      "replaces": "https://www.judson.org/calendar"
+      "uid": "e_c38860586b20",
+      "url": "https://www.brooklyncc.com/show-schedule/improvlevel1-taylor-12-15",
+      "replaces": "https://www.brooklyncc.com"
+    },
+    {
+      "uid": "e_5f2a8977d899",
+      "url": "https://www.brooklyncc.com/show-schedule/naughty-boy-12-15",
+      "replaces": "https://www.brooklyncc.com"
+    },
+    {
+      "uid": "e_7eaef4e2d55b",
+      "cost": "FREE",
+      "url": "https://www.brooklyncc.com/show-schedule/pumpup-12-15",
+      "replaces": "https://www.brooklyncc.com",
+      "quote": "Must be 21+ to attend Tickets: FREE with a suggested donation to BCC Diversity",
+      "page": "https://www.brooklyncc.com/show-schedule/pumpup-12-15"
+    },
+    {
+      "uid": "e_bc5427e8a268",
+      "cost": "FREE",
+      "url": "https://www.brooklyncc.com/show-schedule/eiffel-tower-mic-12-15",
+      "replaces": "https://www.brooklyncc.com",
+      "quote": "Must be 21+ to attend. Tickets: FREE with a suggested donation to BCC Diversity",
+      "page": "https://www.brooklyncc.com/show-schedule/eiffel-tower-mic-12-15"
+    },
+    {
+      "uid": "e_183770aacc5a",
+      "url": "https://www.brooklyncc.com/show-schedule/micah-improv2-12-16",
+      "replaces": "https://www.brooklyncc.com"
+    },
+    {
+      "uid": "e_ffd7de07cce3",
+      "url": "https://www.brooklyncc.com/show-schedule/chickenbig-12-16",
+      "replaces": "https://www.brooklyncc.com"
+    },
+    {
+      "uid": "e_bf3626c09a17",
+      "url": "https://www.brooklyncc.com/show-schedule/fratboyz-12-16",
+      "replaces": "https://www.brooklyncc.com"
+    },
+    {
+      "uid": "e_ec6257c04eff",
+      "url": "https://www.brooklyncc.com/show-schedule/tony-improv1-12-17",
+      "replaces": "https://www.brooklyncc.com"
+    },
+    {
+      "uid": "e_cdf0bbb1f346",
+      "url": "https://www.brooklyncc.com/show-schedule/thegoodtime-12-17",
+      "replaces": "https://www.brooklyncc.com"
+    },
+    {
+      "uid": "e_f5d149af2dce",
+      "url": "https://www.brooklyncc.com/show-schedule/masc-mandate-12-17",
+      "replaces": "https://www.brooklyncc.com"
+    },
+    {
+      "uid": "e_1b3bf74ccbd0",
+      "cost": "FREE",
+      "url": "https://www.brooklyncc.com/show-schedule/demontime-12-17",
+      "replaces": "https://www.brooklyncc.com",
+      "quote": "Must be 21+ to attend. Tickets: FREE with a suggested donation to BCC Diversity",
+      "page": "https://www.brooklyncc.com/show-schedule/demontime-12-17"
+    },
+    {
+      "uid": "e_2d2c3ac1e3d0",
+      "url": "https://www.brooklyncc.com/show-schedule/night-of-the-living-variety-show-12-17",
+      "replaces": "https://www.brooklyncc.com"
+    },
+    {
+      "uid": "e_5a6add435feb",
+      "url": "https://www.brooklyncc.com/show-schedule/clown1-12-17",
+      "replaces": "https://www.brooklyncc.com"
+    },
+    {
+      "uid": "e_9b8d6dcf2dba",
+      "url": "https://www.brooklyncc.com/show-schedule/tgif-12-18",
+      "replaces": "https://www.brooklyncc.com"
+    },
+    {
+      "uid": "e_516289ad2352",
+      "url": "https://www.brooklyncc.com/show-schedule/spicerack-12-18",
+      "replaces": "https://www.brooklyncc.com"
+    },
+    {
+      "uid": "e_8f173c91ff0a",
+      "url": "https://www.brooklyncc.com/show-schedule/musicalimprov3-ali-12-18",
+      "replaces": "https://www.brooklyncc.com"
+    },
+    {
+      "uid": "e_2813dffd5334",
+      "url": "https://www.brooklyncc.com/show-schedule/nlog-12-18",
+      "replaces": "https://www.brooklyncc.com"
+    },
+    {
+      "uid": "e_f6019fb309f2",
+      "url": "https://www.brooklyncc.com/show-schedule/letdown-12-18",
+      "replaces": "https://www.brooklyncc.com"
+    },
+    {
+      "uid": "e_d42cf7fca092",
+      "url": "https://www.brooklyncc.com/show-schedule/improvlevel4-12-18",
+      "replaces": "https://www.brooklyncc.com"
+    },
+    {
+      "uid": "e_fd0719b2b7a1",
+      "url": "https://www.brooklyncc.com/show-schedule/devin-sketch1-12-19",
+      "replaces": "https://www.brooklyncc.com"
+    },
+    {
+      "uid": "e_694597bb12b6",
+      "url": "https://www.brooklyncc.com/show-schedule/late-late-limbo-limbo-12-19",
+      "replaces": "https://www.brooklyncc.com"
+    },
+    {
+      "uid": "e_7882ceaacc54",
+      "url": "https://www.brooklyncc.com/show-schedule/chine-ikoro-solo-show-12-19",
+      "replaces": "https://www.brooklyncc.com"
+    },
+    {
+      "uid": "e_47e0696d60a3",
+      "url": "https://www.brooklyncc.com/show-schedule/wmyl-12-19",
+      "replaces": "https://www.brooklyncc.com"
+    },
+    {
+      "uid": "e_3df999ca370b",
+      "url": "https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-12-21-26",
+      "replaces": "https://wonderville.nyc/events"
     }
   ],
   "filled": [
@@ -1190,6 +1477,16 @@
       "uid": "e_56f59f99c21d",
       "url": "https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-12-21-26",
       "replaces": "https://wonderville.nyc/events"
+    },
+    {
+      "uid": "e_fc4116dc9b1c",
+      "url": "https://www.wonderville.nyc/events/the-fort90-broadcast-system-presents-fort90-tv-12-21-26",
+      "replaces": "https://wonderville.nyc/events"
+    },
+    {
+      "uid": "e_ba389e5f49d6",
+      "url": "https://www.judson.org/calendar/ecstatic-dance-12-22-26",
+      "replaces": "https://www.judson.org/calendar"
     }
   ],
   "declined": [
