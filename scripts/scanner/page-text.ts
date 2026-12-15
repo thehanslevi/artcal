@@ -86,6 +86,14 @@ const LISTING_WORDS =
  * Links on this site that look like its listings page ("Calendar", "/events",
  * "Classes & Workshops"), best first. Used when a venue's URL is its homepage.
  */
+// The organizer's part of a platform: /venue/klausgallery → /venue/klausgallery/…;
+// /modega → /modega/…
+function ownPlatformPath(path: string, basePath: string): boolean {
+  const seg = basePath.split("/").filter(Boolean);
+  const own = "/" + seg.slice(0, /^(venue|venues|org|organizer|o|u|user|host|c|calendar|p)$/i.test(seg[0] ?? "") ? 2 : 1).join("/");
+  return own !== "/" && (path === own || path.startsWith(own + "/"));
+}
+
 export function listingLinks(html: string, baseUrl: string): string[] {
   let base: URL;
   try {
@@ -112,6 +120,13 @@ export function listingLinks(html: string, baseUrl: string): string[] {
     // stranger's party on the calendar (Dec 10 2026).
     const platform = PLATFORM_HOST_RE.test(h) && !/\/(e|event|events\/\d+|checkout|tickets?|order)\/[^/]/i.test(u.pathname);
     if (!/^https?:$/.test(u.protocol) || !(sameSite || platform)) continue;
+    // On a booking platform, only the organizer's own pages: Klaus's Mato
+    // page links Mato's citywide "workshops" listing, which put a cookie
+    // class and a tree lighting on the calendar (Dec 14 2026).
+    if (PLATFORM_HOST_RE.test(h)) {
+      if (PLATFORM_HOST_RE.test(host) && sameSite && !ownPlatformPath(u.pathname, base.pathname)) continue;
+      if (/\/(discover|explore|browse|search|categor(y|ies)|cities|city|events\/[a-z-]+\/(anytime|today|tomorrow|this-week|weekend))\b/i.test(u.pathname)) continue;
+    }
     const path = u.pathname.replace(/\/$/, "");
     if (/\.(pdf|jpe?g|png|gif|zip|ics)$/i.test(path)) continue;
     const href = `${u.origin}${u.pathname}${u.search}`;
