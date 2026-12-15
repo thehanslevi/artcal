@@ -228,7 +228,7 @@ test("pottery classes by another name, kids' ages with a colon, members-only mor
   const { CRAFT_CLASS_RE, NOT_ART_RE } = await import("./gates.ts");
   for (const t of ["Hand Building Course", "Wheel Bootcamp w/Tiffany Saw", "Make a Soup Bowl", "Make a Mug"]) assert.ok(CRAFT_CLASS_RE.test(t), t);
   for (const t of ["Screen Printing", "Introduction to Kiln Cast Glass", "Light Up: Lamp Design and Assembly"]) assert.ok(!CRAFT_CLASS_RE.test(t), t);
-  for (const t of ["Member Morning", "Members-Only Preview", "Silent Study Hours", "Graduation Ceremony", "MELT Event: Tax Empowerment for Movers and Makers!", "Time’s UP! Annual New Year’s Eve Bike Ride", "Conversation Circle / Círculo de Conversación SECOND BIRTHDAY", "Study Hours: Group Reading", "Tree Lighting & Holiday Crafting", "Cookie Ornament Workshop"]) assert.ok(NOT_ART_RE.test(t), t);
+  for (const t of ["Member Morning", "Members-Only Preview", "Silent Study Hours", "Test Workshop", "Graduation Ceremony", "MELT Event: Tax Empowerment for Movers and Makers!", "Time’s UP! Annual New Year’s Eve Bike Ride", "Conversation Circle / Círculo de Conversación SECOND BIRTHDAY", "Study Hours: Group Reading", "Tree Lighting & Holiday Crafting", "Cookie Ornament Workshop"]) assert.ok(NOT_ART_RE.test(t), t);
 });
 
 test("family programs and pottery classes by any name stay off (Dec 12)", async () => {
@@ -281,4 +281,10 @@ test("a class billed as virtual is online (Dec 15)", async () => {
   const { STREAMING_RE } = await import("./gates.ts");
   assert.ok(STREAMING_RE.test("Virtual Bookbinding I: Introduction to Softcover Books"));
   assert.ok(!STREAMING_RE.test("Bookbinding IV: Intermediate Hardcover/Inboard Binding"));
+});
+
+test("a touring program's other-city dates stay off (Ailey Experience, Dec 15)", async () => {
+  const { ELSEWHERE_RE } = await import("./gates.ts");
+  for (const t of ["Ailey Experience Atlanta", "Ailey Experience DC", "Ailey Experience Chicago"]) assert.ok(ELSEWHERE_RE.test(t), t);
+  for (const t of ["Ailey Extension Hip Hop", "Water Music: Music for LA", "Lola"]) assert.ok(!ELSEWHERE_RE.test(t), t);
 });
