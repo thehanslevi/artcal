@@ -27415,7 +27415,7 @@
           "mode": "witness",
           "start": "19:00",
           "end": null,
-          "note": "Runs Dec 9–18.",
+          "note": "Runs Dec 9–19.",
           "url": "https://publictheater.org/performances-jp/2026/j/mx-viv-s-holiday-glaze/",
           "venue": "Joe's Pub",
           "neighborhood": "Manhattan",
@@ -31770,7 +31770,7 @@
           "mode": "witness",
           "start": "18:30",
           "end": null,
-          "note": "Runs Dec 15–18.",
+          "note": "Runs Dec 15–19.",
           "url": "https://publictheater.org/performances-jp/2026/m/murray-hill-a-murray-little-christmas/",
           "venue": "Joe's Pub",
           "neighborhood": "Manhattan",
@@ -32028,6 +32028,24 @@
           "neighborhood": null,
           "address": null,
           "uid": "e_d60ee753b9f7"
+        },
+        {
+          "day": "Tue",
+          "date": "Dec 15",
+          "event": "Invocation for the Undefended Heart: Screening of Han Mengyun’s Dhikr and conversation",
+          "where": "e-flux, Brooklyn",
+          "cost": "$10-12",
+          "category": "film",
+          "flag": null,
+          "mode": "witness",
+          "start": "19:00",
+          "end": null,
+          "note": null,
+          "url": "https://email.e-flux-systems.com/campaigns/nt6330zsoye9b/track-url/zs914wzgjo642/1c8daa2a560bc11b76190947faa83a0c211e99fc",
+          "venue": "e-flux",
+          "neighborhood": "Brooklyn",
+          "address": "172 Classon Avenue",
+          "uid": "e_e84a3fd94e53"
         },
         {
           "day": "Wed",
@@ -32442,6 +32460,78 @@
           "neighborhood": null,
           "address": null,
           "uid": "e_e3c91ab6575f"
+        },
+        {
+          "day": "Wed",
+          "date": "Dec 16",
+          "event": "Exhibition Tour: Roy Lichtenstein: Like New",
+          "where": "Whitney Museum",
+          "cost": "TBD",
+          "category": "making",
+          "flag": null,
+          "mode": "witness",
+          "start": "12:00",
+          "end": "12:00",
+          "note": null,
+          "url": "https://whitney.org/events/exhibition-tour-lichtenstein",
+          "venue": "Whitney Museum",
+          "neighborhood": null,
+          "address": "99 Gansevoort St",
+          "uid": "e_a41234ff803f"
+        },
+        {
+          "day": "Wed",
+          "date": "Dec 16",
+          "event": "Exhibition Tour: “Untitled” (America)",
+          "where": "Whitney Museum",
+          "cost": "TBD",
+          "category": "making",
+          "flag": null,
+          "mode": "witness",
+          "start": "13:00",
+          "end": "13:00",
+          "note": null,
+          "url": "https://whitney.org/events/untitled-america-exh-tour-2026",
+          "venue": "Whitney Museum",
+          "neighborhood": null,
+          "address": "99 Gansevoort St",
+          "uid": "e_212c437f64b8"
+        },
+        {
+          "day": "Wed",
+          "date": "Dec 16",
+          "event": "Exhibition Tour: The Lost World: The Art of Minnie Evans",
+          "where": "Whitney Museum",
+          "cost": "TBD",
+          "category": "making",
+          "flag": null,
+          "mode": "witness",
+          "start": "14:00",
+          "end": "14:00",
+          "note": null,
+          "url": "https://whitney.org/events/minnie-evans-tour",
+          "venue": "Whitney Museum",
+          "neighborhood": null,
+          "address": "99 Gansevoort St",
+          "uid": "e_191d96d99544"
+        },
+        {
+          "day": "Wed",
+          "date": "Dec 16",
+          "event": "A Closer Look: Guided Close-Looking Through Dialogue",
+          "where": "Whitney Museum",
+          "cost": "TBD",
+          "category": "making",
+          "flag": null,
+          "mode": "witness",
+          "start": "16:00",
+          "end": "16:00",
+          "note": null,
+          "url": "https://whitney.org/events/closer-look-fall2026",
+          "venue": "Whitney Museum",
+          "neighborhood": null,
+          "address": "99 Gansevoort St",
+          "uid": "e_5107666df04e"
         },
         {
           "day": "Thu",
@@ -34541,6 +34631,24 @@
           "uid": "e_56f59f99c21d"
         },
         {
+          "day": "Mon",
+          "date": "Dec 21",
+          "event": "(the best of) “A _____ CHRISTMAS!”",
+          "where": "Wonderville, Bushwick",
+          "cost": "TBD",
+          "category": "tech",
+          "flag": null,
+          "mode": "witness",
+          "start": "20:00",
+          "end": null,
+          "note": null,
+          "url": "https://wonderville.nyc/events",
+          "venue": "Wonderville",
+          "neighborhood": "Bushwick",
+          "address": "1186 Broadway",
+          "uid": "e_fc4116dc9b1c"
+        },
+        {
           "day": "Tue",
           "date": "Dec 22",
           "event": "Light and Video Project Nite",
@@ -34575,6 +34683,24 @@
           "neighborhood": "Chinatown",
           "address": null,
           "uid": "e_95f31cebf84a"
+        },
+        {
+          "day": "Tue",
+          "date": "Dec 22",
+          "event": "Ecstatic Dance",
+          "where": "Judson Memorial Church",
+          "cost": "TBD",
+          "category": "community",
+          "flag": null,
+          "mode": "witness",
+          "start": "18:30",
+          "end": "23:00",
+          "note": null,
+          "url": "https://www.judson.org/calendar",
+          "venue": "Judson Memorial Church",
+          "neighborhood": null,
+          "address": "55 Washington Square South New York",
+          "uid": "e_ba389e5f49d6"
         },
         {
           "day": "Wed",
@@ -34796,6 +34922,24 @@
           "neighborhood": null,
           "address": null,
           "uid": "e_3afed717cbcf"
+        },
+        {
+          "day": "Thu",
+          "date": "Dec 31",
+          "event": "Time’s UP! Annual New Year’s Eve Bike Ride",
+          "where": "Williamsburg Bridge (Brooklyn Side)",
+          "cost": "TBD",
+          "category": "community",
+          "flag": null,
+          "mode": "witness",
+          "start": "21:45",
+          "end": null,
+          "note": null,
+          "url": "https://www.eventbrite.com/e/times-up-annual-new-years-eve-bike-ride-tickets-2003571123164?aff=ebdsoporgprofile",
+          "venue": "Williamsburg Bridge (Brooklyn Side)",
+          "neighborhood": null,
+          "address": null,
+          "uid": "e_0ffea2f3c94d"
         },
         {
           "day": "Fri",
@@ -35397,6 +35541,24 @@
           "uid": "e_758803720518"
         },
         {
+          "day": "Tue",
+          "date": "Jan 5 2027",
+          "event": "Sheet Metal 101",
+          "where": "Makerspace NYC, Sunnyside",
+          "cost": "TBD",
+          "category": "making",
+          "flag": null,
+          "mode": "make",
+          "start": null,
+          "end": null,
+          "note": null,
+          "url": "https://www.eventbrite.com/e/sheet-metal-101-bus-basic-use-and-safety-tickets-2003039645500?aff=oddtdtcreator",
+          "venue": "Makerspace NYC",
+          "neighborhood": "Sunnyside",
+          "address": "41-28 39th St",
+          "uid": "e_88dc40ab3807"
+        },
+        {
           "day": "Wed",
           "date": "Jan 6 2027",
           "event": "Carving for Beginners",
@@ -35575,6 +35737,24 @@
           "neighborhood": null,
           "address": "435 Broadway Brooklyn",
           "uid": "e_e65579906664"
+        },
+        {
+          "day": "Wed",
+          "date": "Jan 6 2027",
+          "event": "Dance Practice: Dornika + bounce kisses",
+          "where": "L&SD, Brooklyn",
+          "cost": "TBD",
+          "category": "dance",
+          "flag": null,
+          "mode": "witness",
+          "start": null,
+          "end": null,
+          "note": null,
+          "url": "https://www.dancepractice.nyc",
+          "venue": "L&SD",
+          "neighborhood": "Brooklyn",
+          "address": "435 Broadway",
+          "uid": "e_e04e7908d123"
         },
         {
           "day": "Thu",
@@ -37474,6 +37654,24 @@
           "neighborhood": null,
           "address": null,
           "uid": "e_48961d39970b"
+        },
+        {
+          "day": "Sat",
+          "date": "Jan 16 2027",
+          "event": "James Godwin | Midnight Confessions | Bang Bang Band Girl",
+          "where": "Footlight Presents, Queens",
+          "cost": "$15",
+          "category": "sound",
+          "flag": null,
+          "mode": "witness",
+          "start": "20:30",
+          "end": "23:00",
+          "note": null,
+          "url": "https://pools.events/event/hdMhtcuC/james-godwin-midnight-confessions-bang-bang-band-girl/",
+          "venue": "Footlight Presents",
+          "neighborhood": "Queens",
+          "address": "552 Grandview Avenue",
+          "uid": "e_9707b06b02c2"
         }
       ]
     },
@@ -38456,6 +38654,24 @@
           "neighborhood": null,
           "address": null,
           "uid": "e_9edd339ee6e5"
+        },
+        {
+          "day": "Tue",
+          "date": "Jan 26 2027",
+          "event": "MELT Event: Tax Empowerment for Movers and Makers!",
+          "where": "Movement Research",
+          "cost": "TBD",
+          "category": "community",
+          "flag": null,
+          "mode": "witness",
+          "start": "18:30",
+          "end": null,
+          "note": null,
+          "url": "https://mailchi.mp/movementresearch/aocc-newsletter-january2020-5097367",
+          "venue": "Movement Research",
+          "neighborhood": null,
+          "address": "150 First Avenue",
+          "uid": "e_ccccc1167958"
         },
         {
           "day": "Wed",
@@ -39690,6 +39906,24 @@
           "neighborhood": "Chinatown",
           "address": "87 Lafayette St",
           "uid": "e_070f03f2bf08"
+        },
+        {
+          "day": "Wed",
+          "date": "Feb 10 2027",
+          "event": "Silkroad Up-Close",
+          "where": "National Sawdust, Williamsburg",
+          "cost": "TBD",
+          "category": "sound",
+          "flag": null,
+          "mode": "witness",
+          "start": "19:30",
+          "end": null,
+          "note": null,
+          "url": "https://donyc.com/events/2027/2/10/national-sawdust-presents-silkroad-up-close-tickets",
+          "venue": "National Sawdust",
+          "neighborhood": "Williamsburg",
+          "address": "80 N 6th St",
+          "uid": "e_1f608f714c7b"
         },
         {
           "day": "Thu",
@@ -41715,6 +41949,24 @@
           "uid": "e_50cfdd7dba03"
         },
         {
+          "day": "Wed",
+          "date": "Mar 17 2027",
+          "event": "Bookbinding IV: Intermediate Hardcover/Inboard Binding",
+          "where": "Center for Book Arts, Flatiron",
+          "cost": "TBD",
+          "category": "making",
+          "flag": null,
+          "mode": "make",
+          "start": "18:00",
+          "end": null,
+          "note": null,
+          "url": "https://shop.centerforbookarts.org/products/27sbb301i",
+          "venue": "Center for Book Arts",
+          "neighborhood": "Flatiron",
+          "address": "28 W 27th St",
+          "uid": "e_485edf4cde75"
+        },
+        {
           "day": "Thu",
           "date": "Mar 18 2027",
           "event": "Angélica Liddell: Seppuku",
@@ -41916,6 +42168,24 @@
           "neighborhood": "Flatiron",
           "address": "28 W 27th St",
           "uid": "e_7425766ad799"
+        },
+        {
+          "day": "Mon",
+          "date": "Mar 22 2027",
+          "event": "Virtual Bookbinding I: Introduction to Softcover Books",
+          "where": "Center for Book Arts, Flatiron",
+          "cost": "TBD",
+          "category": "making",
+          "flag": null,
+          "mode": "make",
+          "start": "18:00",
+          "end": null,
+          "note": null,
+          "url": "https://shop.centerforbookarts.org/products/27sbb100vb",
+          "venue": "Center for Book Arts",
+          "neighborhood": "Flatiron",
+          "address": "28 W 27th St",
+          "uid": "e_cb6f2a4fa5e3"
         },
         {
           "day": "Tue",
@@ -44078,6 +44348,29 @@
           "neighborhood": "Brooklyn",
           "address": null,
           "uid": "e_f1f4746ae89b"
+        }
+      ]
+    },
+    {
+      "label": "Dec 12–18 2027",
+      "events": [
+        {
+          "day": "Sun",
+          "date": "Dec 12 2027",
+          "event": "Graduation Ceremony",
+          "where": "Brooklyn Poets",
+          "cost": "$6295",
+          "category": "literature",
+          "flag": null,
+          "mode": "witness",
+          "start": "13:00",
+          "end": null,
+          "note": null,
+          "url": "https://brooklynpoets.org/workshops/mentorship-program",
+          "venue": "Brooklyn Poets",
+          "neighborhood": null,
+          "address": null,
+          "uid": "e_ffdf0dd21804"
         }
       ]
     }
