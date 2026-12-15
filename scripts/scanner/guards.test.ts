@@ -228,7 +228,7 @@ test("pottery classes by another name, kids' ages with a colon, members-only mor
   const { CRAFT_CLASS_RE, NOT_ART_RE } = await import("./gates.ts");
   for (const t of ["Hand Building Course", "Wheel Bootcamp w/Tiffany Saw", "Make a Soup Bowl", "Make a Mug"]) assert.ok(CRAFT_CLASS_RE.test(t), t);
   for (const t of ["Screen Printing", "Introduction to Kiln Cast Glass", "Light Up: Lamp Design and Assembly"]) assert.ok(!CRAFT_CLASS_RE.test(t), t);
-  for (const t of ["Member Morning", "Members-Only Preview", "Silent Study Hours", "Study Hours: Group Reading", "Tree Lighting & Holiday Crafting", "Cookie Ornament Workshop"]) assert.ok(NOT_ART_RE.test(t), t);
+  for (const t of ["Member Morning", "Members-Only Preview", "Silent Study Hours", "Conversation Circle / Círculo de Conversación SECOND BIRTHDAY", "Study Hours: Group Reading", "Tree Lighting & Holiday Crafting", "Cookie Ornament Workshop"]) assert.ok(NOT_ART_RE.test(t), t);
 });
 
 test("family programs and pottery classes by any name stay off (Dec 12)", async () => {
@@ -241,6 +241,7 @@ test("family programs and pottery classes by any name stay off (Dec 12)", async 
     "En Familia | 49th Annual Three Kings Day Parade and Community Celebration",
     "Summer Family Night",
     "Acting Ages: 12-15",
+    "Uptown Stories Family Reading",
     "All Ages Printmaking: Collagraphs with Blackburn Printshop",
     "Pre-College String Orchestra Conducted by Nico Olarte-Hayes",
   ]) assert.ok(KIDS_RE.test(t), t);
