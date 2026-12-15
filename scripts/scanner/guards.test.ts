@@ -261,3 +261,17 @@ test("a multi-site venue keeps the borough its listing names (Makerspace NYC, St
   assert.equal(p.where, "Makerspace NYC, Staten Island");
   assert.notEqual(p.address, "41-28 39th St");
 });
+
+test("a platform page's links: the organizer's own pages, never the platform's citywide listings", async () => {
+  const { listingLinks } = await import("./page-text.ts");
+  const html = `<a href="/events/new-york/anytime/workshops">Workshops</a>
+    <a href="/venue/klausgallery/events">Upcoming events</a>
+    <a href="/discover">Discover events</a>
+    <a href="/venue/other-place">Other venue events</a>`;
+  const links = listingLinks(html, "https://ma.to/venue/klausgallery");
+  assert.ok(!links.some((l) => /new-york|discover|other-place/.test(l)), links.join(" "));
+  const studio = listingLinks(`<a href="/modega/schedule">Class schedule</a><a href="/explore">Explore classes</a>`, "https://sutrapro.com/modega");
+  assert.deepEqual(studio, ["https://sutrapro.com/modega/schedule"]);
+  const site = listingLinks(`<a href="https://ma.to/venue/klausgallery">Events</a>`, "https://klausgallery.com");
+  assert.deepEqual(site, ["https://ma.to/venue/klausgallery"]);
+});
