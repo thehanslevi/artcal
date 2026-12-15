@@ -28975,24 +28975,6 @@
           "uid": "e_8521142b7e38"
         },
         {
-          "day": "Sun",
-          "date": "Dec 12",
-          "event": "Graduation Ceremony",
-          "where": "Brooklyn Poets",
-          "cost": "$6295",
-          "category": "literature",
-          "flag": null,
-          "mode": "witness",
-          "start": "13:00",
-          "end": null,
-          "note": null,
-          "url": "https://brooklynpoets.org/workshops/mentorship-program",
-          "venue": "Brooklyn Poets",
-          "neighborhood": null,
-          "address": null,
-          "uid": "e_fad61fa7f1b3"
-        },
-        {
           "day": "Sat",
           "date": "Dec 12",
           "event": "Intro to Screenprint // December",
@@ -34906,24 +34888,6 @@
           "uid": "e_3afed717cbcf"
         },
         {
-          "day": "Thu",
-          "date": "Dec 31",
-          "event": "Time’s UP! Annual New Year’s Eve Bike Ride",
-          "where": "Williamsburg Bridge (Brooklyn Side)",
-          "cost": "TBD",
-          "category": "community",
-          "flag": null,
-          "mode": "witness",
-          "start": "21:45",
-          "end": null,
-          "note": null,
-          "url": "https://www.eventbrite.com/e/times-up-annual-new-years-eve-bike-ride-tickets-2003571123164?aff=ebdsoporgprofile",
-          "venue": "Williamsburg Bridge (Brooklyn Side)",
-          "neighborhood": null,
-          "address": null,
-          "uid": "e_0ffea2f3c94d"
-        },
-        {
           "day": "Fri",
           "date": "Jan 1 2027",
           "event": "Reading The 53rd Annual New Year's Day Marathon",
@@ -38604,24 +38568,6 @@
         {
           "day": "Tue",
           "date": "Jan 26 2027",
-          "event": "Virtual Bookbinding I: Introduction to Softcover Books",
-          "where": "Center for Book Arts, Flatiron",
-          "cost": "$345",
-          "category": "making",
-          "flag": null,
-          "mode": "make",
-          "start": "18:00",
-          "end": null,
-          "note": null,
-          "url": "https://shop.centerforbookarts.org/products/27sbb100va",
-          "venue": "Center for Book Arts",
-          "neighborhood": "Flatiron",
-          "address": "28 W 27th St",
-          "uid": "e_c53b319ebc68"
-        },
-        {
-          "day": "Tue",
-          "date": "Jan 26 2027",
           "event": "The Life and Death of Tilly Norwood",
           "where": "The Wild Project",
           "cost": "TBD",
@@ -38636,24 +38582,6 @@
           "neighborhood": null,
           "address": null,
           "uid": "e_9edd339ee6e5"
-        },
-        {
-          "day": "Tue",
-          "date": "Jan 26 2027",
-          "event": "MELT Event: Tax Empowerment for Movers and Makers!",
-          "where": "Movement Research",
-          "cost": "TBD",
-          "category": "community",
-          "flag": null,
-          "mode": "witness",
-          "start": "18:30",
-          "end": null,
-          "note": null,
-          "url": "https://mailchi.mp/movementresearch/aocc-newsletter-january2020-5097367",
-          "venue": "Movement Research",
-          "neighborhood": null,
-          "address": "150 First Avenue",
-          "uid": "e_ccccc1167958"
         },
         {
           "day": "Wed",
@@ -40967,24 +40895,6 @@
           "uid": "e_71ede2d8513f"
         },
         {
-          "day": "Tue",
-          "date": "Mar 2 2027",
-          "event": "Virtual Bookbinding II: Introduction to Hardcover Books",
-          "where": "Center for Book Arts, Flatiron",
-          "cost": "$375",
-          "category": "making",
-          "flag": null,
-          "mode": "make",
-          "start": null,
-          "end": null,
-          "note": null,
-          "url": "https://shop.centerforbookarts.org/products/27sbb200v",
-          "venue": "Center for Book Arts",
-          "neighborhood": "Flatiron",
-          "address": "28 W 27th St",
-          "uid": "e_e1201302e135"
-        },
-        {
           "day": "Wed",
           "date": "Mar 3 2027",
           "event": "Wandrin' Stars Waiting for Life…A Cabaret Featuring the Works of Lerner, Loewe, Flaherty, and Ahrens: Ball State BFA Musical Theatre Class of",
@@ -42150,24 +42060,6 @@
           "neighborhood": "Flatiron",
           "address": "28 W 27th St",
           "uid": "e_7425766ad799"
-        },
-        {
-          "day": "Mon",
-          "date": "Mar 22 2027",
-          "event": "Virtual Bookbinding I: Introduction to Softcover Books",
-          "where": "Center for Book Arts, Flatiron",
-          "cost": "TBD",
-          "category": "making",
-          "flag": null,
-          "mode": "make",
-          "start": "18:00",
-          "end": null,
-          "note": null,
-          "url": "https://shop.centerforbookarts.org/products/27sbb100vb",
-          "venue": "Center for Book Arts",
-          "neighborhood": "Flatiron",
-          "address": "28 W 27th St",
-          "uid": "e_cb6f2a4fa5e3"
         },
         {
           "day": "Tue",
@@ -44330,29 +44222,6 @@
           "neighborhood": "Brooklyn",
           "address": null,
           "uid": "e_f1f4746ae89b"
-        }
-      ]
-    },
-    {
-      "label": "Dec 12–18 2027",
-      "events": [
-        {
-          "day": "Sun",
-          "date": "Dec 12 2027",
-          "event": "Graduation Ceremony",
-          "where": "Brooklyn Poets",
-          "cost": "$6295",
-          "category": "literature",
-          "flag": null,
-          "mode": "witness",
-          "start": "13:00",
-          "end": null,
-          "note": null,
-          "url": "https://brooklynpoets.org/workshops/mentorship-program",
-          "venue": "Brooklyn Poets",
-          "neighborhood": null,
-          "address": null,
-          "uid": "e_ffdf0dd21804"
         }
       ]
     }
