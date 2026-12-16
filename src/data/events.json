@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-16",
   "weeks": [
     {
       "label": "Jul 5–11",
@@ -34322,24 +34322,6 @@
         {
           "day": "Sat",
           "date": "Dec 19",
-          "event": "Coward",
-          "where": "IFC Center, West Village",
-          "cost": "TBD",
-          "category": "film",
-          "flag": null,
-          "mode": "witness",
-          "start": "18:15",
-          "end": null,
-          "note": "Special screening.",
-          "url": "https://www.ifccenter.com/films/coward/",
-          "venue": "IFC Center",
-          "neighborhood": "West Village",
-          "address": "323 Sixth Ave",
-          "uid": "e_d094887807a8"
-        },
-        {
-          "day": "Sat",
-          "date": "Dec 19",
           "event": "Devin Bockrath's Sketch Level 1 Class Show",
           "where": "BCC, Brooklyn",
           "cost": "TBD",
@@ -34786,7 +34768,7 @@
           "start": "20:30",
           "end": null,
           "note": null,
-          "url": "https://www.brooklyncc.com",
+          "url": "https://www.brooklyncc.com/show-schedule/facultylounge-12-20",
           "venue": "BCC",
           "neighborhood": "Brooklyn",
           "address": "137 Montrose Ave",
@@ -34804,7 +34786,7 @@
           "start": "20:30",
           "end": null,
           "note": null,
-          "url": "https://www.brooklyncc.com",
+          "url": "https://www.brooklyncc.com/show-schedule/standup1-sara-12-20",
           "venue": "BCC",
           "neighborhood": "Brooklyn",
           "address": "137 Montrose Ave",

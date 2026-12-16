@@ -7438,5 +7438,25 @@
     "uid": "e_a40dd6922611",
     "why": "Not in New York City",
     "removedOn": "2026-12-15"
+  },
+  {
+    "day": "Sat",
+    "date": "Dec 19",
+    "event": "Coward",
+    "where": "IFC Center, West Village",
+    "cost": "TBD",
+    "category": "film",
+    "flag": null,
+    "mode": "witness",
+    "start": "18:15",
+    "end": null,
+    "note": "Special screening.",
+    "url": "https://www.ifccenter.com/films/coward/",
+    "venue": "IFC Center",
+    "neighborhood": "West Village",
+    "address": "323 Sixth Ave",
+    "uid": "e_d094887807a8",
+    "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-16)",
+    "removedOn": "2026-12-16"
   }
 ]
