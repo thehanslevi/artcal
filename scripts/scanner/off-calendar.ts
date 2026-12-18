@@ -95,6 +95,14 @@ export const OFF_CALENDAR: { name: string; hosts: string[]; names: RegExp; why: 
     names: /\bscratch ceramics\b/i,
     why: CRAFT_WHY,
   },
+  {
+    // A ceramics studio with kids' after-school classes; its "8 Week Winter
+    // Session" and "Adult Class Session" titles never say clay (2026-12-18).
+    name: "Artshack Brooklyn",
+    hosts: ["artshackbrooklyn.org"],
+    names: /\bartshack\b/i,
+    why: CRAFT_WHY,
+  },
 ];
 
 /** Why this event's venue is off the calendar, or null. */

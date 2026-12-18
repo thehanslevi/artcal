@@ -578,13 +578,6 @@ export const VENUES: Venue[] = [
     whereTemplate: "Powerhouse Arts, 322 3rd Ave, Gowanus",
   },
   {
-    name: "Artshack Brooklyn",
-    url: "https://www.artshackbrooklyn.org/studio/upcoming",
-    category: "making",
-    defaultMode: "make",
-    whereTemplate: "Artshack Brooklyn, 1345 Dean St, Bed-Stuy",
-  },
-  {
     name: "Gasworks NYC",
     url: "https://www.gasworksnyc.com/",
     category: "making",
@@ -1324,7 +1317,8 @@ export const VENUES: Venue[] = [
   // Industries (scripts/scanner/off-calendar.ts keeps them off). Both stay in
   // the Directory.
   // Off the calendar at H.R.L.'s request, 2026-12-03: no pottery, jewelry or
-  // shoemaking classes. Brooklyn Metal Works and ten ceramics studios are listed
+  // shoemaking classes. Brooklyn Metal Works and eleven ceramics studios (Artshack
+  // Brooklyn added 2026-12-18) are listed
   // in scripts/scanner/off-calendar.ts; the classes themselves are gated
   // wherever they come from (CRAFT_CLASS_RE in gates.ts). All stay in the
   // Directory.
