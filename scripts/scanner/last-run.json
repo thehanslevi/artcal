@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-12-15T17:13:20.848Z",
-  "acceptedTotal": 74,
-  "rejectedTotal": 509,
+  "ranAt": "2026-12-18T14:20:41.747Z",
+  "acceptedTotal": 101,
+  "rejectedTotal": 552,
   "duplicatesSkipped": [],
   "perVenue": {
     "Symphony Space": {
@@ -10,8 +10,8 @@
       "source": "json-ld"
     },
     "DADA": {
-      "accepted": 0,
-      "rejected": 12,
+      "accepted": 2,
+      "rejected": 9,
       "source": "json-ld"
     },
     "The Arts Center at Governors Island": {
@@ -25,19 +25,19 @@
       "source": "json-ld"
     },
     "Greenwich House Pottery": {
-      "accepted": 1,
-      "rejected": 4,
+      "accepted": 0,
+      "rejected": 5,
       "source": "json-ld"
     },
     "Flux Factory": {
       "accepted": 0,
-      "rejected": 2,
-      "source": "json-ld"
+      "rejected": 0,
+      "source": "none"
     },
     "Materials for the Arts": {
       "accepted": 0,
-      "rejected": 1,
-      "source": "json-ld"
+      "rejected": 0,
+      "source": "none"
     },
     "Mostly Good Studios": {
       "accepted": 0,
@@ -45,18 +45,18 @@
       "source": "json-ld"
     },
     "Wonderville": {
-      "accepted": 1,
-      "rejected": 9,
-      "source": "json-ld"
-    },
-    "The Brick / Brick Aux": {
       "accepted": 5,
       "rejected": 7,
       "source": "json-ld"
     },
-    "Judson Memorial Church": {
+    "The Brick / Brick Aux": {
       "accepted": 0,
-      "rejected": 12,
+      "rejected": 0,
+      "source": "none"
+    },
+    "Judson Memorial Church": {
+      "accepted": 2,
+      "rejected": 10,
       "source": "json-ld"
     },
     "Signature Theatre": {
@@ -65,13 +65,13 @@
       "source": "none"
     },
     "Whitney Museum": {
-      "accepted": 0,
-      "rejected": 6,
+      "accepted": 5,
+      "rejected": 4,
       "source": "json-ld"
     },
     "ERF Gallery": {
-      "accepted": 0,
-      "rejected": 8,
+      "accepted": 9,
+      "rejected": 3,
       "source": "json-ld"
     },
     "Wondrous": {
@@ -91,32 +91,32 @@
     },
     "Maysles Documentary Center": {
       "accepted": 0,
-      "rejected": 3,
+      "rejected": 2,
       "source": "json-ld"
     },
     "e-flux": {
       "accepted": 0,
-      "rejected": 2,
-      "source": "json-ld"
+      "rejected": 0,
+      "source": "none"
     },
     "UnionDocs": {
-      "accepted": 0,
+      "accepted": 5,
       "rejected": 1,
       "source": "ics"
     },
     "Telepathy": {
       "accepted": 0,
-      "rejected": 2,
+      "rejected": 1,
       "source": "json-ld"
     },
     "Wendy's Subway": {
       "accepted": 0,
-      "rejected": 0,
-      "source": "none"
+      "rejected": 1,
+      "source": "llm"
     },
     "Footlight Presents (Windjammer)": {
-      "accepted": 0,
-      "rejected": 12,
+      "accepted": 4,
+      "rejected": 8,
       "source": "json-ld"
     },
     "Sleepwalk": {
@@ -130,8 +130,8 @@
       "source": "none"
     },
     "National Sawdust": {
-      "accepted": 0,
-      "rejected": 10,
+      "accepted": 1,
+      "rejected": 9,
       "source": "json-ld"
     },
     "Ars Nova": {
@@ -155,8 +155,8 @@
       "source": "none"
     },
     "NYC Resistor": {
-      "accepted": 2,
-      "rejected": 22,
+      "accepted": 7,
+      "rejected": 27,
       "source": "ics"
     },
     "Manhattan Graphics Center": {
@@ -185,8 +185,8 @@
       "source": "none"
     },
     "Word Up Community Bookshop": {
-      "accepted": 0,
-      "rejected": 5,
+      "accepted": 3,
+      "rejected": 1,
       "source": "json-ld"
     },
     "El Museo del Barrio": {
@@ -220,8 +220,8 @@
       "source": "none"
     },
     "Caveat NYC": {
-      "accepted": 0,
-      "rejected": 12,
+      "accepted": 6,
+      "rejected": 6,
       "source": "json-ld"
     },
     "Brooklyn Spark": {
@@ -240,9 +240,9 @@
       "source": "none"
     },
     "Theatre of the Oppressed NYC": {
-      "accepted": 0,
-      "rejected": 0,
-      "source": "none"
+      "accepted": 2,
+      "rejected": 6,
+      "source": "llm"
     },
     "Taller Boricua": {
       "accepted": 0,
@@ -269,11 +269,6 @@
       "rejected": 2,
       "source": "json-ld"
     },
-    "Noguchi Museum": {
-      "accepted": 0,
-      "rejected": 1,
-      "source": "llm"
-    },
     "The Public Theater": {
       "accepted": 0,
       "rejected": 0,
@@ -289,10 +284,320 @@
       "rejected": 0,
       "source": "none"
     },
-    "Art Students League of New York": {
+    "Museum of Reclaimed Urban Space (MoRUS)": {
+      "accepted": 2,
+      "rejected": 0,
+      "source": "llm"
+    },
+    "Recess": {
+      "accepted": 1,
+      "rejected": 1,
+      "source": "llm"
+    },
+    "Cybernetics Library": {
       "accepted": 0,
       "rejected": 0,
       "source": "none"
+    },
+    "FourOneOne": {
+      "accepted": 0,
+      "rejected": 1,
+      "source": "llm"
+    },
+    "La MaMa": {
+      "accepted": 0,
+      "rejected": 0,
+      "source": "none"
+    },
+    "Metrograph": {
+      "accepted": 0,
+      "rejected": 30,
+      "source": "llm"
+    },
+    "Film at Lincoln Center": {
+      "accepted": 0,
+      "rejected": 18,
+      "source": "llm"
+    },
+    "Nuyorican Poets Cafe": {
+      "accepted": 0,
+      "rejected": 1,
+      "source": "llm"
+    },
+    "BAM": {
+      "accepted": 0,
+      "rejected": 2,
+      "source": "llm"
+    },
+    "The Bushwick Starr": {
+      "accepted": 1,
+      "rejected": 0,
+      "source": "llm"
+    },
+    "Target Margin Theater": {
+      "accepted": 0,
+      "rejected": 0,
+      "source": "none"
+    },
+    "Soho Playhouse": {
+      "accepted": 0,
+      "rejected": 7,
+      "source": "llm"
+    },
+    "Atlantic Theater Company": {
+      "accepted": 0,
+      "rejected": 1,
+      "source": "llm"
+    },
+    "Bedlam": {
+      "accepted": 0,
+      "rejected": 0,
+      "source": "none"
+    },
+    "Textile Arts Center": {
+      "accepted": 1,
+      "rejected": 19,
+      "source": "llm"
+    },
+    "Center for Book Arts": {
+      "accepted": 3,
+      "rejected": 16,
+      "source": "llm"
+    },
+    "Penumbra Foundation": {
+      "accepted": 5,
+      "rejected": 23,
+      "source": "llm"
+    },
+    "Brooklyn Glass": {
+      "accepted": 0,
+      "rejected": 0,
+      "source": "none"
+    },
+    "Brooklyn Craft Company": {
+      "accepted": 0,
+      "rejected": 7,
+      "source": "llm"
+    },
+    "Makerspace NYC": {
+      "accepted": 1,
+      "rejected": 8,
+      "source": "llm"
+    },
+    "Genspace": {
+      "accepted": 0,
+      "rejected": 0,
+      "source": "none"
+    },
+    "Powrplnt": {
+      "accepted": 0,
+      "rejected": 0,
+      "source": "none"
+    },
+    "Brooklyn Poets": {
+      "accepted": 0,
+      "rejected": 4,
+      "source": "llm"
+    },
+    "Lower East Side Printshop": {
+      "accepted": 1,
+      "rejected": 8,
+      "source": "llm"
+    },
+    "Robert Blackburn Printmaking Workshop": {
+      "accepted": 0,
+      "rejected": 23,
+      "source": "llm"
+    },
+    "Dieu Donné": {
+      "accepted": 0,
+      "rejected": 3,
+      "source": "llm"
+    },
+    "Powerhouse Arts": {
+      "accepted": 0,
+      "rejected": 3,
+      "source": "llm"
+    },
+    "Artshack Brooklyn": {
+      "accepted": 0,
+      "rejected": 0,
+      "source": "none"
+    },
+    "Gasworks NYC": {
+      "accepted": 0,
+      "rejected": 1,
+      "source": "llm"
+    },
+    "Makeville Studio": {
+      "accepted": 0,
+      "rejected": 18,
+      "source": "llm"
+    },
+    "Gowanus Darkroom": {
+      "accepted": 0,
+      "rejected": 5,
+      "source": "llm"
+    },
+    "International Center of Photography": {
+      "accepted": 0,
+      "rejected": 0,
+      "source": "none"
+    },
+    "Loop of the Loom": {
+      "accepted": 0,
+      "rejected": 0,
+      "source": "none"
+    },
+    "Socrates Sculpture Park": {
+      "accepted": 0,
+      "rejected": 0,
+      "source": "none"
+    },
+    "Studio Museum in Harlem": {
+      "accepted": 0,
+      "rejected": 2,
+      "source": "llm"
+    },
+    "Building Beats": {
+      "accepted": 0,
+      "rejected": 0,
+      "source": "none"
+    },
+    "Creative Music Studio": {
+      "accepted": 0,
+      "rejected": 2,
+      "source": "llm"
+    },
+    "BRIC": {
+      "accepted": 0,
+      "rejected": 10,
+      "source": "llm"
+    },
+    "Museum of the Moving Image": {
+      "accepted": 0,
+      "rejected": 21,
+      "source": "llm"
+    },
+    "LiveCode.NYC": {
+      "accepted": 0,
+      "rejected": 0,
+      "source": "none"
+    },
+    "JACK": {
+      "accepted": 0,
+      "rejected": 3,
+      "source": "llm"
+    },
+    "Nitehawk Cinema": {
+      "accepted": 0,
+      "rejected": 13,
+      "source": "json-ld"
+    },
+    "Secret Riso Club": {
+      "accepted": 0,
+      "rejected": 2,
+      "source": "llm"
+    },
+    "Lucky Risograph": {
+      "accepted": 0,
+      "rejected": 0,
+      "source": "none"
+    },
+    "Interference Archive": {
+      "accepted": 0,
+      "rejected": 0,
+      "source": "none"
+    },
+    "Lincoln Center": {
+      "accepted": 0,
+      "rejected": 0,
+      "source": "none"
+    },
+    "The Tank": {
+      "accepted": 2,
+      "rejected": 24,
+      "source": "llm"
+    },
+    "Brooklyn Art Haus": {
+      "accepted": 0,
+      "rejected": 3,
+      "source": "llm"
+    },
+    "New York Live Arts": {
+      "accepted": 0,
+      "rejected": 9,
+      "source": "llm"
+    },
+    "Abrons Arts Center": {
+      "accepted": 0,
+      "rejected": 8,
+      "source": "llm"
+    },
+    "Film Forum": {
+      "accepted": 2,
+      "rejected": 1,
+      "source": "llm"
+    },
+    "Mono No Aware": {
+      "accepted": 0,
+      "rejected": 0,
+      "source": "none"
+    },
+    "Bushwick Community Darkroom": {
+      "accepted": 0,
+      "rejected": 0,
+      "source": "none"
+    },
+    "ISSUE Project Room": {
+      "accepted": 0,
+      "rejected": 1,
+      "source": "llm"
+    },
+    "Roulette": {
+      "accepted": 5,
+      "rejected": 4,
+      "source": "llm"
+    },
+    "New York Theatre Workshop": {
+      "accepted": 0,
+      "rejected": 3,
+      "source": "llm"
+    },
+    "CATCH!": {
+      "accepted": 0,
+      "rejected": 0,
+      "source": "none"
+    },
+    "Wavefield": {
+      "accepted": 0,
+      "rejected": 3,
+      "source": "llm"
+    },
+    "SUPR OMEN": {
+      "accepted": 7,
+      "rejected": 2,
+      "source": "json-ld"
+    },
+    "Francis Kite Club": {
+      "accepted": 0,
+      "rejected": 0,
+      "source": "none"
+    },
+    "Performance Space New York": {
+      "accepted": 0,
+      "rejected": 11,
+      "source": "llm"
+    },
+    "Chez Bushwick": {
+      "accepted": 0,
+      "rejected": 1,
+      "source": "llm"
+    },
+    "Art Students League of New York": {
+      "accepted": 0,
+      "rejected": 1,
+      "source": "llm"
     },
     "Millennium Film Workshop": {
       "accepted": 0,
@@ -300,13 +605,13 @@
       "source": "none"
     },
     "DCTV": {
-      "accepted": 1,
-      "rejected": 0,
+      "accepted": 0,
+      "rejected": 2,
       "source": "llm"
     },
     "School for Poetic Computation": {
       "accepted": 0,
-      "rejected": 3,
+      "rejected": 2,
       "source": "llm"
     },
     "Harvestworks": {
@@ -331,12 +636,12 @@
     },
     "Pioneer Works": {
       "accepted": 0,
-      "rejected": 16,
+      "rejected": 10,
       "source": "json-ld"
     },
     "Manny Cantor Center": {
       "accepted": 0,
-      "rejected": 1,
+      "rejected": 2,
       "source": "llm"
     },
     "AlterWork Studios": {
@@ -345,8 +650,8 @@
       "source": "llm"
     },
     "Bronx River Art Center": {
-      "accepted": 0,
-      "rejected": 2,
+      "accepted": 4,
+      "rejected": 5,
       "source": "llm"
     },
     "Fat Cat Fab Lab": {
@@ -355,273 +660,23 @@
       "source": "llm"
     },
     "Hack Manhattan": {
-      "accepted": 0,
-      "rejected": 10,
+      "accepted": 1,
+      "rejected": 7,
       "source": "llm"
     },
     "Film-Makers' Cooperative": {
       "accepted": 0,
-      "rejected": 19,
-      "source": "llm"
-    },
-    "HERE Arts Center": {
-      "accepted": 0,
-      "rejected": 1,
-      "source": "llm"
-    },
-    "The Kitchen": {
-      "accepted": 0,
-      "rejected": 3,
-      "source": "llm"
-    },
-    "Chocolate Factory Theater": {
-      "accepted": 0,
-      "rejected": 7,
-      "source": "llm"
-    },
-    "Dixon Place": {
-      "accepted": 3,
-      "rejected": 2,
-      "source": "llm"
-    },
-    "Danspace Project": {
-      "accepted": 0,
-      "rejected": 12,
-      "source": "llm"
-    },
-    "NYU Skirball": {
-      "accepted": 0,
-      "rejected": 9,
-      "source": "llm"
-    },
-    "The Wild Project": {
-      "accepted": 0,
-      "rejected": 11,
-      "source": "llm"
-    },
-    "Clubbed Thumb": {
-      "accepted": 0,
-      "rejected": 1,
-      "source": "llm"
-    },
-    "The Poetry Project": {
-      "accepted": 0,
-      "rejected": 1,
-      "source": "llm"
-    },
-    "Spectacle Theater": {
-      "accepted": 0,
-      "rejected": 11,
-      "source": "llm"
-    },
-    "Brooklyn Zen Center": {
-      "accepted": 0,
-      "rejected": 3,
-      "source": "llm"
-    },
-    "Fire Ensemble": {
-      "accepted": 2,
-      "rejected": 0,
-      "source": "llm"
-    },
-    "Mover's Bodega": {
-      "accepted": 3,
-      "rejected": 8,
-      "source": "llm"
-    },
-    "Anthology Film Archives": {
-      "accepted": 0,
-      "rejected": 4,
-      "source": "llm"
-    },
-    "Movement Research": {
-      "accepted": 0,
-      "rejected": 1,
-      "source": "llm"
-    },
-    "Rattlestick Theater": {
-      "accepted": 0,
       "rejected": 0,
       "source": "none"
     },
-    "Vineyard Theatre": {
-      "accepted": 1,
-      "rejected": 0,
-      "source": "llm"
-    },
-    "MoMA + MoMA PS1": {
-      "accepted": 1,
-      "rejected": 1,
-      "source": "llm"
-    },
-    "New Museum": {
-      "accepted": 0,
-      "rejected": 3,
-      "source": "llm"
-    },
-    "Performa Biennial": {
+    "Noguchi Museum": {
       "accepted": 0,
       "rejected": 0,
       "source": "none"
-    },
-    "Brooklyn Peace Center": {
-      "accepted": 0,
-      "rejected": 4,
-      "source": "llm"
-    },
-    "Mobile Print Power": {
-      "accepted": 0,
-      "rejected": 0,
-      "source": "none"
-    },
-    "Belladonna* Writing Spirals": {
-      "accepted": 0,
-      "rejected": 1,
-      "source": "llm"
-    },
-    "Ailey Extension": {
-      "accepted": 6,
-      "rejected": 11,
-      "source": "llm"
-    },
-    "Capoeira Luanda Brooklyn": {
-      "accepted": 0,
-      "rejected": 0,
-      "source": "none"
-    },
-    "The Fire Ensemble": {
-      "accepted": 0,
-      "rejected": 0,
-      "source": "none"
-    },
-    "NYC Sacred Harp": {
-      "accepted": 0,
-      "rejected": 0,
-      "source": "none"
-    },
-    "Brooklynite Choir": {
-      "accepted": 0,
-      "rejected": 8,
-      "source": "llm"
-    },
-    "Art Lab at Snug Harbor": {
-      "accepted": 0,
-      "rejected": 0,
-      "source": "none"
-    },
-    "Dance Practice NYC": {
-      "accepted": 0,
-      "rejected": 3,
-      "source": "llm"
-    },
-    "IFC Center": {
-      "accepted": 3,
-      "rejected": 7,
-      "source": "llm"
-    },
-    "Light Industry": {
-      "accepted": 0,
-      "rejected": 0,
-      "source": "none"
-    },
-    "Klaus von Nichtssagend Gallery": {
-      "accepted": 0,
-      "rejected": 0,
-      "source": "none"
-    },
-    "Interference Archive": {
-      "accepted": 0,
-      "rejected": 1,
-      "source": "llm"
-    },
-    "Lincoln Center": {
-      "accepted": 0,
-      "rejected": 0,
-      "source": "none"
-    },
-    "The Tank": {
-      "accepted": 1,
-      "rejected": 22,
-      "source": "llm"
-    },
-    "Brooklyn Art Haus": {
-      "accepted": 0,
-      "rejected": 4,
-      "source": "llm"
-    },
-    "New York Live Arts": {
-      "accepted": 8,
-      "rejected": 19,
-      "source": "llm"
-    },
-    "Abrons Arts Center": {
-      "accepted": 0,
-      "rejected": 9,
-      "source": "llm"
-    },
-    "Film Forum": {
-      "accepted": 0,
-      "rejected": 5,
-      "source": "llm"
-    },
-    "Mono No Aware": {
-      "accepted": 0,
-      "rejected": 0,
-      "source": "none"
-    },
-    "Bushwick Community Darkroom": {
-      "accepted": 0,
-      "rejected": 0,
-      "source": "none"
-    },
-    "ISSUE Project Room": {
-      "accepted": 0,
-      "rejected": 1,
-      "source": "llm"
-    },
-    "Roulette": {
-      "accepted": 0,
-      "rejected": 10,
-      "source": "llm"
-    },
-    "New York Theatre Workshop": {
-      "accepted": 0,
-      "rejected": 3,
-      "source": "llm"
-    },
-    "CATCH!": {
-      "accepted": 0,
-      "rejected": 0,
-      "source": "none"
-    },
-    "Wavefield": {
-      "accepted": 0,
-      "rejected": 4,
-      "source": "llm"
-    },
-    "SUPR OMEN": {
-      "accepted": 0,
-      "rejected": 1,
-      "source": "llm"
-    },
-    "Francis Kite Club": {
-      "accepted": 0,
-      "rejected": 0,
-      "source": "none"
-    },
-    "Performance Space New York": {
-      "accepted": 0,
-      "rejected": 11,
-      "source": "llm"
-    },
-    "Chez Bushwick": {
-      "accepted": 0,
-      "rejected": 1,
-      "source": "llm"
     },
     "_email": {
-      "accepted": 27,
-      "rejected": 60,
+      "accepted": 5,
+      "rejected": 37,
       "source": "llm"
     }
   }
