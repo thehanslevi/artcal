@@ -288,3 +288,10 @@ test("a touring program's other-city dates stay off (Ailey Experience, Dec 15)",
   for (const t of ["Next Stop Comedy at Water's End Brewery in Lake Ridge", "Ailey Experience Atlanta", "Ailey Experience DC", "Ailey Experience Chicago"]) assert.ok(ELSEWHERE_RE.test(t), t);
   for (const t of ["Ailey Extension Hip Hop", "Water Music: Music for LA", "Lola"]) assert.ok(!ELSEWHERE_RE.test(t), t);
 });
+
+test("the gates check the title as it will land, after tidying (Dec 18 2026)", () => {
+  const gate = makeGateRunner({ weeks: [] } as unknown as EventsData, "2026-11-10", 2026);
+  const t = "Ailey Experience Atlanta 2027";
+  const r = gate({ event: ev({ event: t }), venue: {} as never, sourceHtml: t + " Dec 17", source: "llm" });
+  assert.equal(r.reason, "not in New York City");
+});
