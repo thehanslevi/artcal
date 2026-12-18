@@ -7458,5 +7458,25 @@
     "uid": "e_d094887807a8",
     "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-16)",
     "removedOn": "2026-12-16"
+  },
+  {
+    "day": "Mon",
+    "date": "Dec 21",
+    "event": "The Joy of Ranting: OPEN MIC hosted by Tim Shea",
+    "where": "Footlight Presents, Ridgewood",
+    "cost": "FREE",
+    "category": "sound",
+    "flag": null,
+    "mode": "witness",
+    "start": "20:45",
+    "end": "23:00",
+    "note": null,
+    "url": "https://pools.events/event/1qWEenqe/cool/",
+    "venue": "Footlight Presents",
+    "neighborhood": "Ridgewood",
+    "address": "552 Grandview Ave",
+    "uid": "e_dd4100ec922c",
+    "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-18)",
+    "removedOn": "2026-12-18"
   }
 ]
