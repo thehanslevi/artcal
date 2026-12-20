@@ -35245,7 +35245,7 @@
         {
           "day": "Sun",
           "date": "Dec 20",
-          "event": "Farley \"Free\" Rene",
+          "event": "Class with Farley \"Free\" Rene",
           "where": "Mover's Bodega",
           "cost": "TBD",
           "category": "dance",
@@ -35263,7 +35263,7 @@
         {
           "day": "Sun",
           "date": "Dec 20",
-          "event": "Zaii Suklim",
+          "event": "Class with Zaii Suklim",
           "where": "Mover's Bodega",
           "cost": "TBD",
           "category": "dance",
@@ -35803,7 +35803,7 @@
         {
           "day": "Tue",
           "date": "Dec 22",
-          "event": "Jason Diaz",
+          "event": "Class with Jason Diaz",
           "where": "Mover's Bodega",
           "cost": "TBD",
           "category": "dance",
@@ -35929,7 +35929,7 @@
         {
           "day": "Wed",
           "date": "Dec 23",
-          "event": "Jay Angelo Bie",
+          "event": "Class with Jay Angelo Bie",
           "where": "Mover's Bodega",
           "cost": "TBD",
           "category": "dance",
@@ -35983,7 +35983,7 @@
         {
           "day": "Wed",
           "date": "Dec 23",
-          "event": "Youran Lee",
+          "event": "Class with Youran Lee",
           "where": "Mover's Bodega",
           "cost": "TBD",
           "category": "dance",
@@ -36001,7 +36001,7 @@
         {
           "day": "Thu",
           "date": "Dec 24",
-          "event": "Dorothy Nie",
+          "event": "Class with Dorothy Nie",
           "where": "Mover's Bodega",
           "cost": "TBD",
           "category": "dance",
@@ -36019,7 +36019,7 @@
         {
           "day": "Thu",
           "date": "Dec 24",
-          "event": "Charisma Young",
+          "event": "Class with Charisma Young",
           "where": "Mover's Bodega",
           "cost": "TBD",
           "category": "dance",
@@ -42032,24 +42032,6 @@
           "uid": "e_64f89ef0a153"
         },
         {
-          "day": "Sun",
-          "date": "Feb 7 2027",
-          "event": "Ailey Experience Atlanta",
-          "where": "Ailey Extension, Midtown",
-          "cost": "TBD",
-          "category": "dance",
-          "flag": null,
-          "mode": "make",
-          "start": "10:00",
-          "end": null,
-          "note": null,
-          "url": "https://ailey.org/events/ailey-experience-atlanta-2727",
-          "venue": "Ailey Extension",
-          "neighborhood": "Midtown",
-          "address": null,
-          "uid": "e_1beb72c368c2"
-        },
-        {
           "day": "Mon",
           "date": "Feb 8 2027",
           "event": "Boy Radio: The Love Below",
@@ -44199,24 +44181,6 @@
           "uid": "e_e9a082cc22d2"
         },
         {
-          "day": "Sun",
-          "date": "Mar 14 2027",
-          "event": "Ailey Experience DC",
-          "where": "Ailey Extension, Midtown",
-          "cost": "TBD",
-          "category": "dance",
-          "flag": null,
-          "mode": "make",
-          "start": "10:00",
-          "end": null,
-          "note": null,
-          "url": "https://ailey.org/events/ailey-experience-dc-31427",
-          "venue": "Ailey Extension",
-          "neighborhood": "Midtown",
-          "address": null,
-          "uid": "e_b50d825506e8"
-        },
-        {
           "day": "Mon",
           "date": "Mar 15 2027",
           "event": "Gala",
@@ -45251,24 +45215,6 @@
           "neighborhood": "SoHo",
           "address": "199 Lafayette St",
           "uid": "e_be10d885b345"
-        },
-        {
-          "day": "Sat",
-          "date": "Apr 3 2027",
-          "event": "Ailey Experience Chicago",
-          "where": "Chicago Multi-Cultural Dance Center",
-          "cost": "TBD",
-          "category": "dance",
-          "flag": null,
-          "mode": "make",
-          "start": "10:00",
-          "end": null,
-          "note": null,
-          "url": "https://ailey.org/events/ailey-experience-chicago-4327",
-          "venue": "Chicago Multi-Cultural Dance Center",
-          "neighborhood": null,
-          "address": null,
-          "uid": "e_9877e844d754"
         }
       ]
     },
