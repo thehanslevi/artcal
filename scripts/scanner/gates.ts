@@ -2,7 +2,7 @@ import type { CalEvent, EventsData } from "../../src/types";
 import type { Candidate } from "./extract";
 import { findDuplicateOf, canonicalDate } from "./dedupe";
 import { judgeListing } from "./listing-check";
-import { comparableTitle } from "../../src/lib/title";
+import { comparableTitle, tidyTitle } from "../../src/lib/title";
 import { parseEventDate, resolveUpcomingDate } from "../../src/lib/dates";
 import { offCalendar } from "./off-calendar.ts";
 import { regularScreening } from "./cinema.ts";
@@ -144,13 +144,17 @@ export function makeGateRunner(
     if (off) return fail("venue is off the calendar");
     if (unwantedCraftClass(event)) return fail("pottery, jewelry or shoemaking class");
     if (regularScreening(event)) return fail("a cinema's regular screening (special screenings only)");
-    if (KIDS_RE.test(event.event)) return fail("children's programming");
-    if (NOT_ART_RE.test(event.event)) return fail("not an art event");
-    if (DATE_TITLE_RE.test(event.event)) return fail("title is only a date");
-    if (ELSEWHERE_RE.test(event.event) || ELSEWHERE_RE.test(event.where)) {
+    // merge.ts tidies the title after the gates ("Ailey Experience Atlanta
+    // 2027" lands as "Ailey Experience Atlanta"), so check both forms.
+    const titles = [event.event, tidyTitle(event.event)];
+    const any = (re: RegExp) => titles.some((t) => re.test(t));
+    if (any(KIDS_RE)) return fail("children's programming");
+    if (any(NOT_ART_RE)) return fail("not an art event");
+    if (any(DATE_TITLE_RE)) return fail("title is only a date");
+    if (any(ELSEWHERE_RE) || ELSEWHERE_RE.test(event.where)) {
       return fail("not in New York City");
     }
-    if (STREAMING_RE.test(event.event) || ONLINE_WHERE_RE.test(event.where)) {
+    if (any(STREAMING_RE) || ONLINE_WHERE_RE.test(event.where)) {
       return fail("streaming / not in person");
     }
 
