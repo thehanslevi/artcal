@@ -1,4 +1,5 @@
 import { randomBytes } from "node:crypto";
+import { publicUrl } from "./public-url.ts";
 import type { CalEvent, EventsData, Week } from "../../src/types";
 import { findDuplicateOf } from "./dedupe";
 import { canonicalVenueName, venueOfSource } from "./venue-identity.ts";
@@ -113,6 +114,7 @@ export function mergeIntoEvents(
       note: typeof event.note === "string" && isPublicNote(cleanText(event.note)) ? cleanText(event.note) : null,
       where: parts.where,
       venue: parts.scanned ? parts.venue : canonicalVenueName(parts.venue, event.url),
+      url: publicUrl(event.url, parts.venue),
       neighborhood: parts.neighborhood,
       address: parts.address,
     };
