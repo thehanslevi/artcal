@@ -295,3 +295,13 @@ test("the gates check the title as it will land, after tidying (Dec 18 2026)", (
   const r = gate({ event: ev({ event: t }), venue: {} as never, sourceHtml: t + " Dec 17", source: "llm" });
   assert.equal(r.reason, "not in New York City");
 });
+
+test("teen camps, Zoom sessions and dinners stay off (Dec 20 2026)", async () => {
+  const { KIDS_RE, NOT_ART_RE, STREAMING_RE } = await import("./gates.ts");
+  for (const t of ["High School Music Production & DJ Intensives", "Lil' Studio at Harlem Library", "Summer Camps for Teens"]) assert.ok(KIDS_RE.test(t), t);
+  for (const t of ["Japanese Woodblock- Online (Zoom) Sessions with Nandini Chirimar", "Bookbinding on Zoom"]) assert.ok(STREAMING_RE.test(t), t);
+  for (const t of ["This Month’s Community Dinner on the Last Sunday", "New Year's Eve Soirée '27", "Winter Potluck"]) assert.ok(NOT_ART_RE.test(t), t);
+  for (const t of ["Summer Producer Program NYC", "Riso with John Andrews", "Mezzotint with Devraj Dakoji", "Drag Camp Cabaret"]) {
+    assert.ok(!KIDS_RE.test(t) && !NOT_ART_RE.test(t) && !STREAMING_RE.test(t), t);
+  }
+});
