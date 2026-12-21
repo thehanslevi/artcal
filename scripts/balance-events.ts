@@ -20,6 +20,7 @@ import { balanceUpcoming } from "./scanner/balance.ts";
 import { canonicalVenueName, isScannedVenue, scannedVenueFor, scannedVenueNamed } from "./scanner/venue-identity.ts";
 import { VENUES } from "./scanner/venues.ts";
 import { placeOf } from "./scanner/merge.ts";
+import { publicUrl } from "./scanner/public-url.ts";
 import { stripVenuePrefix } from "../src/lib/venue.ts";
 import { DATE_TITLE_RE, ELSEWHERE_RE, KIDS_RE, NOT_ART_RE, STREAMING_RE, unwantedCraftClass } from "./scanner/gates.ts";
 import { offCalendar } from "./scanner/off-calendar.ts";
@@ -76,6 +77,18 @@ for (const e of data.weeks.flatMap((w) => w.events)) {
   }
 }
 
+// Newsletter links that carry the subscriber never stay public (public-url.ts),
+// past events and the removed list included: both files are on the site's repo.
+let relinked = 0;
+for (const e of [...data.weeks.flatMap((w) => w.events), ...removed]) {
+  const url = publicUrl(e.url, e.venue ?? e.where);
+  if (url !== e.url) {
+    if (dry) console.log(`relink  ${e.date.padEnd(11)} ${e.event} | ${String(e.url).slice(0, 60)} → ${url}`);
+    else e.url = url;
+    relinked += 1;
+  }
+}
+
 const gone = new Set<CalEvent>();
 for (const e of data.weeks.flatMap((w) => w.events)) {
   if (!upcoming(e)) continue;
@@ -107,7 +120,7 @@ for (const { event: e, why } of dropped) {
   console.log(`drop    ${e.date.padEnd(11)} ${e.event} · ${e.venue ?? e.where} (${why})`);
 }
 
-if (!dry && (gone.size || renamed)) {
+if (!dry && (gone.size || renamed || relinked)) {
   data.weeks = data.weeks
     .map((w) => ({ ...w, events: w.events.filter((e) => !gone.has(e)) }))
     .filter((w) => w.events.length > 0);
@@ -116,5 +129,5 @@ if (!dry && (gone.size || renamed)) {
 }
 console.log(
   `${dry ? "Would take" : "Took"} ${gone.size} upcoming events off: ` +
-    `${gone.size - dropped.length - screenings} removed for good, ${dropped.length} over a venue's share, ${screenings} regular screenings; ${renamed} venue names tidied.`,
+    `${gone.size - dropped.length - screenings} removed for good, ${dropped.length} over a venue's share, ${screenings} regular screenings; ${renamed} venue names tidied; ${relinked} tracking links made public.`,
 );

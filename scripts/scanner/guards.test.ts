@@ -305,3 +305,16 @@ test("teen camps, Zoom sessions and dinners stay off (Dec 20 2026)", async () =>
     assert.ok(!KIDS_RE.test(t) && !NOT_ART_RE.test(t) && !STREAMING_RE.test(t), t);
   }
 });
+
+test("newsletter links never carry the subscriber onto the public calendar (Dec 21 2026)", async () => {
+  const { publicUrl } = await import("./public-url.ts");
+  assert.equal(publicUrl("https://click.92yemail.org/?qs=AAAAexample", "92NY"), "https://www.92ny.org/");
+  assert.equal(publicUrl("https://us.list-manage.com/AbCdEfGh?e=0123456789&c2id=fedcba98", "Nowhere We Know"), null);
+  assert.equal(publicUrl("https://u36594909.ct.sendgrid.net/ls/click?upn=u001.abc", null), null);
+  assert.equal(publicUrl("https://mailchi.mp/93c787f53a01/bmm-announcements?e=abcdef0123"), "https://mailchi.mp/93c787f53a01/bmm-announcements");
+  assert.equal(publicUrl("https://brooklynpoets.org/workshop/p/river?utm_source=News&utm_medium=email"), "https://brooklynpoets.org/workshop/p/river");
+  // Left alone: ordinary links, an event id named e, a bare domain.
+  for (const u of ["https://summerstage.org", "https://example.org/tickets?e=4471", "https://events.brooklynpoets.org/events/1"]) assert.equal(publicUrl(u), u);
+  const { NOT_ART_RE } = await import("./gates.ts");
+  assert.ok(NOT_ART_RE.test("Christmas Eve: Readings & Carols"));
+});
