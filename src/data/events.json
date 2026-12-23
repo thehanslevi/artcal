@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-20",
+  "lastVerified": "2026-12-23",
   "weeks": [
     {
       "label": "Jul 5–11",
@@ -36429,24 +36429,6 @@
           "neighborhood": "Bushwick",
           "address": "1186 Broadway",
           "uid": "e_47db65c40697"
-        },
-        {
-          "day": "Sat",
-          "date": "Dec 26",
-          "event": "Dance Class with Caitlin Marks",
-          "where": "Mover's Bodega",
-          "cost": "TBD",
-          "category": "dance",
-          "flag": null,
-          "mode": "make",
-          "start": "20:00",
-          "end": null,
-          "note": null,
-          "url": "https://sutrapro.com/modega/checkout/fq9ssuwhoyEeyVKCIz7K",
-          "venue": "Mover's Bodega",
-          "neighborhood": null,
-          "address": null,
-          "uid": "e_5beabbfca17c"
         },
         {
           "day": "Sat",

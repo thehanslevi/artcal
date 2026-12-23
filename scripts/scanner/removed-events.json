@@ -8038,5 +8038,25 @@
     "uid": "e_a8adb43d7fe4",
     "why": "Not an art event (a venue's bar night, closure or pop-up)",
     "removedOn": "2026-12-21"
+  },
+  {
+    "day": "Sat",
+    "date": "Dec 26",
+    "event": "Dance Class with Caitlin Marks",
+    "where": "Mover's Bodega",
+    "cost": "TBD",
+    "category": "dance",
+    "flag": null,
+    "mode": "make",
+    "start": "20:00",
+    "end": null,
+    "note": null,
+    "url": "https://sutrapro.com/modega/checkout/fq9ssuwhoyEeyVKCIz7K",
+    "venue": "Mover's Bodega",
+    "neighborhood": null,
+    "address": null,
+    "uid": "e_5beabbfca17c",
+    "why": "Its page didn't list it on that date on 2 checks in a row (last 2026-12-23)",
+    "removedOn": "2026-12-23"
   }
 ]
