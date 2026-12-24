@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-17T17:51:26.995Z",
+  "ranAt": "2026-12-24T18:35:14.791Z",
   "proposals": [
     {
       "kind": "update",
@@ -27,7 +27,7 @@
         }
       },
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-24",
       "id": "b668db96"
     },
     {
@@ -86,7 +86,7 @@
         }
       },
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-24",
       "id": "571314aa"
     },
     {
@@ -114,7 +114,7 @@
         }
       },
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-24",
       "id": "f6e2bf28"
     },
     {
@@ -154,36 +154,36 @@
         }
       },
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-24",
       "id": "cf7ca4d1"
     },
     {
       "kind": "update",
-      "practiceId": "potters-wheel-nyc",
-      "name": "The Potter’s Wheel",
+      "practiceId": "sfpc",
+      "name": "School for Poetic Computation",
       "method": "llm",
       "confidence": "medium",
       "evidence": [
         {
-          "url": "https://www.potterswheelny.com/our-courses",
-          "quote": "Each session runs for 7 weeks."
+          "url": "https://sfpc.study/",
+          "quote": "10 weeks"
         }
       ],
       "current": {
         "kind": "irregular",
-        "note": "Teaching studio; check site for class terms."
+        "note": "One-day workshops plus free public talks"
       },
       "change": {
         "field": "schedule",
         "proposed": {
           "kind": "session",
-          "weeks": 7,
-          "note": "7-week classes"
+          "weeks": 10,
+          "note": "10-week classes"
         }
       },
-      "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-17",
-      "id": "6320814a"
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "id": "b6d81e72"
     },
     {
       "kind": "update",
@@ -212,7 +212,7 @@
         }
       },
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-24",
       "id": "9adc2dc2"
     },
     {
@@ -239,7 +239,7 @@
         }
       },
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-24",
       "id": "7817b5eb"
     },
     {
@@ -274,14 +274,49 @@
           "quote": "13 YEARS. $130K. ONE COMMUNITY. GIVE TODAY →"
         },
         {
-          "url": "https://buildingbeats.org/bbworkshops",
+          "url": "https://buildingbeats.org/bbworkshops-sign-up",
           "quote": "Celebrate with a gift of $26, $65, $130 or any amount."
         }
       ],
-      "suggestedWhat": "Students learn hands-on music production, DJ'ing, podcasting, and music coding.",
+      "suggestedWhat": "Students learn hands-on programs in music production, DJing, podcasting, and music coding.",
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-24",
       "id": "34474e32"
+    },
+    {
+      "kind": "new",
+      "draft": {
+        "name": "Fat Cat Fab Lab",
+        "url": "https://fatcatfablab.org/classes",
+        "what": "",
+        "disciplines": [
+          "woodworking"
+        ],
+        "neighborhood": "West Village",
+        "borough": "manhattan",
+        "cost": {
+          "kind": "fixed",
+          "amount": 50
+        },
+        "schedule": {
+          "kind": "irregular",
+          "note": "Check site for class terms."
+        },
+        "access": [
+          "enroll-ahead"
+        ]
+      },
+      "method": "pattern",
+      "confidence": "low",
+      "evidence": [
+        {
+          "url": "https://fatcatfablab.org/classes-events",
+          "quote": "$50"
+        }
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "id": "05755e6d"
     },
     {
       "kind": "new",
@@ -321,7 +356,7 @@
     "artshack": {
       "status": "read",
       "pages": 3,
-      "prices": 7,
+      "prices": 1,
       "proposals": 0,
       "costStillShown": false
     },
@@ -331,7 +366,7 @@
       "prices": 7,
       "proposals": 0,
       "llm": "used",
-      "discarded": 4
+      "discarded": 0
     },
     "gasworks": {
       "status": "read",
@@ -360,7 +395,7 @@
       "prices": 4,
       "proposals": 0,
       "llm": "used",
-      "discarded": 3,
+      "discarded": 2,
       "costStillShown": true
     },
     "scratch-ceramics": {
@@ -391,6 +426,13 @@
       "proposals": 0,
       "costStillShown": true
     },
+    "uptown-clay": {
+      "status": "read",
+      "pages": 4,
+      "prices": 5,
+      "proposals": 0,
+      "costStillShown": true
+    },
     "mgc": {
       "status": "read",
       "pages": 4,
@@ -399,19 +441,12 @@
       "llm": "unchanged",
       "discarded": 0
     },
-    "uptown-clay": {
-      "status": "read",
-      "pages": 4,
-      "prices": 5,
-      "proposals": 0,
-      "costStillShown": true
-    },
     "les-printshop": {
       "status": "read",
       "pages": 4,
       "prices": 8,
       "proposals": 0,
-      "llm": "used",
+      "llm": "unchanged",
       "discarded": 0,
       "costStillShown": true
     },
@@ -426,7 +461,7 @@
     "rbpmw": {
       "status": "read",
       "pages": 4,
-      "prices": 24,
+      "prices": 28,
       "proposals": 0,
       "costStillShown": true
     },
@@ -450,9 +485,16 @@
       "pages": 4,
       "prices": 5,
       "proposals": 0,
-      "llm": "used",
+      "llm": "unchanged",
       "discarded": 0,
       "costStillShown": true
+    },
+    "center-for-book-arts": {
+      "status": "read",
+      "pages": 2,
+      "prices": 1,
+      "proposals": 0,
+      "costStillShown": false
     },
     "lucky-risograph": {
       "status": "read",
@@ -461,13 +503,6 @@
       "proposals": 0,
       "llm": "unchanged",
       "discarded": 3
-    },
-    "center-for-book-arts": {
-      "status": "read",
-      "pages": 2,
-      "prices": 1,
-      "proposals": 0,
-      "costStillShown": false
     },
     "textile-arts-center": {
       "status": "read",
@@ -482,7 +517,7 @@
       "prices": 0,
       "proposals": 0,
       "llm": "used",
-      "discarded": 4
+      "discarded": 5
     },
     "brooklyn-glass": {
       "status": "read",
@@ -521,15 +556,6 @@
       "proposals": 0,
       "costStillShown": true
     },
-    "gowanus-darkroom": {
-      "status": "read",
-      "pages": 4,
-      "prices": 24,
-      "proposals": 1,
-      "llm": "used",
-      "discarded": 4,
-      "costStillShown": true
-    },
     "penumbra": {
       "status": "read",
       "pages": 4,
@@ -537,6 +563,15 @@
       "proposals": 1,
       "llm": "used",
       "discarded": 0
+    },
+    "gowanus-darkroom": {
+      "status": "read",
+      "pages": 4,
+      "prices": 24,
+      "proposals": 1,
+      "llm": "used",
+      "discarded": 0,
+      "costStillShown": true
     },
     "bushwick-darkroom": {
       "status": "read",
@@ -550,14 +585,14 @@
       "pages": 2,
       "prices": 0,
       "proposals": 0,
-      "llm": "used",
+      "llm": "unchanged",
       "discarded": 1,
       "costStillShown": false
     },
     "alterwork": {
       "status": "read",
       "pages": 3,
-      "prices": 3,
+      "prices": 2,
       "proposals": 0,
       "costStillShown": false
     },
@@ -594,8 +629,17 @@
       "status": "read",
       "pages": 4,
       "prices": 3,
-      "proposals": 0,
+      "proposals": 1,
       "llm": "used",
+      "discarded": 2,
+      "costStillShown": true
+    },
+    "creative-music-studio": {
+      "status": "read",
+      "pages": 4,
+      "prices": 3,
+      "proposals": 0,
+      "llm": "unchanged",
       "discarded": 0,
       "costStillShown": true
     },
@@ -604,15 +648,6 @@
       "pages": 4,
       "prices": 0,
       "proposals": 0
-    },
-    "creative-music-studio": {
-      "status": "read",
-      "pages": 4,
-      "prices": 3,
-      "proposals": 0,
-      "llm": "used",
-      "discarded": 0,
-      "costStillShown": true
     },
     "interference-archive": {
       "status": "read",
@@ -631,16 +666,10 @@
     },
     "nyc-resistor": {
       "status": "read",
-      "pages": 3,
+      "pages": 4,
       "prices": 0,
       "proposals": 0,
       "costStillShown": false
-    },
-    "nywc": {
-      "status": "read",
-      "pages": 1,
-      "prices": 11,
-      "proposals": 0
     },
     "center-for-fiction": {
       "status": "blocked",
@@ -648,6 +677,12 @@
       "prices": 0,
       "proposals": 0,
       "detail": "HTTP 403"
+    },
+    "nywc": {
+      "status": "read",
+      "pages": 1,
+      "prices": 0,
+      "proposals": 0
     },
     "brooklyn-poets": {
       "status": "read",
@@ -689,9 +724,9 @@
     "capoeira-luanda": {
       "status": "read",
       "pages": 4,
-      "prices": 5,
+      "prices": 1,
       "proposals": 0,
-      "costStillShown": true
+      "costStillShown": false
     },
     "ailey-extension": {
       "status": "read",
@@ -720,8 +755,8 @@
       "pages": 2,
       "prices": 0,
       "proposals": 1,
-      "llm": "unchanged",
-      "discarded": 3
+      "llm": "used",
+      "discarded": 1
     },
     "sacred-harp": {
       "status": "read",
@@ -755,7 +790,7 @@
       "prices": 0,
       "proposals": 0,
       "llm": "used",
-      "discarded": 1
+      "discarded": 2
     },
     "art-students-league": {
       "status": "read",
@@ -775,7 +810,7 @@
     "mfta": {
       "status": "read",
       "pages": 2,
-      "prices": 2,
+      "prices": 1,
       "proposals": 0,
       "llm": "used",
       "discarded": 2
@@ -786,6 +821,13 @@
       "prices": 0,
       "proposals": 0,
       "costStillShown": false
+    },
+    "brac": {
+      "status": "read",
+      "pages": 4,
+      "prices": 5,
+      "proposals": 0,
+      "costStillShown": true
     },
     "art-lab-snug-harbor": {
       "status": "read",
@@ -799,15 +841,8 @@
       "pages": 3,
       "prices": 0,
       "proposals": 0,
-      "llm": "unchanged",
+      "llm": "used",
       "discarded": 2
-    },
-    "brac": {
-      "status": "read",
-      "pages": 4,
-      "prices": 5,
-      "proposals": 0,
-      "costStillShown": true
     },
     "clayworks-on-columbia": {
       "status": "read",
@@ -820,9 +855,9 @@
       "status": "read",
       "pages": 4,
       "prices": 3,
-      "proposals": 1,
+      "proposals": 0,
       "llm": "used",
-      "discarded": 1,
+      "discarded": 0,
       "costStillShown": true
     },
     "myrtles-clayhouse": {
@@ -868,15 +903,17 @@
       "prices": 2,
       "proposals": 0,
       "llm": "used",
-      "discarded": 2,
+      "discarded": 0,
       "costStillShown": true
     },
     "brooklyn-shoe-space": {
-      "status": "unreachable",
-      "pages": 0,
-      "prices": 0,
+      "status": "read",
+      "pages": 4,
+      "prices": 13,
       "proposals": 0,
-      "detail": "page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://brooklynshoespace.com/classes\", waiting until "
+      "llm": "used",
+      "discarded": 4,
+      "costStillShown": false
     },
     "gowanus-print-lab": {
       "status": "blocked",
@@ -890,7 +927,7 @@
       "pages": 3,
       "prices": 0,
       "proposals": 0,
-      "llm": "used",
+      "llm": "unchanged",
       "discarded": 2
     },
     "new:wendyssubway.com": {
@@ -906,7 +943,7 @@
       "prices": 0,
       "proposals": 0,
       "llm": "used",
-      "discarded": 1
+      "discarded": 0
     },
     "new:luma.com": {
       "status": "read",
@@ -922,7 +959,7 @@
       "prices": 1,
       "proposals": 0,
       "llm": "used",
-      "discarded": 0
+      "discarded": 1
     },
     "new:mercurystore.com": {
       "status": "read",
@@ -946,7 +983,7 @@
       "prices": 0,
       "proposals": 0,
       "llm": "used",
-      "discarded": 2
+      "discarded": 1
     },
     "new:thearm.org": {
       "status": "read",
@@ -970,7 +1007,7 @@
       "prices": 0,
       "proposals": 0,
       "llm": "used",
-      "discarded": 0
+      "discarded": 1
     },
     "new:bluestockings.com": {
       "status": "read",
@@ -980,20 +1017,20 @@
       "llm": "unchanged",
       "discarded": 1
     },
-    "new:jcal.org": {
-      "status": "read",
-      "pages": 3,
-      "prices": 0,
-      "proposals": 0,
-      "llm": "used",
-      "discarded": 0
-    },
     "new:harvestworks.org": {
       "status": "read",
       "pages": 4,
       "prices": 0,
       "proposals": 0,
       "llm": "used",
+      "discarded": 0
+    },
+    "new:jcal.org": {
+      "status": "read",
+      "pages": 3,
+      "prices": 0,
+      "proposals": 0,
+      "llm": "unchanged",
       "discarded": 0
     },
     "new:hackmanhattan.com": {
@@ -1007,18 +1044,17 @@
     "new:fatcatfablab.org": {
       "status": "read",
       "pages": 1,
-      "prices": 0,
-      "proposals": 0,
+      "prices": 1,
+      "proposals": 1,
       "llm": "used",
       "discarded": 0
     },
     "new:noguchi.org": {
-      "status": "read",
-      "pages": 1,
+      "status": "blocked",
+      "pages": 0,
       "prices": 0,
-      "proposals": 1,
-      "llm": "used",
-      "discarded": 3
+      "proposals": 0,
+      "detail": "HTTP 403"
     },
     "new:wordupbooks.com": {
       "status": "blocked",
@@ -1033,7 +1069,7 @@
       "prices": 0,
       "proposals": 0,
       "llm": "used",
-      "discarded": 0
+      "discarded": 1
     },
     "new:studiomuseum.org": {
       "status": "read",
@@ -1065,7 +1101,7 @@
       "prices": 0,
       "proposals": 0,
       "llm": "used",
-      "discarded": 0
+      "discarded": 3
     },
     "new:dancepractice.nyc": {
       "status": "read",
@@ -1089,7 +1125,7 @@
       "prices": 0,
       "proposals": 0,
       "llm": "used",
-      "discarded": 3
+      "discarded": 0
     }
   }
 }
